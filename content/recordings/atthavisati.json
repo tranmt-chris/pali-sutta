@@ -5,5 +5,15 @@
   "speaker": "Bhante Suneetha",
   "draft": true,
   "duration": 161,
-  "audio": "/assets/audio/atthavisati-sugata-vandana.mp3"
+  "audio": "/assets/audio/atthavisati-sugata-vandana.mp3",
+  "markers": [
+    {
+      "sectionId": "pe-022",
+      "start": 7
+    },
+    {
+      "sectionId": "pe-023",
+      "start": 27
+    }
+  ]
 }
