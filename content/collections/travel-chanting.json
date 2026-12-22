@@ -1,0 +1,20 @@
+{
+  "id": "travel-chanting",
+  "title": "Travel Chanting",
+  "order": 1,
+  "draft": false,
+  "texts": [
+    {
+      "textId": "ti-sarana"
+    },
+    {
+      "textId": "panca-sila"
+    },
+    {
+      "textId": "triple-gem-vandana"
+    },
+    {
+      "textId": "khamapana-paritta"
+    }
+  ]
+}
