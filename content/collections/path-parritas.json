@@ -1,43 +1,10 @@
 {
   "id": "path-parritas",
-  "title": "The Path Parritas",
-  "description": "Buddha Pūjā and ",
+  "title": "Parritas",
+  "description": "",
   "order": 1,
   "draft": false,
   "texts": [
-    {
-      "textId": "buddha-vandana"
-    },
-    {
-      "textId": "twenty-eight-buddhas"
-    },
-    {
-      "textId": "ti-sarana"
-    },
-    {
-      "textId": "panca-sila"
-    },
-    {
-      "textId": "puja"
-    },
-    {
-      "textId": "qualities-of-buddha"
-    },
-    {
-      "textId": "dhamma-vandana"
-    },
-    {
-      "textId": "sangha-vandana"
-    },
-    {
-      "textId": "cetiya-bodhi-vandana"
-    },
-    {
-      "textId": "sharing-merit"
-    },
-    {
-      "textId": "khamapana"
-    },
     {
       "textId": "triple-gem-vandana"
     },
