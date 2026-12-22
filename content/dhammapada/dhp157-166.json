@@ -1,0 +1,102 @@
+{
+  "id": "dhp157-166",
+  "title": "The Self",
+  "paliTitle": "Attavagga",
+  "order": 12,
+  "group": "Dhammapada",
+  "source": "SuttaCentral · Mahāsaṅgīti Pāli · Bhikkhu Sujato, CC0",
+  "sourceUrl": "https://suttacentral.net/dhp157-166/en/sujato",
+  "sections": [
+    {
+      "id": "dhp-157",
+      "number": 157,
+      "pali": "Attānañce piyaṁ jaññā,\nrakkheyya naṁ surakkhitaṁ;\nTiṇṇaṁ aññataraṁ yāmaṁ,\npaṭijaggeyya paṇḍito.",
+      "english": "If you knew your self as beloved,\nyou’d look after it so well.\nIn one of the night’s three watches,\nan astute person would remain alert.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "Dhp 157"
+    },
+    {
+      "id": "dhp-158",
+      "number": 158,
+      "pali": "Attānameva paṭhamaṁ,\npatirūpe nivesaye;\nAthaññamanusāseyya,\nna kilisseyya paṇḍito.",
+      "english": "The astute would avoid being corrupted\nby first grounding themselves\nin what is suitable,\nand then instructing others.",
+      "paliHeading": "Upanandasakyaputtattheravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 158"
+    },
+    {
+      "id": "dhp-159",
+      "number": 159,
+      "pali": "Attānañce tathā kayirā,\nyathāññamanusāsati;\nSudanto vata dametha,\nattā hi kira duddamo.",
+      "english": "If one were to treat oneself\nas one instructs another,\nthe well-tamed indeed would tame:\nfor the self, it seems, is hard to tame.",
+      "paliHeading": "Padhānikatissattheravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 159"
+    },
+    {
+      "id": "dhp-160",
+      "number": 160,
+      "pali": "Attā hi attano nātho,\nko hi nātho paro siyā;\nAttanā hi sudantena,\nnāthaṁ labhati dullabhaṁ.",
+      "english": "One is indeed the lord of oneself,\nfor who else would be one’s lord?\nBy means of a well-tamed self,\none gains a lord that’s rare indeed.",
+      "paliHeading": "Kumārakassapamātuttherivatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 160"
+    },
+    {
+      "id": "dhp-161",
+      "number": 161,
+      "pali": "Attanā hi kataṁ pāpaṁ,\nAttajaṁ attasambhavaṁ;\nAbhimatthati dummedhaṁ,\nVajiraṁvasmamayaṁ maṇiṁ.",
+      "english": "For the evil that is done by oneself,\nborn and produced in oneself,\ngrinds down a simpleton,\nas diamond grinds a lesser gem.",
+      "paliHeading": "Mahākālaupāsakavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 161"
+    },
+    {
+      "id": "dhp-162",
+      "number": 162,
+      "pali": "Yassa accantadussilyaṁ,\nmāluvā sālamivotthataṁ;\nKaroti so tathattānaṁ,\nyathā naṁ icchatī diso.",
+      "english": "One choked by immorality,\nas a sal tree by a creeper,\ndoes to themselves\nwhat a foe only wishes.",
+      "paliHeading": "Devadattavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 162"
+    },
+    {
+      "id": "dhp-163",
+      "number": 163,
+      "pali": "Sukarāni asādhūni,\nattano ahitāni ca;\nYaṁ ve hitañca sādhuñca,\ntaṁ ve paramadukkaraṁ.",
+      "english": "It’s easy to do bad things\nharmful to oneself,\nbut good things that are helpful\nare the hardest things to do.",
+      "paliHeading": "Saṅghabhedaparisakkanavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 163"
+    },
+    {
+      "id": "dhp-164",
+      "number": 164,
+      "pali": "Yo sāsanaṁ arahataṁ,\nariyānaṁ dhammajīvinaṁ;\nPaṭikkosati dummedho,\ndiṭṭhiṁ nissāya pāpikaṁ;\nPhalāni kaṭṭhakasseva,\nattaghātāya phallati.",
+      "english": "On account of wicked views—\nscorning the guidance\nof the perfected ones,\nthe noble ones living righteously—\nthe idiot begets their own self’s demise,\nlike the bamboo bearing fruit.",
+      "paliHeading": "Kālattheravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 164"
+    },
+    {
+      "id": "dhp-165",
+      "number": 165,
+      "pali": "Attanā hi kataṁ pāpaṁ,\nattanā saṅkilissati;\nAttanā akataṁ pāpaṁ,\nattanāva visujjhati;\nSuddhī asuddhi paccattaṁ,\nnāñño aññaṁ visodhaye.",
+      "english": "For it is by oneself that evil’s done,\none is corrupted by oneself.\nIt’s by oneself that evil’s not done,\none is purified by oneself.\nPurity and impurity are personal matters,\nno one can purify another.",
+      "paliHeading": "Cūḷakālaupāsakavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 165"
+    },
+    {
+      "id": "dhp-166",
+      "number": 166,
+      "pali": "Attadatthaṁ paratthena,\nbahunāpi na hāpaye;\nAttadatthamabhiññāya,\nsadatthapasuto siyā.",
+      "english": "Never neglect what is good for yourself\nfor the sake of another, however great.\nKnowing well what is good for yourself,\nbe intent upon your heart’s goal.",
+      "paliHeading": "Attadatthattheravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 166"
+    }
+  ],
+  "paliAppendix": "Attavaggo dvādasamo."
+}

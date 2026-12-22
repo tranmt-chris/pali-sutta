@@ -1,0 +1,46 @@
+{
+  "id": "dhamma-vandana",
+  "title": "Homage to the Dhamma",
+  "paliTitle": "Dhamma Vandanā",
+  "order": 7,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-057",
+      "number": 57,
+      "pali": "Svākkhāto Bhagavatā Dhammo\nSandiṭṭhiko Akāliko\nEhipassiko Opanayiko\nPaccattaṃ veditabbo Viññūhī’ti",
+      "english": "The Dhamma is well taught by the Blessed One,\ndirectly knowable, not delayed in its results,\ninviting us to come and see, leading onwards,\nto be personally understood by the wise.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "31–32"
+    },
+    {
+      "id": "pe-058",
+      "number": 58,
+      "pali": "Dhammaṃ jīvitaṃ yāva nibbānaṃ\nsaraṇaṃ gacchāmi\nYe ca Dhammā atītā ca\nYe ca Dhammā anāgatā\nPaccuppannā ca ye Dhammā\nAhaṃ vandāmi sabbadā",
+      "english": "Throughout my life, until I reach Nibbāna,\nI take refuge in the Dhamma.\nTo the Dhamma of the past,\nthe Dhamma yet to come,\nand the Dhamma of the present,\nI offer homage every day.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "31–32"
+    },
+    {
+      "id": "pe-059",
+      "number": 59,
+      "pali": "Natthi me saraṇaṃ aññaṃ\nDhammo me saraṇaṃ varaṃ\nEtena sacca-vajjena\nHotu me jaya-maṅgalaṃ",
+      "english": "I seek no other refuge.\nThe Dhamma is my supreme refuge.\nBy the power of this truth,\nmay I be blessed with victory and well-being.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "31–32"
+    },
+    {
+      "id": "pe-060",
+      "number": 60,
+      "pali": "Uttamaṅgena vandehaṃ\nDhammaṃ ca tividhaṃ varaṃ\nDhamme yo khalito doso\nDhammo khamatu taṃ mamaṃ",
+      "english": "With bowed head, I offer homage\nto the supreme Dhamma in its three aspects.\nFor any wrong I have done towards the Dhamma,\nmay I be forgiven.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "31–32"
+    }
+  ]
+}

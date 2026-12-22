@@ -1,0 +1,46 @@
+{
+  "id": "qualities-of-buddha",
+  "title": "Homage to the Buddha",
+  "paliTitle": "Buddha Vandanā",
+  "order": 6,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-053",
+      "number": 53,
+      "pali": "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho\nVijjā-caraṇa-sampanno\nSugato Lokavidū Anuttaro\nPurisadamma-sārathi\nSatthā deva-manussānaṃ\nBuddho Bhagavāti",
+      "english": "The Blessed One is worthy and fully awakened,\naccomplished in wisdom and conduct,\nwell gone, a knower of worlds, unsurpassed,\na guide for those ready to be trained,\nteacher of devas and human beings,\nawakened and blessed.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "29–30"
+    },
+    {
+      "id": "pe-054",
+      "number": 54,
+      "pali": "Buddhaṃ jīvitaṃ yāva nibbānaṃ\nsaraṇaṃ gacchāmi\nYe ca Buddhā atītā ca\nYe ca Buddhā anāgatā\nPaccuppannā ca ye Buddhā\nAhaṃ vandāmi sabbadā",
+      "english": "Throughout my life, until I reach Nibbāna,\nI take refuge in the Buddha.\nTo the Buddhas of the past,\nthe Buddhas yet to come,\nand the Buddhas of the present,\nI offer homage every day.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "29–30"
+    },
+    {
+      "id": "pe-055",
+      "number": 55,
+      "pali": "Natthi me saraṇaṃ aññaṃ\nBuddho me saraṇaṃ varaṃ\nEtena sacca-vajjena\nHotu me jaya-maṅgalaṃ",
+      "english": "I seek no other refuge.\nThe Buddha is my supreme refuge.\nBy the power of this truth,\nmay I be blessed with victory and well-being.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "29–30"
+    },
+    {
+      "id": "pe-056",
+      "number": 56,
+      "pali": "Uttamaṅgena vandehaṃ\nPādapansu varuttamaṃ\nBuddhe yo khalito doso\nBuddho khamatu taṃ mamaṃ",
+      "english": "With bowed head, I offer homage\nto the sacred dust at the Buddha’s feet.\nFor any wrong I have done towards the Buddha,\nmay the Awakened One forgive me.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "29–30"
+    }
+  ]
+}

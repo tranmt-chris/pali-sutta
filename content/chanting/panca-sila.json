@@ -1,0 +1,55 @@
+{
+  "id": "panca-sila",
+  "title": "The Five Precepts",
+  "paliTitle": "Pañca Sīla",
+  "order": 4,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-034",
+      "number": 34,
+      "pali": "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi",
+      "english": "I undertake the training precept to refrain from taking\nlife.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "19–20"
+    },
+    {
+      "id": "pe-035",
+      "number": 35,
+      "pali": "Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi",
+      "english": "I undertake the training precept to refrain from taking\nwhat has not been given.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "19–20"
+    },
+    {
+      "id": "pe-036",
+      "number": 36,
+      "pali": "Kāmesu micchācārā veramaṇī sikkhāpadaṃ\nsamādiyāmi",
+      "english": "I undertake the training precept to refrain from sexual\nmisconduct.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "19–20"
+    },
+    {
+      "id": "pe-037",
+      "number": 37,
+      "pali": "Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi",
+      "english": "I undertake the training precept to refrain from false\nspeech.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "19–20"
+    },
+    {
+      "id": "pe-038",
+      "number": 38,
+      "pali": "Surā meraya majja pamādaṭṭhānā veramaṇī\nsikkhāpadaṃ samādiyāmi",
+      "english": "I undertake the training precept to refrain from\nintoxicants that lead to heedlessness.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "19–20"
+    }
+  ]
+}

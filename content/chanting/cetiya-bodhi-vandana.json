@@ -1,0 +1,37 @@
+{
+  "id": "cetiya-bodhi-vandana",
+  "title": "Salutation to the Cetiyas and Bodhi Tree",
+  "paliTitle": "Cetiya Bodhi Vandanā",
+  "order": 9,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-066",
+      "number": 66,
+      "pali": "Vandāmi cetiyaṃ sabbaṃ\nSabbaṭṭhānesu patiṭṭhitaṃ\nSārīrikadhātu-mahābodhiṃ\nBuddharūpaṃ sakalaṃ sadā",
+      "english": "I pay homage to every shrine,\nwherever it may stand,\nto the sacred relics and the great Bodhi tree,\nand always to all images of the Buddha.",
+      "paliHeading": "CETIYA VANDANĀ",
+      "englishHeading": "HOMAGE TO THE CETIYAS",
+      "sourcePages": "37–38"
+    },
+    {
+      "id": "pe-067",
+      "number": 67,
+      "pali": "Yassa mūle nisinno va\nSabbāri vijayaṃ akā\nPatto sabbaññutaṃ satthā\nVande taṃ bodhipādapaṃ",
+      "english": "Beneath this tree, seated at its root,\nthe Teacher overcame all obstacles\nand attained perfect awakening.\nTo that Bodhi tree, I offer homage.",
+      "paliHeading": "BODHI VANDANĀ",
+      "englishHeading": "HOMAGE TO THE BODHI TREE",
+      "sourcePages": "37–38"
+    },
+    {
+      "id": "pe-068",
+      "number": 68,
+      "pali": "Ime ete mahā-Bodhī\nLokanāthena pūjitā\nAhaṃ pi te namassāmi\nBodhirāja namatthu te\nSādhu ! Sādhu ! Sādhu !",
+      "english": "To these great trees of awakening,\nhonoured by the Teacher of the world,\nI, too, offer reverent homage.\nHomage to you, great Bodhi tree.\nExcellent! Excellent! Excellent!",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "37–38"
+    }
+  ]
+}

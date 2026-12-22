@@ -1,0 +1,37 @@
+{
+  "id": "chatta-vimana-gatha",
+  "title": "The Triple Gem",
+  "paliTitle": "Chatta Vimāna Gāthā",
+  "order": 20,
+  "group": "Parittas",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-147",
+      "number": 147,
+      "pali": "Yo vadatampavaro manujesu\nSakyamunī Bhagavā katakicco\nPāragato balavīriyasamaṅgī\nTaṃ sugataṃ saraṇatthamupemi",
+      "english": "To the foremost teacher among human beings,\nthe Sakyan Sage, the Blessed One who has fulfilled\nhis task,\ngone beyond, endowed with strength and energy:\nI take refuge in you, the Well-Gone One.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "85–86"
+    },
+    {
+      "id": "pe-148",
+      "number": 148,
+      "pali": "Rāgavirāgaṃ anejaṃ asokaṃ\nDhammaṃ asaṅkhataṃ appaṭikūlaṃ\nMadhuramimaṃ paguṇaṃ suvibhattaṃ\nDhammaṃ imaṃ saraṇatthamupemi",
+      "english": "Free from passion, craving and sorrow,\nthe unconditioned Dhamma is sublime,\nsweet, well mastered and clearly explained.\nIn this Dhamma, I take refuge.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "85–86"
+    },
+    {
+      "id": "pe-149",
+      "number": 149,
+      "pali": "Yattha ca dinnaṃ mahapphalamāhu\nCatūsu sucīsu purisayugesu\nAṭṭha ca puggaladhammadasā te\nSaṅghamimaṃ saraṇatthamupemi",
+      "english": "Gifts offered to them are said to bear abundant fruit:\nthe four pure pairs of noble persons,\nthe eight individuals who have seen the Dhamma.\nIn this Saṅgha, I take refuge.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "85–86"
+    }
+  ]
+}

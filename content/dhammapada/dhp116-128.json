@@ -1,0 +1,129 @@
+{
+  "id": "dhp116-128",
+  "title": "Wickedness",
+  "paliTitle": "Pāpavagga",
+  "order": 9,
+  "group": "Dhammapada",
+  "source": "SuttaCentral · Mahāsaṅgīti Pāli · Bhikkhu Sujato, CC0",
+  "sourceUrl": "https://suttacentral.net/dhp116-128/en/sujato",
+  "sections": [
+    {
+      "id": "dhp-116",
+      "number": 116,
+      "pali": "Abhittharetha kalyāṇe,\npāpā cittaṁ nivāraye;\nDandhañhi karoto puññaṁ,\npāpasmiṁ ramatī mano.",
+      "english": "Rush to do good,\nshield your mind from evil;\nfor when you’re slow to do good,\nyour thoughts delight in wickedness.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "Dhp 116"
+    },
+    {
+      "id": "dhp-117",
+      "number": 117,
+      "pali": "Pāpañce puriso kayirā,\nNa naṁ kayirā punappunaṁ;\nNa tamhi chandaṁ kayirātha,\nDukkho pāpassa uccayo.",
+      "english": "If you do something bad,\ndon’t do it again and again,\ndon’t set your heart on it,\nfor piling up evil is suffering.",
+      "paliHeading": "Seyyasakattheravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 117"
+    },
+    {
+      "id": "dhp-118",
+      "number": 118,
+      "pali": "Puññañce puriso kayirā,\nkayirā naṁ punappunaṁ;\nTamhi chandaṁ kayirātha,\nsukho puññassa uccayo.",
+      "english": "If you do something good,\ndo it again and again,\nset your heart on it,\nfor piling up goodness is joyful.",
+      "paliHeading": "Lājadevadhītāvatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 118"
+    },
+    {
+      "id": "dhp-119",
+      "number": 119,
+      "pali": "Pāpopi passati bhadraṁ,\nYāva pāpaṁ na paccati;\nYadā ca paccati pāpaṁ,\nAtha pāpo pāpāni passati.",
+      "english": "Even the wicked see good things,\nso long as their wickedness has not ripened.\nBut as soon as that wickedness ripens,\nthen the wicked see wicked things.",
+      "paliHeading": "Anāthapiṇḍikaseṭṭhivatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 119"
+    },
+    {
+      "id": "dhp-120",
+      "number": 120,
+      "pali": "Bhadropi passati pāpaṁ,\nYāva bhadraṁ na paccati;\nYadā ca paccati bhadraṁ,\nAtha bhadro bhadrāni passati.",
+      "english": "Even the good see wicked things,\nso long as their goodness has not ripened.\nBut as soon as that goodness ripens,\nthen the good see good things.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "Dhp 120"
+    },
+    {
+      "id": "dhp-121",
+      "number": 121,
+      "pali": "Māvamaññetha pāpassa,\nna mantaṁ āgamissati;\nUdabindunipātena,\nudakumbhopi pūrati;\nBālo pūrati pāpassa,\nthokaṁ thokampi ācinaṁ.",
+      "english": "Think not lightly of evil,\nthat it won’t come back to you.\nThe pot is filled with water\nfalling drop by drop;\nthe fool is filled with wickedness\npiled up bit by bit.",
+      "paliHeading": "Asaññataparikkhāravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 121"
+    },
+    {
+      "id": "dhp-122",
+      "number": 122,
+      "pali": "Māvamaññetha puññassa,\nna mandaṁ āgamissati;\nUdabindunipātena,\nudakumbhopi pūrati;\nDhīro pūrati puññassa,\nthokaṁ thokampi ācinaṁ.",
+      "english": "Think not lightly of goodness,\nthat it won’t come back to you.\nThe pot is filled with water\nfalling drop by drop;\nthe attentive one is filled with goodness\npiled up bit by bit.",
+      "paliHeading": "Biḷālapādakaseṭṭhivatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 122"
+    },
+    {
+      "id": "dhp-123",
+      "number": 123,
+      "pali": "Vāṇijova bhayaṁ maggaṁ,\nappasattho mahaddhano;\nVisaṁ jīvitukāmova,\npāpāni parivajjaye.",
+      "english": "Avoid wickedness,\nas a merchant with rich cargo and small escort\nwould avoid a dangerous road,\nor one who loves life would avoid drinking poison.",
+      "paliHeading": "Mahādhanavāṇijavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 123"
+    },
+    {
+      "id": "dhp-124",
+      "number": 124,
+      "pali": "Pāṇimhi ce vaṇo nāssa,\nhareyya pāṇinā visaṁ;\nNābbaṇaṁ visamanveti,\nnatthi pāpaṁ akubbato.",
+      "english": "You can carry poison in your hand\nif it has no wound,\nfor poison does not infect without a wound;\nnothing bad happens unless you do bad.",
+      "paliHeading": "Kukkuṭamittanesādavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 124"
+    },
+    {
+      "id": "dhp-125",
+      "number": 125,
+      "pali": "Yo appaduṭṭhassa narassa dussati,\nSuddhassa posassa anaṅgaṇassa;\nTameva bālaṁ pacceti pāpaṁ,\nSukhumo rajo paṭivātaṁva khitto.",
+      "english": "Whoever wrongs a man who has done no wrong,\na pure man who has not a blemish,\nthe evil backfires on the fool,\nlike fine dust thrown upwind.",
+      "paliHeading": "Kokasunakhaluddakavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 125"
+    },
+    {
+      "id": "dhp-126",
+      "number": 126,
+      "pali": "Gabbhameke uppajjanti,\nnirayaṁ pāpakammino;\nSaggaṁ sugatino yanti,\nparinibbanti anāsavā.",
+      "english": "Some are born in a womb;\nevildoers go to hell;\nthe virtuous go to heaven;\nthe undefiled are fully extinguished.",
+      "paliHeading": "Maṇikārakulūpakatissattheravatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 126"
+    },
+    {
+      "id": "dhp-127",
+      "number": 127,
+      "pali": "Na antalikkhe na samuddamajjhe,\nNa pabbatānaṁ vivaraṁ pavissa;\nNa vijjatī so jagatippadeso,\nYatthaṭṭhito mucceyya pāpakammā.",
+      "english": "Not in midair, nor mid-ocean,\nnor hiding in a mountain cleft;\nyou’ll find no place on the planet\nto escape your wicked deeds.",
+      "paliHeading": "Tayojanavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 127"
+    },
+    {
+      "id": "dhp-128",
+      "number": 128,
+      "pali": "Na antalikkhe na samuddamajjhe,\nNa pabbatānaṁ vivaraṁ pavissa;\nNa vijjatī so jagatippadeso,\nYatthaṭṭhitaṁ nappasaheyya maccu.",
+      "english": "Not in midair, nor mid-ocean,\nnor hiding in a mountain cleft;\nyou’ll find no place on the planet\nwhere you won’t be vanquished by death.",
+      "paliHeading": "Suppabuddhasakyavatthu",
+      "englishHeading": "",
+      "sourcePages": "Dhp 128"
+    }
+  ],
+  "paliAppendix": "Pāpavaggo navamo."
+}

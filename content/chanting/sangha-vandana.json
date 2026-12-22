@@ -1,0 +1,55 @@
+{
+  "id": "sangha-vandana",
+  "title": "Homage to the Saṅgha",
+  "paliTitle": "Saṅgha Vandanā",
+  "order": 8,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-061",
+      "number": 61,
+      "pali": "Supaṭipanno Bhagavato sāvaka-saṅgho\nUjupaṭipanno Bhagavato sāvaka-saṅgho\nÑāyapaṭipanno Bhagavato sāvaka-saṅgho\nSāmīcipaṭipanno Bhagavato sāvaka-saṅgho",
+      "english": "The Blessed One’s disciples have practised well.\nThe Blessed One’s disciples have practised directly.\nThe Blessed One’s disciples have practised wisely.\nThe Blessed One’s disciples have practised properly.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "33–34"
+    },
+    {
+      "id": "pe-062",
+      "number": 62,
+      "pali": "Yadidaṃ cattāri purisa-yugāni\nAṭṭhapurisa puggalā\nEsa Bhagavato sāvakasaṅgho\nĀhuneyyo\nPāhuṇeyyo\nDakkhiṇeyyo\nAñjalikaraṇīyo\nAnuttaraṃ puññakkhettaṃ lokassā’ti",
+      "english": "These are the four pairs of persons,\nthe eight kinds of noble individuals.\nThis community of the Blessed One’s disciples is\nworthy of offerings,\nworthy of hospitality,\nworthy of gifts,\nworthy of reverent homage,\nan unsurpassed field of merit for the world.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "33–34"
+    },
+    {
+      "id": "pe-063",
+      "number": 63,
+      "pali": "Saṅghaṃ jīvitaṃ yāva nibbānaṃ\nsaraṇaṃ gacchāmi\nYe ca saṅghā atītā ca\nYe ca saṅghā anāgatā\nPaccuppannā ca ye saṅghā\nAhaṃ vandāmi sabbadā",
+      "english": "Throughout my life, until I reach Nibbāna,\nI take refuge in the Saṅgha.\nTo the Saṅgha of the past,\nthe Saṅgha yet to come,\nand the Saṅgha of the present,\nI offer homage every day.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "35–36"
+    },
+    {
+      "id": "pe-064",
+      "number": 64,
+      "pali": "Natthi me saraṇaṃ aññaṃ\nSaṅgho me saraṇaṃ varaṃ\nEtena sacca-vajjena\nHotu me jaya-maṅgalaṃ",
+      "english": "I seek no other refuge.\nThe Saṅgha is my supreme refuge.\nBy the power of this truth,\nmay I be blessed with victory and well-being.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "35–36"
+    },
+    {
+      "id": "pe-065",
+      "number": 65,
+      "pali": "Uttamaṅgena vandehaṃ\nSaṅghaṃ ca tividhottamaṃ\nSaṅghe yo khalito doso\nSaṅgho khamatu taṃ mamaṃ",
+      "english": "With bowed head, I offer homage\nto the Saṅgha, unsurpassed in its three aspects.\nFor any wrong I have done towards the Saṅgha,\nmay the Saṅgha forgive me.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "35–36"
+    }
+  ]
+}

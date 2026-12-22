@@ -1,0 +1,55 @@
+{
+  "id": "triple-gem-vandana",
+  "title": "Homage to the Buddha, Dhamma and Saṅgha",
+  "paliTitle": "Buddha, Dhamma and Saṅgha Vandanā",
+  "order": 12,
+  "group": "Parittas",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-076",
+      "number": 76,
+      "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n(repeat three times)",
+      "english": "Homage to the Blessed One, the Worthy One,\nthe Fully Awakened One.\n(repeat three times)",
+      "paliHeading": "BUDDHA VANDANĀ",
+      "englishHeading": "HOMAGE TO THE BUDDHA",
+      "sourcePages": "43–44"
+    },
+    {
+      "id": "pe-077",
+      "number": 77,
+      "pali": "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho\nVijjā-caraṇa-sampanno Sugato Lokavidū\nAnuttaro Purisa-damma-sārathi\nSatthā Deva-manussānaṃ\nBuddho bhagavāti",
+      "english": "The Blessed One is worthy and fully awakened,\nwise and virtuous, well gone, a knower of worlds,\nan unsurpassed guide for those ready to be trained,\nteacher of devas and human beings,\nawakened and blessed.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "43–44"
+    },
+    {
+      "id": "pe-078",
+      "number": 78,
+      "pali": "Svākkhāto Bhagavatā Dhammo\nSandiṭṭhiko\nAkāliko\nEhipassiko\nOpanayiko\nPaccattaṃ veditabbo Viññūhīti",
+      "english": "The Dhamma is well taught by the Blessed One,\nto be known through direct experience,\nnot delayed in its results,\ninviting us to come and see,\nleading onwards,\nto be personally understood by the wise.",
+      "paliHeading": "DHAMMA VANDANĀ",
+      "englishHeading": "HOMAGE TO THE DHAMMA",
+      "sourcePages": "43–44"
+    },
+    {
+      "id": "pe-079",
+      "number": 79,
+      "pali": "Supaṭipanno Bhagavato sāvaka-saṅgho,\nUjupaṭipanno Bhagavato sāvaka-saṅgho,\nÑāyapaṭipanno Bhagavato sāvaka-saṅgho,\nSāmīcipaṭipanno Bhagavato sāvaka-saṅgho,",
+      "english": "The Blessed One’s disciples have practised well.\nThe Blessed One’s disciples have practised directly.\nThe Blessed One’s disciples have practised wisely.\nThe Blessed One’s disciples have practised properly.",
+      "paliHeading": "SAṄGHA VANDANĀ",
+      "englishHeading": "HOMAGE TO THE SAṄGHA",
+      "sourcePages": "45–46"
+    },
+    {
+      "id": "pe-080",
+      "number": 80,
+      "pali": "Yadidaṃ cattāri purisa-yugāni\nAṭṭhapurisa puggalā\nEsa Bhagavato sāvakasaṅgho\nĀhuneyyo\nPāhuṇeyyo\nDakkhiṇeyyo\nAñjalikaraṇīyo\nAnuttaraṃ puññakkhettaṃ lokassā’ti",
+      "english": "These are the four pairs of persons,\nthe eight kinds of noble individuals.\nThis community of the Blessed One’s disciples is\nworthy of offerings,\nworthy of hospitality,\nworthy of gifts,\nworthy of reverent homage,\nan unsurpassed field of merit for the world.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "45–46"
+    }
+  ]
+}

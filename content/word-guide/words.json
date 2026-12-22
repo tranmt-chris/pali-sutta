@@ -1,0 +1,884 @@
+{
+  "items": [
+    {
+      "word": "karaṇīyamatthakusalena",
+      "meaning": "what should be done by one skilled in what is beneficial",
+      "grammar": "Compound: karaṇīya + attha + kusala; instrumental singular"
+    },
+    {
+      "word": "yanta",
+      "meaning": "which / that",
+      "grammar": "Relative expression; contextual meaning"
+    },
+    {
+      "word": "santaṃ",
+      "meaning": "peaceful",
+      "grammar": "Adjective · accusative singular"
+    },
+    {
+      "word": "padaṃ",
+      "meaning": "state; goal",
+      "grammar": "Noun · accusative singular"
+    },
+    {
+      "word": "abhisamecca",
+      "meaning": "having fully understood / realized",
+      "grammar": "Absolutive"
+    },
+    {
+      "word": "sakko",
+      "meaning": "capable",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "ujū",
+      "meaning": "straight; upright",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "ca",
+      "meaning": "and; also",
+      "grammar": "Conjunction"
+    },
+    {
+      "word": "suhujū",
+      "meaning": "very upright",
+      "grammar": "su + ujū"
+    },
+    {
+      "word": "suvaco",
+      "meaning": "easy to speak to; receptive to admonition",
+      "grammar": "Adjective · nominative singular"
+    },
+    {
+      "word": "cassa",
+      "meaning": "and one should be",
+      "grammar": "ca + assa (optative of as)"
+    },
+    {
+      "word": "mudu",
+      "meaning": "gentle; soft",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "anatimānī",
+      "meaning": "not conceited",
+      "grammar": "an- + atimānī"
+    },
+    {
+      "word": "santussako",
+      "meaning": "contented",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "subharo",
+      "meaning": "easy to support",
+      "grammar": "su + bhara"
+    },
+    {
+      "word": "appakicco",
+      "meaning": "having few duties",
+      "grammar": "appa + kicca"
+    },
+    {
+      "word": "sallahukavutti",
+      "meaning": "living lightly; simple livelihood",
+      "grammar": "Compound"
+    },
+    {
+      "word": "santindriyo",
+      "meaning": "with calm faculties",
+      "grammar": "santa + indriya"
+    },
+    {
+      "word": "nipako",
+      "meaning": "discerning; prudent",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "appagabbho",
+      "meaning": "not impudent",
+      "grammar": "Negative adjective"
+    },
+    {
+      "word": "kulesvananugiddho",
+      "meaning": "not attached to families",
+      "grammar": "kulesu + ananugiddha"
+    },
+    {
+      "word": "na",
+      "meaning": "not",
+      "grammar": "Negative particle"
+    },
+    {
+      "word": "khuddaṃ",
+      "meaning": "small; petty",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "samācare",
+      "meaning": "should practice; should do",
+      "grammar": "Verb · optative"
+    },
+    {
+      "word": "kiñci",
+      "meaning": "anything; something",
+      "grammar": "Indefinite pronoun"
+    },
+    {
+      "word": "yena",
+      "meaning": "by which; for which",
+      "grammar": "Relative pronoun · instrumental"
+    },
+    {
+      "word": "viññū",
+      "meaning": "wise; discerning people",
+      "grammar": "Adjective used substantivally"
+    },
+    {
+      "word": "pare",
+      "meaning": "others",
+      "grammar": "Pronoun"
+    },
+    {
+      "word": "upavadeyyuṃ",
+      "meaning": "would reproach",
+      "grammar": "Verb · optative plural"
+    },
+    {
+      "word": "sukhino",
+      "meaning": "happy",
+      "grammar": "Adjective · plural"
+    },
+    {
+      "word": "vā",
+      "meaning": "or; either",
+      "grammar": "Conjunction"
+    },
+    {
+      "word": "khemino",
+      "meaning": "safe; secure",
+      "grammar": "Adjective · plural"
+    },
+    {
+      "word": "hontu",
+      "meaning": "may they be",
+      "grammar": "Verb · imperative plural"
+    },
+    {
+      "word": "sabbe",
+      "meaning": "all",
+      "grammar": "Adjective · plural"
+    },
+    {
+      "word": "sattā",
+      "meaning": "beings",
+      "grammar": "Noun · plural"
+    },
+    {
+      "word": "bhavantu",
+      "meaning": "may they become / be",
+      "grammar": "Verb · imperative plural"
+    },
+    {
+      "word": "sukhitattā",
+      "meaning": "happy at heart",
+      "grammar": "Compound: sukhita + atta"
+    },
+    {
+      "word": "ye",
+      "meaning": "who; those which",
+      "grammar": "Relative pronoun"
+    },
+    {
+      "word": "keci",
+      "meaning": "whatever; any",
+      "grammar": "Indefinite pronoun"
+    },
+    {
+      "word": "pāṇabhūtatthi",
+      "meaning": "living beings that exist",
+      "grammar": "Compound/sandhi: pāṇabhūtā + atthi"
+    },
+    {
+      "word": "tasā",
+      "meaning": "frail; moving",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "thāvarā",
+      "meaning": "firm; stable",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "anavasesā",
+      "meaning": "without remainder; all without exception",
+      "grammar": "an- + avasesa"
+    },
+    {
+      "word": "dīghā",
+      "meaning": "long",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "mahantā",
+      "meaning": "large; great",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "majjhimā",
+      "meaning": "medium",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "rassakā",
+      "meaning": "short",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "aṇukathūlā",
+      "meaning": "tiny and coarse",
+      "grammar": "Compound: aṇuka + thūla"
+    },
+    {
+      "word": "diṭṭhā",
+      "meaning": "seen",
+      "grammar": "Past participle"
+    },
+    {
+      "word": "yeva",
+      "meaning": "indeed which; which alone",
+      "grammar": "ye + eva"
+    },
+    {
+      "word": "adiṭṭhā",
+      "meaning": "unseen",
+      "grammar": "a- + diṭṭha"
+    },
+    {
+      "word": "dūre",
+      "meaning": "far away",
+      "grammar": "Adverb / locative"
+    },
+    {
+      "word": "vasanti",
+      "meaning": "they dwell",
+      "grammar": "Verb · present plural"
+    },
+    {
+      "word": "avidūre",
+      "meaning": "not far; nearby",
+      "grammar": "a- + vidūra"
+    },
+    {
+      "word": "bhūtā",
+      "meaning": "born; beings",
+      "grammar": "Past participle / noun"
+    },
+    {
+      "word": "sambhavesī",
+      "meaning": "seeking birth",
+      "grammar": "Compound"
+    },
+    {
+      "word": "paro",
+      "meaning": "another",
+      "grammar": "Pronoun"
+    },
+    {
+      "word": "paraṃ",
+      "meaning": "another",
+      "grammar": "Accusative"
+    },
+    {
+      "word": "nikubbetha",
+      "meaning": "should deceive",
+      "grammar": "Verb · optative"
+    },
+    {
+      "word": "nātimaññetha",
+      "meaning": "should not despise",
+      "grammar": "na + atimaññetha"
+    },
+    {
+      "word": "katthaci",
+      "meaning": "anywhere",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "byārosanā",
+      "meaning": "through anger",
+      "grammar": "Noun"
+    },
+    {
+      "word": "paṭighasaññā",
+      "meaning": "perception of hostility",
+      "grammar": "Compound"
+    },
+    {
+      "word": "nāññamaññassa",
+      "meaning": "not toward one another",
+      "grammar": "na + aññamaññassa"
+    },
+    {
+      "word": "dukkhamiccheyya",
+      "meaning": "should wish suffering",
+      "grammar": "dukkhaṃ + iccheyya"
+    },
+    {
+      "word": "asevanā",
+      "meaning": "not associating",
+      "grammar": "a- + sevanā"
+    },
+    {
+      "word": "bālānaṃ",
+      "meaning": "of fools",
+      "grammar": "Genitive plural"
+    },
+    {
+      "word": "paṇḍitānañca",
+      "meaning": "and of the wise",
+      "grammar": "paṇḍitānaṃ + ca"
+    },
+    {
+      "word": "sevanā",
+      "meaning": "association",
+      "grammar": "Noun"
+    },
+    {
+      "word": "pūjā",
+      "meaning": "honour; veneration",
+      "grammar": "Noun"
+    },
+    {
+      "word": "pūjaneyyānaṃ",
+      "meaning": "of those worthy of honour",
+      "grammar": "Genitive plural"
+    },
+    {
+      "word": "etaṃ",
+      "meaning": "this",
+      "grammar": "Pronoun"
+    },
+    {
+      "word": "maṅgalamuttamaṃ",
+      "meaning": "highest blessing",
+      "grammar": "maṅgalaṃ + uttamaṃ"
+    },
+    {
+      "word": "patirūpadesavāso",
+      "meaning": "dwelling in a suitable region",
+      "grammar": "Compound"
+    },
+    {
+      "word": "pubbe",
+      "meaning": "formerly; previously",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "katapuññatā",
+      "meaning": "having performed merit",
+      "grammar": "Compound"
+    },
+    {
+      "word": "attasammāpaṇidhi",
+      "meaning": "rightly directing oneself",
+      "grammar": "Compound"
+    },
+    {
+      "word": "bāhusaccañca",
+      "meaning": "much learning, and",
+      "grammar": "bāhusaccaṃ + ca"
+    },
+    {
+      "word": "sippañca",
+      "meaning": "skill, and",
+      "grammar": "sippaṃ + ca"
+    },
+    {
+      "word": "vinayo",
+      "meaning": "discipline",
+      "grammar": "Noun"
+    },
+    {
+      "word": "susikkhito",
+      "meaning": "well-trained",
+      "grammar": "su + sikkhita"
+    },
+    {
+      "word": "subhāsitā",
+      "meaning": "well spoken",
+      "grammar": "su + bhāsita"
+    },
+    {
+      "word": "yā",
+      "meaning": "which",
+      "grammar": "Relative pronoun"
+    },
+    {
+      "word": "vācā",
+      "meaning": "speech",
+      "grammar": "Noun"
+    },
+    {
+      "word": "mātāpituupaṭṭhānaṃ",
+      "meaning": "care for mother and father",
+      "grammar": "Compound"
+    },
+    {
+      "word": "puttadārassa",
+      "meaning": "of children and spouse",
+      "grammar": "Genitive singular compound"
+    },
+    {
+      "word": "saṅgaho",
+      "meaning": "support; caring for",
+      "grammar": "Noun"
+    },
+    {
+      "word": "anākulā",
+      "meaning": "not confused; orderly",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "kammantā",
+      "meaning": "activities; work",
+      "grammar": "Noun · plural"
+    },
+    {
+      "word": "yānīdha",
+      "meaning": "whatever here",
+      "grammar": "yāni + idha"
+    },
+    {
+      "word": "bhūtāni",
+      "meaning": "beings",
+      "grammar": "Noun · plural"
+    },
+    {
+      "word": "samāgatāni",
+      "meaning": "assembled; come together",
+      "grammar": "Past participle"
+    },
+    {
+      "word": "bhummāni",
+      "meaning": "terrestrial; of the earth",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "yāni",
+      "meaning": "which; whatever",
+      "grammar": "Relative pronoun"
+    },
+    {
+      "word": "va",
+      "meaning": "or",
+      "grammar": "Particle"
+    },
+    {
+      "word": "antalikkhe",
+      "meaning": "in the sky",
+      "grammar": "Locative singular"
+    },
+    {
+      "word": "sabbeva",
+      "meaning": "all indeed",
+      "grammar": "sabbe + eva"
+    },
+    {
+      "word": "sumanā",
+      "meaning": "glad; joyful",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "atho",
+      "meaning": "and then; also",
+      "grammar": "Particle"
+    },
+    {
+      "word": "pi",
+      "meaning": "also; even",
+      "grammar": "Particle"
+    },
+    {
+      "word": "sakkacca",
+      "meaning": "carefully; respectfully",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "suṇantu",
+      "meaning": "may they listen",
+      "grammar": "Imperative plural"
+    },
+    {
+      "word": "bhāsitaṃ",
+      "meaning": "what is spoken",
+      "grammar": "Past participle used as noun"
+    },
+    {
+      "word": "tasmā",
+      "meaning": "therefore",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "hi",
+      "meaning": "indeed; for",
+      "grammar": "Particle"
+    },
+    {
+      "word": "nisāmetha",
+      "meaning": "listen attentively",
+      "grammar": "Imperative plural"
+    },
+    {
+      "word": "mettaṃ",
+      "meaning": "loving-kindness",
+      "grammar": "Noun"
+    },
+    {
+      "word": "karotha",
+      "meaning": "do; practise",
+      "grammar": "Imperative plural"
+    },
+    {
+      "word": "mānusiyā",
+      "meaning": "human",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "pajāya",
+      "meaning": "towards the people",
+      "grammar": "Noun · dative singular"
+    },
+    {
+      "word": "divā",
+      "meaning": "by day",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "ratto",
+      "meaning": "by night",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "haranti",
+      "meaning": "they bring",
+      "grammar": "Present plural"
+    },
+    {
+      "word": "baliṃ",
+      "meaning": "offering",
+      "grammar": "Accusative singular"
+    },
+    {
+      "word": "ne",
+      "meaning": "them",
+      "grammar": "Pronoun"
+    },
+    {
+      "word": "rakkhatha",
+      "meaning": "protect",
+      "grammar": "Imperative plural"
+    },
+    {
+      "word": "appamattā",
+      "meaning": "diligent; heedful",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "namo",
+      "meaning": "homage; reverence",
+      "grammar": "Indeclinable"
+    },
+    {
+      "word": "tassa",
+      "meaning": "to him; to that",
+      "grammar": "Pronoun · dative/genitive singular"
+    },
+    {
+      "word": "bhagavato",
+      "meaning": "to the Blessed One",
+      "grammar": "Noun · dative/genitive singular"
+    },
+    {
+      "word": "arahato",
+      "meaning": "to the Worthy One",
+      "grammar": "Noun · dative/genitive singular"
+    },
+    {
+      "word": "sammāsambuddhassa",
+      "meaning": "to the perfectly awakened one",
+      "grammar": "Compound · dative/genitive singular"
+    },
+    {
+      "word": "buddhaṃ",
+      "meaning": "the Buddha",
+      "grammar": "Accusative singular"
+    },
+    {
+      "word": "saraṇaṃ",
+      "meaning": "refuge; shelter",
+      "grammar": "Accusative singular"
+    },
+    {
+      "word": "gacchāmi",
+      "meaning": "I go",
+      "grammar": "Present · first person singular"
+    },
+    {
+      "word": "dhammaṃ",
+      "meaning": "the Dhamma; teaching",
+      "grammar": "Accusative singular"
+    },
+    {
+      "word": "saṅghaṃ",
+      "meaning": "the Sangha; community",
+      "grammar": "Accusative singular"
+    },
+    {
+      "word": "dutiyampi",
+      "meaning": "for the second time also",
+      "grammar": "dutiyaṃ + pi"
+    },
+    {
+      "word": "tatiyampi",
+      "meaning": "for the third time also",
+      "grammar": "tatiyaṃ + pi"
+    },
+    {
+      "word": "iti",
+      "meaning": "thus",
+      "grammar": "Particle"
+    },
+    {
+      "word": "so",
+      "meaning": "he; that one",
+      "grammar": "Pronoun"
+    },
+    {
+      "word": "bhagavā",
+      "meaning": "the Blessed One",
+      "grammar": "Nominative singular"
+    },
+    {
+      "word": "arahaṃ",
+      "meaning": "worthy; arahant",
+      "grammar": "Nominative singular"
+    },
+    {
+      "word": "sammāsambuddho",
+      "meaning": "perfectly awakened",
+      "grammar": "Compound"
+    },
+    {
+      "word": "vijjācaraṇasampanno",
+      "meaning": "accomplished in knowledge and conduct",
+      "grammar": "vijjā + caraṇa + sampanna"
+    },
+    {
+      "word": "sugato",
+      "meaning": "well-gone",
+      "grammar": "su + gata"
+    },
+    {
+      "word": "lokavidū",
+      "meaning": "knower of the world",
+      "grammar": "loka + vidū"
+    },
+    {
+      "word": "anuttaro",
+      "meaning": "unsurpassed",
+      "grammar": "an- + uttara"
+    },
+    {
+      "word": "purisadammasārathi",
+      "meaning": "trainer of persons to be tamed",
+      "grammar": "purisa + damma + sārathi"
+    },
+    {
+      "word": "satthā",
+      "meaning": "teacher",
+      "grammar": "Noun · nominative singular"
+    },
+    {
+      "word": "devamanussānaṃ",
+      "meaning": "of gods and humans",
+      "grammar": "deva + manussa"
+    },
+    {
+      "word": "buddho",
+      "meaning": "awakened one",
+      "grammar": "Nominative singular"
+    },
+    {
+      "word": "bhagavāti",
+      "meaning": "the Blessed One (end of quotation)",
+      "grammar": "bhagavā + ti"
+    },
+    {
+      "word": "vayadhammā",
+      "meaning": "subject to decay",
+      "grammar": "vaya + dhamma"
+    },
+    {
+      "word": "saṅkhārā",
+      "meaning": "conditioned formations",
+      "grammar": "Noun · nominative plural"
+    },
+    {
+      "word": "appamādena",
+      "meaning": "with heedfulness",
+      "grammar": "Instrumental singular"
+    },
+    {
+      "word": "sampādetha",
+      "meaning": "accomplish; strive",
+      "grammar": "Imperative plural"
+    },
+    {
+      "word": "idha",
+      "meaning": "here",
+      "grammar": "Adverb"
+    },
+    {
+      "word": "bhikkhave",
+      "meaning": "monks; mendicants",
+      "grammar": "Vocative plural"
+    },
+    {
+      "word": "bhikkhu",
+      "meaning": "monk; mendicant",
+      "grammar": "Nominative singular"
+    },
+    {
+      "word": "kāye",
+      "meaning": "in the body",
+      "grammar": "Locative singular"
+    },
+    {
+      "word": "kāyānupassī",
+      "meaning": "contemplating the body",
+      "grammar": "kāya + anupassin"
+    },
+    {
+      "word": "viharati",
+      "meaning": "dwells; lives",
+      "grammar": "Present singular"
+    },
+    {
+      "word": "ātāpī",
+      "meaning": "ardent",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "sampajāno",
+      "meaning": "clearly comprehending",
+      "grammar": "Present participle"
+    },
+    {
+      "word": "satimā",
+      "meaning": "mindful",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "vineyya",
+      "meaning": "having removed; having subdued",
+      "grammar": "Absolutive"
+    },
+    {
+      "word": "loke",
+      "meaning": "in regard to the world",
+      "grammar": "Locative singular"
+    },
+    {
+      "word": "abhijjhādomanassaṃ",
+      "meaning": "covetousness and displeasure",
+      "grammar": "abhijjhā + domanassa"
+    },
+    {
+      "word": "idaṃ",
+      "meaning": "this",
+      "grammar": "Pronoun"
+    },
+    {
+      "word": "kho",
+      "meaning": "indeed; emphatic particle",
+      "grammar": "Particle often omitted"
+    },
+    {
+      "word": "pana",
+      "meaning": "now; then; however",
+      "grammar": "Particle often omitted"
+    },
+    {
+      "word": "dukkhanirodhagāminī",
+      "meaning": "leading to the cessation of suffering",
+      "grammar": "dukkha + nirodha + gāminī"
+    },
+    {
+      "word": "paṭipadā",
+      "meaning": "practice; way",
+      "grammar": "Noun"
+    },
+    {
+      "word": "ariyasaccaṃ",
+      "meaning": "Noble Truth",
+      "grammar": "ariya + sacca"
+    },
+    {
+      "word": "ayameva",
+      "meaning": "this very; just this",
+      "grammar": "ayaṃ + eva"
+    },
+    {
+      "word": "ariyo",
+      "meaning": "noble",
+      "grammar": "Adjective"
+    },
+    {
+      "word": "aṭṭhaṅgiko",
+      "meaning": "eight-factored",
+      "grammar": "aṭṭha + aṅga"
+    },
+    {
+      "word": "maggo",
+      "meaning": "path",
+      "grammar": "Noun"
+    },
+    {
+      "word": "mā",
+      "meaning": "do not",
+      "grammar": "Prohibitive particle"
+    },
+    {
+      "word": "anussavena",
+      "meaning": "by oral tradition",
+      "grammar": "Instrumental singular"
+    },
+    {
+      "word": "paramparāya",
+      "meaning": "by transmission; lineage",
+      "grammar": "Instrumental singular"
+    },
+    {
+      "word": "itikirāya",
+      "meaning": "by hearsay",
+      "grammar": "Instrumental singular"
+    },
+    {
+      "word": "piṭakasampadānena",
+      "meaning": "by a collection of texts",
+      "grammar": "Instrumental singular compound"
+    },
+    {
+      "word": "takkahetu",
+      "meaning": "by reason of logic",
+      "grammar": "Compound"
+    },
+    {
+      "word": "nayahetu",
+      "meaning": "by reason of inference",
+      "grammar": "Compound"
+    }
+  ]
+}

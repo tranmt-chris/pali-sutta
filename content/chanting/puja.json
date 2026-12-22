@@ -1,0 +1,136 @@
+{
+  "id": "puja",
+  "title": "Offerings",
+  "paliTitle": "Pūjā",
+  "order": 5,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-039",
+      "number": 39,
+      "pali": "Ghana-sārappa-dittena\nDīpena tama-dhansinā\nTiloka dīpaṃ sambuddhaṃ\nPūjayāmi tamo nudaṃ",
+      "english": "With these brightly shining lights,\nwhich dispel the darkness,\nI honour the Fully Awakened One, light of the three\nworlds,\nwho dispels the darkness of ignorance.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "21–22"
+    },
+    {
+      "id": "pe-040",
+      "number": 40,
+      "pali": "Adhivāsetu no bhante\nPānīyaṃ parikappitaṃ\nAnukampaṃ upādāya\nPaṭigganhātu muttamaṃ",
+      "english": "Venerable Blessed One, please accept\nthis offering of water prepared for you.\nIn your great compassion,\nmay you receive this excellent offering.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "21–22"
+    },
+    {
+      "id": "pe-041",
+      "number": 41,
+      "pali": "Adhivāsetu no bhante\nBhojanaṃ parikappitaṃ\nAnukampaṃ upādāya\nPaṭiggaṇhātu muttamaṃ",
+      "english": "Venerable Blessed One, please accept\nthis offering of food prepared for you.\nIn your great compassion,\nmay you receive this excellent offering.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "21–22"
+    },
+    {
+      "id": "pe-042",
+      "number": 42,
+      "pali": "Adhivāsetu no bhante\nPānakaṃ parikappitaṃ\nAnukampaṃ upādāya\nPaṭiggaṇhātu muttamaṃ",
+      "english": "Venerable Blessed One, please accept\nthis offering of fruit juice prepared for you.\nIn your great compassion,\nmay you receive this excellent offering.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "23–24"
+    },
+    {
+      "id": "pe-043",
+      "number": 43,
+      "pali": "Nāgavalli dalūpetaṃ\nCunna pūga samāyutaṃ\nTāmbūlaṃ paṭigahātu\nSataṃ pūjemidaṃ jino",
+      "english": "With betel leaves,\naccompanied by lime and areca nut,\nmay you accept this offering of betel.\nWith this, I honour the victorious Buddha.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "23–24"
+    },
+    {
+      "id": "pe-044",
+      "number": 44,
+      "pali": "Gandha sambhāra yuttena\nDhūpenāhaṃ sugandhinā\nPūjaye pūjanīyaṃ taṃ\nPūjā bhājana muttamaṃ",
+      "english": "With this fragrant incense,\nprepared from sweet-smelling substances,\nI honour the one worthy of homage,\nthe supreme recipient of reverent offerings.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "23–24"
+    },
+    {
+      "id": "pe-045",
+      "number": 45,
+      "pali": "Vaṇṇa-gandha-guṇopetaṃ\nEtaṃ kusuma-santatiṃ\nPūjayāmi munindassa\nSirī-pāda-saroruhe",
+      "english": "Beautiful in colour, fragrance and quality,\nthese carefully chosen flowers\nI offer in homage to the Noble Sage,\nat his sacred lotus-like feet.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "25–26"
+    },
+    {
+      "id": "pe-046",
+      "number": 46,
+      "pali": "Pūjemi Buddhaṃ kusumena-nena\nPuññena-metena ca hotu mokkhaṃ\nPupphaṃ milāyāti yathā idaṃ me\nKāyo tathā yāti vināsa bhāvaṃ",
+      "english": "With these flowers, I honour the Buddha.\nMay the merit of this offering lead to liberation.\nJust as these flowers will fade,\nthis body, too, is subject to decay.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "25–26"
+    },
+    {
+      "id": "pe-047",
+      "number": 47,
+      "pali": "Nirodha-samāpattito uṭṭhahitvā viya\nNisinnassa Bhagavato Arahato\nSammā-sambuddhassa",
+      "english": "As though emerging from the peace of cessation,\nthe Blessed One is seated, worthy,\nand fully awakened.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "25–26"
+    },
+    {
+      "id": "pe-048",
+      "number": 48,
+      "pali": "Puppha-midaṃ pūjemi,\nPūjemi, pūjemi.",
+      "english": "With these flowers, I offer reverent homage.\nAgain and again, I offer reverent homage.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "25–26"
+    },
+    {
+      "id": "pe-049",
+      "number": 49,
+      "pali": "Idaṃ puppha-pūjanaṃ\nBuddha Pacceka-Buddha\nAgga-sāvaka Mahā-sāvaka\nArahantānaṃ sabhāva-sīlaṃ\nAhampi tesaṃ anuvattako homi",
+      "english": "This reverent offering of flowers\nwas practised by Buddhas, independently awakened\nBuddhas,\nchief disciples and great disciples,\nand was the natural practice of arahants.\nI, too, follow their example.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "25–26"
+    },
+    {
+      "id": "pe-050",
+      "number": 50,
+      "pali": "Idaṃ pupphaṃ dāni\nVaṇṇenapi suvaṇṇaṃ\nGandhenapi sugandhaṃ\nSaṇṭhānenapi susaṇṭhānaṃ\nKhippameva dubbaṇṇaṃ\nDuggandhaṃ dussaṇṭhānaṃ\nAniccataṃ pāpuṇissati",
+      "english": "These flowers now display\nbeautiful colours,\na sweet fragrance,\nand lovely forms.\nYet soon their colours will fade,\ntheir fragrance and beauty will be lost,\nand they will reveal their impermanence.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "27–28"
+    },
+    {
+      "id": "pe-051",
+      "number": 51,
+      "pali": "Eva’meva sabbe-saṅkhārā aniccā\nSabbe saṅkhārā dukkhā\nSabbe dhammā anattā’ti",
+      "english": "So, too, all conditioned things are impermanent;\nall conditioned things are unsatisfactory;\nall phenomena, without exception, are not self.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "27–28"
+    },
+    {
+      "id": "pe-052",
+      "number": 52,
+      "pali": "Iminā vandanā-mānanā-pūjā\npaṭi-pattiyānubhāvena\nĀsavakkhayo hotu\nSabba-dukkhā pamuccissāmī’ti",
+      "english": "Through this homage, reverence and offering,\nand through the power of practice,\nmay the taints come to an end.\nMay I be freed from all suffering.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "27–28"
+    }
+  ]
+}

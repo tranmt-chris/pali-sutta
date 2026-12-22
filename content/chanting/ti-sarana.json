@@ -1,0 +1,46 @@
+{
+  "id": "ti-sarana",
+  "title": "The Three Refuges",
+  "paliTitle": "Ti-saraṇa",
+  "order": 3,
+  "group": "Buddha Pūjā",
+  "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "sections": [
+    {
+      "id": "pe-030",
+      "number": 30,
+      "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n(repeat three times)",
+      "english": "Homage to the Blessed One, the Worthy One,\nthe Fully Awakened One.\n(repeat three times)",
+      "paliHeading": "NAMASKĀRA",
+      "englishHeading": "HOMAGE",
+      "sourcePages": "17–18"
+    },
+    {
+      "id": "pe-031",
+      "number": 31,
+      "pali": "Buddhaṃ saraṇaṃ gacchāmi\nDhammaṃ saraṇaṃ gacchāmi\nSaṅghaṃ saraṇaṃ gacchāmi",
+      "english": "I take refuge in the Buddha.\nI take refuge in the Dhamma.\nI take refuge in the Saṅgha.",
+      "paliHeading": "TI-SARAṆA",
+      "englishHeading": "THE THREE REFUGES",
+      "sourcePages": "17–18"
+    },
+    {
+      "id": "pe-032",
+      "number": 32,
+      "pali": "Dutiyampi Buddhaṃ saraṇaṃ gacchāmi\nDutiyampi Dhammaṃ saraṇaṃ gacchāmi\nDutiyampi Saṅghaṃ saraṇaṃ gacchāmi",
+      "english": "For the second time, I take refuge in the Buddha.\nFor the second time, I take refuge in the Dhamma.\nFor the second time, I take refuge in the Saṅgha.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "17–18"
+    },
+    {
+      "id": "pe-033",
+      "number": 33,
+      "pali": "Tatiyampi Buddhaṃ saraṇaṃ gacchāmi\nTatiyampi Dhammaṃ saraṇaṃ gacchāmi\nTatiyampi Saṅghaṃ saraṇaṃ gacchāmi",
+      "english": "For the third time, I take refuge in the Buddha.\nFor the third time, I take refuge in the Dhamma.\nFor the third time, I take refuge in the Saṅgha.",
+      "paliHeading": "",
+      "englishHeading": "",
+      "sourcePages": "17–18"
+    }
+  ]
+}

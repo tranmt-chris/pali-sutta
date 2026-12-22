@@ -1,0 +1,96 @@
+settings:
+  content:
+    merge: true
+media:
+  - name: audio
+    label: Chanting audio
+    input: assets/audio
+    output: /assets/audio
+    categories: [audio]
+    rename: safe
+content:
+  - name: chanting
+    label: Chanting book
+    type: collection
+    path: content/chanting
+    format: json
+    filename: '{fields.id}.json'
+    view:
+      fields: [order, paliTitle, title, group]
+      primary: paliTitle
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields: &text_fields
+      - { name: id, label: Stable text ID, type: string, required: true, description: Preserve this ID when updating existing content. }
+      - { name: title, label: English title, type: string, required: true }
+      - { name: paliTitle, label: Pāli title, type: string, required: true }
+      - { name: order, type: number, required: true }
+      - { name: group, type: string, required: true }
+      - { name: source, type: string }
+      - { name: sourceUrl, type: string }
+      - name: sections
+        label: Numbered passages
+        type: object
+        list: true
+        fields:
+          - { name: id, label: Stable section ID, type: string, required: true }
+          - { name: number, label: Passage / verse number, type: number, required: true }
+          - { name: paliHeading, label: Pāli subsection, type: string }
+          - { name: englishHeading, label: English subsection, type: string }
+          - { name: pali, label: Pāli text, type: text, required: true }
+          - { name: english, label: English translation, type: text, required: true }
+          - { name: sourcePages, label: Original reference, type: string }
+      - { name: paliAppendix, label: Pāli colophon / appendix, type: text }
+      - { name: englishAppendix, label: English colophon / appendix, type: text }
+  - name: dhammapada
+    label: Dhammapada
+    type: collection
+    path: content/dhammapada
+    format: json
+    filename: '{fields.id}.json'
+    view:
+      fields: [order, paliTitle, title]
+      primary: paliTitle
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields: *text_fields
+  - name: recordings
+    label: Chanting recordings
+    type: collection
+    path: content/recordings
+    format: json
+    filename: '{fields.id}.json'
+    view:
+      fields: [title, textId, speaker, duration, draft]
+      primary: title
+    fields:
+      - { name: id, label: Recording ID, type: string, required: true }
+      - { name: title, label: Recording name, type: string, required: true }
+      - { name: textId, label: Text ID (from text entry), type: string, required: true }
+      - { name: speaker, label: Chanter / tradition, type: string }
+      - { name: draft, label: Draft, type: boolean, default: true }
+      - { name: duration, label: Length in seconds, type: number, required: true }
+      - name: audio
+        label: Audio recording
+        type: file
+        options: { media: audio, categories: [audio] }
+      - name: markers
+        label: Synchronized section markers
+        type: object
+        list: true
+        fields:
+          - { name: sectionId, label: Stable section ID, type: string, required: true }
+          - { name: start, label: Start time (seconds), type: number, required: true }
+  - name: word-guide
+    label: Pāli word guide
+    type: file
+    path: content/word-guide/words.json
+    format: json
+    fields:
+      - name: items
+        type: object
+        list: true
+        fields:
+          - { name: word, type: string, required: true }
+          - { name: meaning, type: string, required: true }
+          - { name: grammar, type: text }
