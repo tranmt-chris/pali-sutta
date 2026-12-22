@@ -4,11 +4,11 @@ A quiet, responsive, read-only Pāli reader/PWA on GitHub Pages. Pages CMS is th
 
 ## Library
 
-- **Sutta** — Chants first, then the five Nikāyas. Dhammapada is under Khuddaka Nikāya. The Maṅgala, Ratana and Mettā Suttas are listed under Chants, Khuddakapāṭha and Suttanipāta using the same text IDs. These links show the chanting-book edition; the source and reference remain available under Reading options. Empty Nikāyas await imported texts.
+- **Sutta** — Chants first, then the five Nikāyas. Dhammapada is under Khuddaka Nikāya. The Maṅgala, Ratana and Mettā Suttas are listed under Chants, Khuddakapāṭha and Suttanipāta using the same text IDs. These links show the chanting-book edition; source attribution is preserved below. Empty Nikāyas await imported texts.
 - **Collections** — curated lists of existing text IDs, created by the admin. The initial list contains all 20 chapters of The Path of Emancipation.
 - **Favourite** — separately save individual suttas/chants and whole collections on this device.
 
-The reader hides the library tabs and displays one passage at a time. Tap a word to reveal its existing dictionary entry, tap it again to close, tap the page count to jump, or use arrows/swipe to turn a page. English is off by default and can be enabled per text in Reading options. Text size and appearance are also in Reading options. Only when a published recording exists does the menu offer Listen to chanting; the compact audio player appears after selecting it. Playback position drives automatic page turns using the recording's markers.
+The reader hides the library tabs and displays one passage at a time. Tap a word to reveal its existing dictionary entry, tap it again to close, tap the page count to jump, or use arrows/swipe to turn a page. English is off by default. The translation switch and dark appearance switch in Reading options take effect immediately, stay open while editing, and save the choice across texts and visits. Text size is also in Reading options. In a collection, the next page after the last passage opens the next text at its first passage; previous page at the beginning opens the previous text at its last passage. Only when a published recording exists does the menu offer Listen to chanting; the compact audio player appears after selecting it. Playback position drives automatic page turns using the recording's markers.
 
 There is no public audio upload, recording studio, microphone recording, content editor or admin login in this application. Browser storage is used solely for reader preferences, favourites and reading progress. No existing local audio database is read or modified.
 
@@ -63,4 +63,4 @@ GitHub is public: committed content, including audio and draft JSON, is visible 
 
 [Dhammapada, Bhikkhu Sujato](https://suttacentral.net/edition/dhp/pli/ms) and the Mahāsaṅgīti Pāli root text, sourced from [SuttaCentral Bilara data, published branch](https://github.com/suttacentral/bilara-data/tree/published), imported 22 Dec 2026. The English translation is dedicated to the public domain by [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). All 26 chapters and 423 verses are included, with original colophons preserved separately. The canonical locations of the three paritta suttas use the Khuddakapāṭha and Suttanipāta references; the reader reuses the chanting-book transcription, not a second edition.
 
-The word guide includes the 176 initial draft entries. Unannotated forms are explicitly identified, not guessed. Any translation highlighting uses exact available gloss matches and is not a complete word-by-word grammatical alignment.
+The word guide includes the 176 initial draft entries. Unannotated forms are explicitly identified, not guessed. The dictionary is independent of the English translation; no English word matching or highlighting is performed.

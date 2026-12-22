@@ -26,3 +26,16 @@ export function validateMarkers(markers, duration, sections) {
   }
   return true;
 }
+
+// Collection paging uses the admin-defined order rather than individual reading history.
+export function collectionNeighbor(textIds, currentId, direction) {
+  if (!Array.isArray(textIds) || ![-1, 1].includes(direction)) return null;
+  const index = textIds.indexOf(currentId);
+  return index < 0 ? null : textIds[index + direction] ?? null;
+}
+export function initialReaderPage(sectionCount, savedPosition, edge) {
+  const last = Math.max(0, sectionCount - 1);
+  if (edge === 'first') return 0;
+  if (edge === 'last') return last;
+  return Math.min(last, Math.max(0, Math.trunc(Number(savedPosition) || 0)));
+}
