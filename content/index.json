@@ -750,9 +750,9 @@
   },
   "compilations": [
     {
-      "id": "path-of-emancipation",
-      "title": "The Path of Emancipation",
-      "description": "Buddha Pūjā and Parittas",
+      "id": "buddha-puja",
+      "title": "Buddha Pūjā",
+      "description": "Buddha Pūjā according to path of emancipation",
       "order": 1,
       "textIds": [
         "buddha-vandana",
@@ -765,7 +765,15 @@
         "sangha-vandana",
         "cetiya-bodhi-vandana",
         "sharing-merit",
-        "khamapana",
+        "khamapana"
+      ]
+    },
+    {
+      "id": "path-parritas",
+      "title": "Parritas",
+      "description": "",
+      "order": 1,
+      "textIds": [
         "triple-gem-vandana",
         "jaya-mangala-gatha",
         "mangala-sutta",
@@ -776,7 +784,104 @@
         "khamapana-paritta",
         "chatta-vimana-gatha"
       ]
+    },
+    {
+      "id": "travel-chanting",
+      "title": "Travel Chanting",
+      "description": "",
+      "order": 1,
+      "textIds": [
+        "ti-sarana",
+        "panca-sila",
+        "triple-gem-vandana",
+        "khamapana-paritta"
+      ]
     }
   ],
-  "recordings": []
+  "recordings": [
+    {
+      "id": "atthavisati",
+      "textId": "twenty-eight-buddhas",
+      "title": "atthavisati",
+      "speaker": "Bhante Suneetha",
+      "parts": [
+        {
+          "audio": "/assets/audio/atthavisati-sugata-vandana.mp3",
+          "duration": 161,
+          "firstSectionId": "pe-022",
+          "lastSectionId": "pe-029",
+          "markers": [
+            {
+              "sectionId": "pe-022",
+              "start": 7
+            },
+            {
+              "sectionId": "pe-023",
+              "start": 27
+            },
+            {
+              "sectionId": "pe-024",
+              "start": 46
+            },
+            {
+              "sectionId": "pe-025",
+              "start": 65
+            },
+            {
+              "sectionId": "pe-026",
+              "start": 82
+            },
+            {
+              "sectionId": "pe-027",
+              "start": 101
+            },
+            {
+              "sectionId": "pe-028",
+              "start": 120
+            },
+            {
+              "sectionId": "pe-029",
+              "start": 140
+            }
+          ]
+        }
+      ],
+      "audio": "/assets/audio/atthavisati-sugata-vandana.mp3",
+      "duration": 161,
+      "markers": [
+        {
+          "sectionId": "pe-022",
+          "start": 7
+        },
+        {
+          "sectionId": "pe-023",
+          "start": 27
+        },
+        {
+          "sectionId": "pe-024",
+          "start": 46
+        },
+        {
+          "sectionId": "pe-025",
+          "start": 65
+        },
+        {
+          "sectionId": "pe-026",
+          "start": 82
+        },
+        {
+          "sectionId": "pe-027",
+          "start": 101
+        },
+        {
+          "sectionId": "pe-028",
+          "start": 120
+        },
+        {
+          "sectionId": "pe-029",
+          "start": 140
+        }
+      ]
+    }
+  ]
 }

@@ -30,30 +30,18 @@ Texts live under `content/chanting`, `content/dhammapada`, and `content/suttas` 
 
 Collections under `content/collections` contain an ordered list of existing `textId` values. Reuse the original ID instead of duplicating a text. Set `draft: false` to display a collection.
 
-### Publish synchronized audio (admin only)
+### Edit chanting audio and timestamps in the text itself (admin only)
 
-1. Record a chant externally or obtain an authorized audio recording.
-2. In Pages CMS, open **Chanting recordings** and create an entry. Select the audio file using the configured audio media library. Enter the stable text ID, recording title, duration in seconds, and optional chanter.
-3. For each synchronized section, play the recording externally and add a marker containing the exact stable section ID and its start time in seconds. Markers must be in the same order as the passages, strictly increasing, and within the recording duration. Partial markers are supported; auto-follow only jumps at marked sections.
-4. Review the timing, switch off Draft, and save. GitHub Actions validates the recording and publishes the updated site. No sample audio or fabricated timestamps are shipped.
+In Pages CMS open **Chanting book**, **Dhammapada** or **Other canonical suttas**, then open the text.
 
-Example schema (illustrative times only):
+1. Under **Chanting recording**, enter an optional title and chanter. Keep **Publish chanting audio** off while preparing the audio.
+2. Expand the passage where the first MP3 begins. In **Start a new audio file**, upload or select that MP3 from the media library.
+3. Enter the passage start time in **Start time in current audio**, in minutes:seconds (e.g. `1:41`), hours:minutes:seconds, or seconds. Decimal seconds are accepted. The optional new file duration is in seconds.
+4. Expand each following passage and enter its start time beside the Pāli and English. Leave the file field empty to continue the previous file. Leave the timestamp blank if not timed. No section IDs or separate recording entry are needed.
+5. For a long text split across MP3s, select the next file in the passage where it starts, then restart timestamps relative to that file. The reader automatically loads the correct file when navigating between parts and plays the next part at the end.
+6. Turn **Publish chanting audio** on and save. The workflow validates audio paths and any supplied markers. Playback is available even with no timestamps; automatic page changes occur at supplied markers, or at the start of the next audio part when following is enabled.
 
-```json
-{
-  "id": "mangala-example",
-  "title": "Maṅgala Sutta chanting",
-  "textId": "mangala-sutta",
-  "speaker": "Chanter name",
-  "audio": "/assets/audio/mangala-example.mp3",
-  "duration": 100,
-  "draft": false,
-  "markers": [
-    {"sectionId": "pe-090", "start": 0},
-    {"sectionId": "pe-091", "start": 12.5}
-  ]
-}
-```
+The previous **Legacy recordings (optional)** collection remains supported for standalone recordings or additional chanting versions. Don't publish the archived Atthavisati legacy entry alongside its migrated integrated recording. Existing text ID and section ID values are retained automatically; do not change them.
 
 GitHub is public: committed content, including audio and draft JSON, is visible to anyone who visits the repository, although drafts do not appear in the reader index. Confirm recording rights before committing. For large collections of audio, use an HTTPS audio hosting service and set the recording's audio URL accordingly via the JSON source. Only published recordings appear in the public player; cached reading text supports offline use but streaming audio may need a connection.
 

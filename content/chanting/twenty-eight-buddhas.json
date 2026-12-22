@@ -13,7 +13,10 @@
       "english": "I bow to Taṇhaṅkara, the Buddha.\nI bow to Medhaṅkara, the sage.\nI bow to Saraṇaṅkara, the sage.\nI bow to Dīpaṅkara, the victorious one.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "13–14"
+      "sourcePages": "13–14",
+      "audioFile": "/assets/audio/atthavisati-sugata-vandana.mp3",
+      "audioDuration": 161,
+      "audioTimestamp": "0:07"
     },
     {
       "id": "pe-023",
@@ -22,7 +25,8 @@
       "english": "I bow to Koṇḍañña, the teacher.\nI bow to Maṅgala, the leader.\nI bow to Sumana, the fully awakened one.\nI bow to Revata, the leader.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "13–14"
+      "sourcePages": "13–14",
+      "audioTimestamp": "0:27"
     },
     {
       "id": "pe-024",
@@ -31,7 +35,8 @@
       "english": "I bow to Sobhita, the fully awakened one.\nI bow to Anomadassī, the sage.\nI bow to Paduma, the awakened one.\nI bow to Nārada, the leader.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "13–14"
+      "sourcePages": "13–14",
+      "audioTimestamp": "0:46"
     },
     {
       "id": "pe-025",
@@ -40,7 +45,8 @@
       "english": "I bow to Padumuttara, the sage.\nI bow to Sumedha, the leader.\nI bow to Sujāta, the fully awakened one.\nI bow to Piyadassī, the sage.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "13–14"
+      "sourcePages": "13–14",
+      "audioTimestamp": "1:05"
     },
     {
       "id": "pe-026",
@@ -49,7 +55,8 @@
       "english": "I bow to Atthadassī, the sage.\nI bow to Dhammadassī, the victorious one.\nI bow to Siddhattha, the teacher.\nI bow to Tissa, the great sage.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "15–16"
+      "sourcePages": "15–16",
+      "audioTimestamp": "1:22"
     },
     {
       "id": "pe-027",
@@ -58,7 +65,8 @@
       "english": "I bow to Phussa, the great hero.\nI bow to Vipassī, the leader.\nI bow to Sikhī, the great sage.\nI bow to Vessabhū, the leader.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "15–16"
+      "sourcePages": "15–16",
+      "audioTimestamp": "1:41"
     },
     {
       "id": "pe-028",
@@ -67,7 +75,8 @@
       "english": "I bow to Kakusandha, the sage.\nI bow to Koṇāgamana, the leader.\nI bow to Kassapa, the well-gone one.\nI bow to Gotama, the leader.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "15–16"
+      "sourcePages": "15–16",
+      "audioTimestamp": "2:00"
     },
     {
       "id": "pe-029",
@@ -76,7 +85,14 @@
       "english": "To these twenty-eight Buddhas,\nwho show the way to deathless Nibbāna,\nI always bow my head in homage.\nMay they always protect me.",
       "paliHeading": "",
       "englishHeading": "",
-      "sourcePages": "15–16"
+      "sourcePages": "15–16",
+      "audioTimestamp": "2:20"
     }
-  ]
+  ],
+  "chantingAudio": {
+    "id": "atthavisati",
+    "published": true,
+    "title": "atthavisati",
+    "speaker": "Bhante Suneetha"
+  }
 }

@@ -17,11 +17,11 @@ export function markerEnd(record, sectionId, duration) {
 }
 export function validateMarkers(markers, duration, sections) {
   const order = new Map(sections.map((section, index) => [section.id, index]));
-  if (!Number.isFinite(duration) || duration <= 0 || !Array.isArray(markers) || !markers.length) return false;
+  if ((duration != null && (!Number.isFinite(duration) || duration <= 0)) || !Array.isArray(markers)) return false;
   let priorTime = -1, priorSection = -1;
   for (const m of markers) {
     const pos = order.get(m.sectionId);
-    if (pos == null || pos <= priorSection || !Number.isFinite(m.start) || m.start < 0 || m.start >= duration || m.start <= priorTime) return false;
+    if (pos == null || pos <= priorSection || !Number.isFinite(m.start) || m.start < 0 || (duration != null && m.start >= duration) || m.start <= priorTime) return false;
     priorTime = m.start; priorSection = pos;
   }
   return true;
@@ -38,4 +38,51 @@ export function initialReaderPage(sectionCount, savedPosition, edge) {
   if (edge === 'first') return 0;
   if (edge === 'last') return last;
   return Math.min(last, Math.max(0, Math.trunc(Number(savedPosition) || 0)));
+}
+
+// CMS stores a timestamp beside the passage, not as an externally typed ID.
+// Accept seconds or M:SS / H:MM:SS with an optional fraction.
+export function parseTimestamp(value) {
+  if(value == null || String(value).trim()==='') return null;
+  const v=String(value).trim();
+  if(/^\d+(?:\.\d+)?$/.test(v)) return Number(v);
+  if(!/^\d+(?::[0-5]\d){1,2}(?:\.\d+)?$/.test(v)) return NaN;
+  return v.split(':').reduce((total,unit)=>total*60+Number(unit),0);
+}
+
+// A new file on a passage starts an audio part; subsequent passages inherit it.
+export function embeddedRecording(text) {
+  const config=text.chantingAudio;
+  if(!config?.published) return null;
+  const parts=[];
+  let part=null;
+  for(const section of text.sections){
+    const file=section.audioFile;
+    const start=parseTimestamp(section.audioTimestamp);
+    if(file){
+      part={audio:file,duration:section.audioDuration==null||section.audioDuration===''?null:Number(section.audioDuration),firstSectionId:section.id,lastSectionId:section.id,markers:[]};
+      parts.push(part);
+    }
+    if(!part){
+      if(start!==null)throw Error('Timestamp before first audio file at section '+section.number);
+      continue;
+    }
+    part.lastSectionId=section.id;
+    if(start!==null)part.markers.push({sectionId:section.id,start});
+  }
+  if(!parts.length)return null;
+  return {id:config.id||text.id+'-chanting',textId:text.id,title:config.title||text.paliTitle,speaker:config.speaker||'',parts};
+}
+export function recordingParts(record,sections){
+  if(!record)return [];
+  return record.parts?.length?record.parts:[{audio:record.audio,duration:record.duration,firstSectionId:sections[0]?.id,lastSectionId:sections.at(-1)?.id,markers:record.markers??[]}];
+}
+export function partForSection(parts,sections,sectionId){
+  const index=sections.findIndex(s=>s.id===sectionId);
+  if(index<0)return -1;
+  return parts.findIndex(part=>{
+    const first=sections.findIndex(s=>s.id===part.firstSectionId);
+    const last=sections.findIndex(s=>s.id===part.lastSectionId);
+    return first>=0&&index>=first&&index<=last;
+  });
 }

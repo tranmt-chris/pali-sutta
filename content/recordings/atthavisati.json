@@ -3,7 +3,7 @@
   "title": "atthavisati",
   "textId": "twenty-eight-buddhas",
   "speaker": "Bhante Suneetha",
-  "draft": false,
+  "draft": true,
   "duration": 161,
   "audio": "/assets/audio/atthavisati-sugata-vandana.mp3",
   "markers": [
@@ -39,5 +39,6 @@
       "sectionId": "pe-029",
       "start": 140
     }
-  ]
+  ],
+  "migratedTo": "content/chanting/twenty-eight-buddhas.json"
 }

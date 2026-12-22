@@ -46,10 +46,21 @@ content:
                 - { label: Khuddaka Nikāya, value: kn }
           - { name: book, label: Book or division, type: string, required: true }
           - { name: reference, label: Canonical reference, type: string }
-      - name: sections
-        label: Numbered passages
+      - name: chantingAudio
+        label: Chanting recording
         type: object
-        list: true
+        fields:
+          - { name: id, label: Existing recording ID, type: string, hidden: true }
+          - { name: published, label: Publish chanting audio, type: boolean, default: false, description: Enable after adding the first MP3 in a passage below. }
+          - { name: title, label: Recording title, type: string }
+          - { name: speaker, label: Chanter / tradition, type: string }
+      - name: sections
+        label: Passages and audio timestamps
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: 'Passage {number} · {audioTimestamp}'
         fields:
           - { name: id, label: Stable section ID, type: string, required: true }
           - { name: number, label: Passage / verse number, type: number, required: true }
@@ -57,6 +68,19 @@ content:
           - { name: englishHeading, label: English subsection, type: string }
           - { name: pali, label: Pāli text, type: text, required: true }
           - { name: english, label: English translation, type: text, required: true }
+          - name: audioFile
+            label: Start a new audio file
+            description: Select an MP3 only at the passage where this file begins. Leave blank to continue the previous file.
+            type: file
+            options: { media: audio, categories: [audio] }
+          - name: audioTimestamp
+            label: Start time in current audio
+            type: string
+            description: Enter M:SS (e.g. 1:41), H:MM:SS or seconds. Leave blank if not yet timed. Start times reset for each new file.
+            pattern:
+              regex: '^(?:[0-9]+(?:\.[0-9]+)?|[0-9]+(?::[0-5][0-9]){1,2}(?:\.[0-9]+)?)?$'
+              message: Enter minutes:seconds or seconds.
+          - { name: audioDuration, label: New file length in seconds (optional), type: number, description: Only enter when starting a new file. Playback can read the length automatically. }
           - { name: sourcePages, label: Original reference, type: string }
       - { name: paliAppendix, label: Pāli colophon / appendix, type: text }
       - { name: englishAppendix, label: English colophon / appendix, type: text }
@@ -106,7 +130,7 @@ content:
         fields:
           - { name: textId, label: Existing stable text ID, type: string, required: true }
   - name: recordings
-    label: Chanting recordings
+    label: Legacy recordings (optional)
     type: collection
     path: content/recordings
     format: json

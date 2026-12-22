@@ -25,3 +25,29 @@ test('collection transitions open first or last section while direct links resum
  assert.equal(initialReaderPage(7,-2,null),0);
  assert.equal(initialReaderPage(1,null,'last'),0);
 });
+
+import {parseTimestamp,embeddedRecording,recordingParts,partForSection} from '../sync.mjs';
+test('timestamp strings accept seconds, M:SS and H:MM:SS; blanks are optional',()=>{
+ assert.equal(parseTimestamp('1:41'),101);
+ assert.equal(parseTimestamp('1:02:03.5'),3723.5);
+ assert.equal(parseTimestamp('0'),0);
+ assert.equal(parseTimestamp('  '),null);
+ assert.ok(Number.isNaN(parseTimestamp('1:72')));
+});
+test('embedded recording builds ordered parts using passage positions, no manually entered IDs',()=>{
+ const t={id:'test',paliTitle:'Chant',chantingAudio:{published:true},sections:[
+ {id:'s1',audioFile:'/assets/audio/a.mp3',audioTimestamp:'0:07',audioDuration:30},
+ {id:'s2',audioTimestamp:'0:17'},
+ {id:'s3',audioFile:'/assets/audio/b.mp3'},
+ {id:'s4'}
+ ]};
+ const r=embeddedRecording(t);assert.equal(r.parts.length,2);
+ assert.deepEqual(r.parts[0].markers,[{sectionId:'s1',start:7},{sectionId:'s2',start:17}]);
+ assert.deepEqual(r.parts[1].markers,[]);
+ assert.equal(r.parts[1].duration,null);
+ assert.equal(partForSection(r.parts,t.sections,'s2'),0);
+ assert.equal(partForSection(r.parts,t.sections,'s4'),1);
+ assert.equal(validateMarkers(r.parts[1].markers,r.parts[1].duration,t.sections),true);
+ assert.equal(recordingParts({audio:'legacy.mp3',duration:100,markers:[]},t.sections)[0].lastSectionId,'s4');
+ assert.equal(embeddedRecording({...t,chantingAudio:{published:false}}),null)
+});
