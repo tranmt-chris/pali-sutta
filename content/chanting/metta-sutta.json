@@ -96,5 +96,17 @@
       "englishHeading": "",
       "sourcePages": "75–76"
     }
+  ],
+  "canonical": [
+    {
+      "nikaya": "kn",
+      "book": "Khuddakapāṭha",
+      "reference": "Khp 9"
+    },
+    {
+      "nikaya": "kn",
+      "book": "Suttanipāta",
+      "reference": "Snp 1.8"
+    }
   ]
 }

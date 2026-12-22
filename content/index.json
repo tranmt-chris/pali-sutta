@@ -1,5 +1,5 @@
 {
-  "version": 1,
+  "version": 2,
   "collections": {
     "chanting": [
       {
@@ -11,6 +11,7 @@
         "count": 21,
         "first": 1,
         "last": 21,
+        "canonical": [],
         "path": "content/chanting/buddha-vandana.json"
       },
       {
@@ -22,6 +23,7 @@
         "count": 8,
         "first": 22,
         "last": 29,
+        "canonical": [],
         "path": "content/chanting/twenty-eight-buddhas.json"
       },
       {
@@ -33,6 +35,7 @@
         "count": 4,
         "first": 30,
         "last": 33,
+        "canonical": [],
         "path": "content/chanting/ti-sarana.json"
       },
       {
@@ -44,6 +47,7 @@
         "count": 5,
         "first": 34,
         "last": 38,
+        "canonical": [],
         "path": "content/chanting/panca-sila.json"
       },
       {
@@ -55,6 +59,7 @@
         "count": 14,
         "first": 39,
         "last": 52,
+        "canonical": [],
         "path": "content/chanting/puja.json"
       },
       {
@@ -66,6 +71,7 @@
         "count": 4,
         "first": 53,
         "last": 56,
+        "canonical": [],
         "path": "content/chanting/qualities-of-buddha.json"
       },
       {
@@ -77,6 +83,7 @@
         "count": 4,
         "first": 57,
         "last": 60,
+        "canonical": [],
         "path": "content/chanting/dhamma-vandana.json"
       },
       {
@@ -88,6 +95,7 @@
         "count": 5,
         "first": 61,
         "last": 65,
+        "canonical": [],
         "path": "content/chanting/sangha-vandana.json"
       },
       {
@@ -99,6 +107,7 @@
         "count": 3,
         "first": 66,
         "last": 68,
+        "canonical": [],
         "path": "content/chanting/cetiya-bodhi-vandana.json"
       },
       {
@@ -110,6 +119,7 @@
         "count": 5,
         "first": 69,
         "last": 73,
+        "canonical": [],
         "path": "content/chanting/sharing-merit.json"
       },
       {
@@ -121,6 +131,7 @@
         "count": 2,
         "first": 74,
         "last": 75,
+        "canonical": [],
         "path": "content/chanting/khamapana.json"
       },
       {
@@ -132,6 +143,7 @@
         "count": 5,
         "first": 76,
         "last": 80,
+        "canonical": [],
         "path": "content/chanting/triple-gem-vandana.json"
       },
       {
@@ -143,6 +155,7 @@
         "count": 9,
         "first": 81,
         "last": 89,
+        "canonical": [],
         "path": "content/chanting/jaya-mangala-gatha.json"
       },
       {
@@ -154,6 +167,18 @@
         "count": 15,
         "first": 90,
         "last": 104,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Khuddakapāṭha",
+            "reference": "Khp 5"
+          },
+          {
+            "nikaya": "kn",
+            "book": "Suttanipāta",
+            "reference": "Snp 2.4"
+          }
+        ],
         "path": "content/chanting/mangala-sutta.json"
       },
       {
@@ -165,6 +190,18 @@
         "count": 17,
         "first": 105,
         "last": 121,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Khuddakapāṭha",
+            "reference": "Khp 6"
+          },
+          {
+            "nikaya": "kn",
+            "book": "Suttanipāta",
+            "reference": "Snp 2.1"
+          }
+        ],
         "path": "content/chanting/ratana-sutta.json"
       },
       {
@@ -176,6 +213,18 @@
         "count": 10,
         "first": 122,
         "last": 131,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Khuddakapāṭha",
+            "reference": "Khp 9"
+          },
+          {
+            "nikaya": "kn",
+            "book": "Suttanipāta",
+            "reference": "Snp 1.8"
+          }
+        ],
         "path": "content/chanting/metta-sutta.json"
       },
       {
@@ -187,6 +236,7 @@
         "count": 5,
         "first": 132,
         "last": 136,
+        "canonical": [],
         "path": "content/chanting/deva-merit.json"
       },
       {
@@ -198,6 +248,7 @@
         "count": 8,
         "first": 137,
         "last": 144,
+        "canonical": [],
         "path": "content/chanting/pattanumodana.json"
       },
       {
@@ -209,6 +260,7 @@
         "count": 2,
         "first": 145,
         "last": 146,
+        "canonical": [],
         "path": "content/chanting/khamapana-paritta.json"
       },
       {
@@ -220,6 +272,7 @@
         "count": 3,
         "first": 147,
         "last": 149,
+        "canonical": [],
         "path": "content/chanting/chatta-vimana-gatha.json"
       }
     ],
@@ -233,6 +286,13 @@
         "count": 20,
         "first": 1,
         "last": 20,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 1–20"
+          }
+        ],
         "path": "content/dhammapada/dhp1-20.json"
       },
       {
@@ -244,6 +304,13 @@
         "count": 12,
         "first": 21,
         "last": 32,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 21–32"
+          }
+        ],
         "path": "content/dhammapada/dhp21-32.json"
       },
       {
@@ -255,6 +322,13 @@
         "count": 11,
         "first": 33,
         "last": 43,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 33–43"
+          }
+        ],
         "path": "content/dhammapada/dhp33-43.json"
       },
       {
@@ -266,6 +340,13 @@
         "count": 16,
         "first": 44,
         "last": 59,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 44–59"
+          }
+        ],
         "path": "content/dhammapada/dhp44-59.json"
       },
       {
@@ -277,6 +358,13 @@
         "count": 16,
         "first": 60,
         "last": 75,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 60–75"
+          }
+        ],
         "path": "content/dhammapada/dhp60-75.json"
       },
       {
@@ -288,6 +376,13 @@
         "count": 14,
         "first": 76,
         "last": 89,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 76–89"
+          }
+        ],
         "path": "content/dhammapada/dhp76-89.json"
       },
       {
@@ -299,6 +394,13 @@
         "count": 10,
         "first": 90,
         "last": 99,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 90–99"
+          }
+        ],
         "path": "content/dhammapada/dhp90-99.json"
       },
       {
@@ -310,6 +412,13 @@
         "count": 16,
         "first": 100,
         "last": 115,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 100–115"
+          }
+        ],
         "path": "content/dhammapada/dhp100-115.json"
       },
       {
@@ -321,6 +430,13 @@
         "count": 13,
         "first": 116,
         "last": 128,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 116–128"
+          }
+        ],
         "path": "content/dhammapada/dhp116-128.json"
       },
       {
@@ -332,6 +448,13 @@
         "count": 17,
         "first": 129,
         "last": 145,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 129–145"
+          }
+        ],
         "path": "content/dhammapada/dhp129-145.json"
       },
       {
@@ -343,6 +466,13 @@
         "count": 11,
         "first": 146,
         "last": 156,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 146–156"
+          }
+        ],
         "path": "content/dhammapada/dhp146-156.json"
       },
       {
@@ -354,6 +484,13 @@
         "count": 10,
         "first": 157,
         "last": 166,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 157–166"
+          }
+        ],
         "path": "content/dhammapada/dhp157-166.json"
       },
       {
@@ -365,6 +502,13 @@
         "count": 12,
         "first": 167,
         "last": 178,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 167–178"
+          }
+        ],
         "path": "content/dhammapada/dhp167-178.json"
       },
       {
@@ -376,6 +520,13 @@
         "count": 18,
         "first": 179,
         "last": 196,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 179–196"
+          }
+        ],
         "path": "content/dhammapada/dhp179-196.json"
       },
       {
@@ -387,6 +538,13 @@
         "count": 12,
         "first": 197,
         "last": 208,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 197–208"
+          }
+        ],
         "path": "content/dhammapada/dhp197-208.json"
       },
       {
@@ -398,6 +556,13 @@
         "count": 12,
         "first": 209,
         "last": 220,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 209–220"
+          }
+        ],
         "path": "content/dhammapada/dhp209-220.json"
       },
       {
@@ -409,6 +574,13 @@
         "count": 14,
         "first": 221,
         "last": 234,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 221–234"
+          }
+        ],
         "path": "content/dhammapada/dhp221-234.json"
       },
       {
@@ -420,6 +592,13 @@
         "count": 21,
         "first": 235,
         "last": 255,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 235–255"
+          }
+        ],
         "path": "content/dhammapada/dhp235-255.json"
       },
       {
@@ -431,6 +610,13 @@
         "count": 17,
         "first": 256,
         "last": 272,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 256–272"
+          }
+        ],
         "path": "content/dhammapada/dhp256-272.json"
       },
       {
@@ -442,6 +628,13 @@
         "count": 17,
         "first": 273,
         "last": 289,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 273–289"
+          }
+        ],
         "path": "content/dhammapada/dhp273-289.json"
       },
       {
@@ -453,6 +646,13 @@
         "count": 16,
         "first": 290,
         "last": 305,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 290–305"
+          }
+        ],
         "path": "content/dhammapada/dhp290-305.json"
       },
       {
@@ -464,6 +664,13 @@
         "count": 14,
         "first": 306,
         "last": 319,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 306–319"
+          }
+        ],
         "path": "content/dhammapada/dhp306-319.json"
       },
       {
@@ -475,6 +682,13 @@
         "count": 14,
         "first": 320,
         "last": 333,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 320–333"
+          }
+        ],
         "path": "content/dhammapada/dhp320-333.json"
       },
       {
@@ -486,6 +700,13 @@
         "count": 26,
         "first": 334,
         "last": 359,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 334–359"
+          }
+        ],
         "path": "content/dhammapada/dhp334-359.json"
       },
       {
@@ -497,6 +718,13 @@
         "count": 23,
         "first": 360,
         "last": 382,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 360–382"
+          }
+        ],
         "path": "content/dhammapada/dhp360-382.json"
       },
       {
@@ -508,9 +736,47 @@
         "count": 41,
         "first": 383,
         "last": 423,
+        "canonical": [
+          {
+            "nikaya": "kn",
+            "book": "Dhammapada",
+            "reference": "Dhp 383–423"
+          }
+        ],
         "path": "content/dhammapada/dhp383-423.json"
       }
-    ]
+    ],
+    "suttas": []
   },
+  "compilations": [
+    {
+      "id": "path-of-emancipation",
+      "title": "The Path of Emancipation",
+      "description": "Buddha Pūjā and Parittas",
+      "order": 1,
+      "textIds": [
+        "buddha-vandana",
+        "twenty-eight-buddhas",
+        "ti-sarana",
+        "panca-sila",
+        "puja",
+        "qualities-of-buddha",
+        "dhamma-vandana",
+        "sangha-vandana",
+        "cetiya-bodhi-vandana",
+        "sharing-merit",
+        "khamapana",
+        "triple-gem-vandana",
+        "jaya-mangala-gatha",
+        "mangala-sutta",
+        "ratana-sutta",
+        "metta-sutta",
+        "deva-merit",
+        "pattanumodana",
+        "khamapana-paritta",
+        "chatta-vimana-gatha"
+      ]
+    }
+  ],
   "recordings": []
 }

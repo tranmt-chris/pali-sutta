@@ -1,0 +1,69 @@
+{
+  "id": "path-of-emancipation",
+  "title": "The Path of Emancipation",
+  "description": "Buddha Pūjā and Parittas",
+  "order": 1,
+  "draft": false,
+  "texts": [
+    {
+      "textId": "buddha-vandana"
+    },
+    {
+      "textId": "twenty-eight-buddhas"
+    },
+    {
+      "textId": "ti-sarana"
+    },
+    {
+      "textId": "panca-sila"
+    },
+    {
+      "textId": "puja"
+    },
+    {
+      "textId": "qualities-of-buddha"
+    },
+    {
+      "textId": "dhamma-vandana"
+    },
+    {
+      "textId": "sangha-vandana"
+    },
+    {
+      "textId": "cetiya-bodhi-vandana"
+    },
+    {
+      "textId": "sharing-merit"
+    },
+    {
+      "textId": "khamapana"
+    },
+    {
+      "textId": "triple-gem-vandana"
+    },
+    {
+      "textId": "jaya-mangala-gatha"
+    },
+    {
+      "textId": "mangala-sutta"
+    },
+    {
+      "textId": "ratana-sutta"
+    },
+    {
+      "textId": "metta-sutta"
+    },
+    {
+      "textId": "deva-merit"
+    },
+    {
+      "textId": "pattanumodana"
+    },
+    {
+      "textId": "khamapana-paritta"
+    },
+    {
+      "textId": "chatta-vimana-gatha"
+    }
+  ]
+}

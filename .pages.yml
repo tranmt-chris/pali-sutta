@@ -28,6 +28,24 @@ content:
       - { name: group, type: string, required: true }
       - { name: source, type: string }
       - { name: sourceUrl, type: string }
+      - name: canonical
+        label: Canonical locations (same text, multiple navigation paths)
+        type: object
+        list: true
+        fields:
+          - name: nikaya
+            label: Nikāya
+            type: select
+            required: true
+            options:
+              values:
+                - { label: Dīgha Nikāya, value: dn }
+                - { label: Majjhima Nikāya, value: mn }
+                - { label: Saṃyutta Nikāya, value: sn }
+                - { label: Aṅguttara Nikāya, value: an }
+                - { label: Khuddaka Nikāya, value: kn }
+          - { name: book, label: Book or division, type: string, required: true }
+          - { name: reference, label: Canonical reference, type: string }
       - name: sections
         label: Numbered passages
         type: object
@@ -54,6 +72,39 @@ content:
       sort: [order, title]
       default: { sort: order, order: asc }
     fields: *text_fields
+  - name: suttas
+    label: Other canonical suttas
+    type: collection
+    path: content/suttas
+    format: json
+    filename: '{fields.id}.json'
+    view:
+      fields: [order, paliTitle, title]
+      primary: paliTitle
+      sort: [order, title]
+      default: { sort: order, order: asc }
+    fields: *text_fields
+  - name: collections
+    label: Collections (curated reading lists)
+    type: collection
+    path: content/collections
+    format: json
+    filename: '{fields.id}.json'
+    view:
+      fields: [title, order, draft]
+      primary: title
+    fields:
+      - { name: id, label: Stable collection ID, type: string, required: true }
+      - { name: title, type: string, required: true }
+      - { name: description, type: text }
+      - { name: order, type: number }
+      - { name: draft, type: boolean, default: true }
+      - name: texts
+        label: Texts in reading order
+        type: object
+        list: true
+        fields:
+          - { name: textId, label: Existing stable text ID, type: string, required: true }
   - name: recordings
     label: Chanting recordings
     type: collection

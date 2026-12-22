@@ -141,5 +141,17 @@
       "englishHeading": "",
       "sourcePages": "59–60"
     }
+  ],
+  "canonical": [
+    {
+      "nikaya": "kn",
+      "book": "Khuddakapāṭha",
+      "reference": "Khp 5"
+    },
+    {
+      "nikaya": "kn",
+      "book": "Suttanipāta",
+      "reference": "Snp 2.4"
+    }
   ]
 }
