@@ -6,32 +6,17 @@
   "group": "Buddha Pūjā",
   "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
   "canonical": [],
+  "chantingAudio": {
+    "published": false
+  },
   "sections": [
     {
       "id": "pe-034",
       "number": 34,
       "paliHeading": "",
       "englishHeading": "",
-      "pali": "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi\nAdinnādānā veramaṇī sikkhāpadaṃ samādiyāmi",
-      "english": "I undertake the training precept to refrain from taking\nlife.\nI undertake the training precept to refrain from taking\nwhat has not been given.",
-      "sourcePages": "19–20"
-    },
-    {
-      "id": "pe-036",
-      "number": 36,
-      "paliHeading": "",
-      "englishHeading": "",
-      "pali": "Kāmesu micchācārā veramaṇī sikkhāpadaṃ\nsamādiyāmi\nMusāvādā veramaṇī sikkhāpadaṃ samādiyāmi",
-      "english": "I undertake the training precept to refrain from sexual\nmisconduct.\nI undertake the training precept to refrain from false\nspeech.",
-      "sourcePages": "19–20"
-    },
-    {
-      "id": "pe-038",
-      "number": 38,
-      "paliHeading": "",
-      "englishHeading": "",
-      "pali": "Surā meraya majja pamādaṭṭhānā veramaṇī\nsikkhāpadaṃ samādiyāmi",
-      "english": "I undertake the training precept to refrain from\nintoxicants that lead to heedlessness.",
+      "pali": "Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi\nAdinnādānā veramaṇī sikkhāpadaṃ samādiyāmi\nKāmesu micchācārā veramaṇī sikkhāpadaṃsamādiyāmi\nMusāvādā veramaṇī sikkhāpadaṃ samādiyāmi\nSurā meraya majja pamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi",
+      "english": "I undertake the training precept to refrain from taking life.\nI undertake the training precept to refrain from taking what has not been given.\nI undertake the training precept to refrain from sexual misconduct.\nI undertake the training precept to refrain from false speech.\nI undertake the training precept to refrain from intoxicants that lead to heedlessness.",
       "sourcePages": "19–20"
     }
   ]
