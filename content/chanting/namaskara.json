@@ -1,0 +1,19 @@
+{
+  "id": "namaskara",
+  "title": "homage",
+  "paliTitle": "NAMASKĀRA",
+  "order": 3,
+  "group": "Buddha Pūjā",
+  "chantingAudio": {
+    "published": false
+  },
+  "sections": [
+    {
+      "id": "pe-030",
+      "number": 30,
+      "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n(repeat three times)",
+      "english": "Homage to the Blessed One, the Worthy One,\nthe Fully Awakened One.\n(repeat three times)",
+      "sourcePages": "17–18"
+    }
+  ]
+}
