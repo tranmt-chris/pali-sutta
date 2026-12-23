@@ -8,7 +8,7 @@ A quiet, responsive, read-only Pāli reader/PWA on GitHub Pages. Pages CMS is th
 - **Collections** — curated lists of existing text IDs, created by the admin. The initial list contains all 20 chapters of The Path of Emancipation.
 - **Favourite** — separately save individual suttas/chants and whole collections on this device.
 
-The reader hides the library tabs and displays one passage at a time. Tap a word to reveal its dictionary meaning, headword and grammatical information, tap it again to close, tap the page count to jump, or use arrows/swipe to turn a page. The sutta header shows both Pāli and English titles. English passage headings appear above the translation when available. English translation is off by default. The translation switch and dark appearance switch in Reading options take effect immediately, stay open while editing, and save the choice across texts and visits. Text size is also in Reading options. In a collection, the next page after the last passage opens the next text at its first passage; previous page at the beginning opens the previous text at its last passage. When a published recording exists, a compact chanting player appears automatically below the page navigation, paused until the reader presses Play. Playback speed, follow and section repeat are available directly on the player; use its progress slider to seek. Multiple recordings and parts can be selected in the player when available. Playback position drives automatic page turns using the recording's markers.
+The reader hides the library tabs and displays one passage at a time. Tap a word to reveal its dictionary meaning, headword and grammatical information, tap it again to close, tap the page count to jump, or use arrows/swipe to turn a page. The sutta header shows both Pāli and English titles. English passage headings appear above the translation when available. English translation is off by default. The translation switch and dark appearance switch in Reading options take effect immediately, stay open while editing, and save the choice across texts and visits. Text size is also in Reading options. In a collection, the next page after the last passage opens the next text at its first passage; previous page at the beginning opens the previous text at its last passage. When site-wide audio is enabled and a valid recording exists, a compact chanting player appears automatically below the page navigation, paused until the reader presses Play. Playback speed, follow and section repeat are available directly on the player; use its progress slider to seek. Multiple recordings and parts can be selected in the player when available. Playback position drives automatic page turns using the recording's markers.
 
 There is no public audio upload, recording studio, microphone recording, content editor or admin login in this application. Browser storage is used solely for reader preferences, favourites and reading progress. No existing local audio database is read or modified.
 
@@ -24,7 +24,7 @@ Open `http://localhost:8000/`. No packages or backend service are required. GitH
 
 ## Pages CMS administration
 
-Open [Pages CMS](https://app.pagescms.org/), sign in with GitHub and select this repository and branch `main`. The `.pages.yml` configuration exposes the chanting book, Dhammapada, other canonical suttas, curated collections, chanting audio recordings and editable word guide. Repository write access is required. Public visitors have no CMS or editing controls in the reader.
+Open [Pages CMS](https://app.pagescms.org/), sign in with GitHub and select this repository and branch `main`. The `.pages.yml` configuration exposes site settings, the chanting book, Dhammapada, other canonical suttas, curated collections, chanting audio recordings and editable word guide. Repository write access is required. Public visitors have no CMS or editing controls in the reader.
 
 Texts live under `content/chanting`, `content/dhammapada`, and `content/suttas` with unique stable text IDs and numbered `sections`. Keep section IDs unchanged when editing translations. Set `canonical` (Nikāya, book, reference) to link a text into the Sutta navigation. Dhammapada defaults to KN / Dhammapada. Chanting chapters are also available via Chants.
 
@@ -34,16 +34,18 @@ Collections under `content/collections` contain an ordered list of existing `tex
 
 In Pages CMS open **Chanting book**, **Dhammapada** or **Other canonical suttas**, then open the text.
 
-1. Under **Chanting recording**, enter an optional title and chanter. Keep **Publish chanting audio** off while preparing the audio.
+1. Under **Chanting recording**, enter an optional title and chanter. No per-text publish switch is needed.
 2. Expand the passage where the first MP3 begins. In **Start a new audio file**, upload or select that MP3 from the media library.
 3. Enter the passage start time in **Start time in current audio**, in minutes:seconds (e.g. `1:41`), hours:minutes:seconds, or seconds. Decimal seconds are accepted. The optional new file duration is in seconds.
 4. Expand each following passage and enter its start time beside the Pāli and English. Leave the file field empty to continue the previous file. Leave the timestamp blank if not timed. No section IDs or separate recording entry are needed.
 5. For a long text split across MP3s, select the next file in the passage where it starts, then restart timestamps relative to that file. The reader automatically loads the correct file when navigating between parts and plays the next part at the end.
-6. Turn **Publish chanting audio** on and save. The workflow validates audio paths and any supplied markers. Playback is available even with no timestamps; automatic page changes occur at supplied markers, or at the start of the next audio part when following is enabled.
+6. Save. Assigning a valid audio file automatically enables the player for that text when site audio is enabled. The workflow verifies audio paths and supplied markers; missing audio assets are skipped with a warning. Playback is available even with no timestamps; automatic page changes occur at supplied markers, or at the start of the next audio part when following is enabled.
+
+To hide audio everywhere, go to **Site settings** and turn off **Enable audio across the site**, then save. The next deployment hides every player (including legacy recordings) without deleting files or timestamps. Turn the setting on again to restore audio. This setting hides the app players, not public MP3 URLs.
 
 The previous **Legacy recordings (optional)** collection remains supported for standalone recordings or additional chanting versions. Don't publish the archived Atthavisati legacy entry alongside its migrated integrated recording. Existing text ID and section ID values are retained automatically; do not change them.
 
-GitHub is public: committed content, including audio and draft JSON, is visible to anyone who visits the repository, although drafts do not appear in the reader index. Confirm recording rights before committing. For large collections of audio, use an HTTPS audio hosting service and set the recording's audio URL accordingly via the JSON source. Only published recordings appear in the public player; cached reading text supports offline use but streaming audio may need a connection.
+GitHub is public: committed content, including audio and draft JSON, is visible to anyone who visits the repository, although drafts do not appear in the reader index. Confirm recording rights before committing. For large collections of audio, use an HTTPS audio hosting service and set the recording's audio URL accordingly via the JSON source. Valid assigned recordings appear automatically when site audio is enabled; cached reading text supports offline use but streaming audio may need a connection.
 
 ## Sources and attribution
 

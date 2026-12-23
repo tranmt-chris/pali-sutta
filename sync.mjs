@@ -52,8 +52,8 @@ export function parseTimestamp(value) {
 
 // A new file on a passage starts an audio part; subsequent passages inherit it.
 export function embeddedRecording(text) {
-  const config=text.chantingAudio;
-  if(!config?.published) return null;
+  const config=text.chantingAudio??{};
+  if(!text.sections.some(section=>section.audioFile)) return null;
   const parts=[];
   let part=null;
   for(const section of text.sections){

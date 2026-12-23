@@ -49,5 +49,42 @@ test('embedded recording builds ordered parts using passage positions, no manual
  assert.equal(partForSection(r.parts,t.sections,'s4'),1);
  assert.equal(validateMarkers(r.parts[1].markers,r.parts[1].duration,t.sections),true);
  assert.equal(recordingParts({audio:'legacy.mp3',duration:100,markers:[]},t.sections)[0].lastSectionId,'s4');
- assert.equal(embeddedRecording({...t,chantingAudio:{published:false}}),null)
+ assert.equal(embeddedRecording({...t,chantingAudio:{published:false}}).parts.length,2);
+ assert.equal(embeddedRecording({...t,chantingAudio:undefined}).parts.length,2);
+ assert.equal(embeddedRecording({...t,sections:[{id:'s1',audioTimestamp:'0:07'}]}),null)
+});
+
+import fs from 'node:fs';
+import os from 'node:os';
+import path from 'node:path';
+import {spawnSync} from 'node:child_process';
+import {fileURLToPath} from 'node:url';
+test('site setting hides all audio, then restores assigned files and legacy recordings',()=>{
+ const root=fs.mkdtempSync(path.join(os.tmpdir(),'pali-site-audio-'));
+ const write=(file,value)=>fs.writeFileSync(path.join(root,file),JSON.stringify(value));
+ try{
+  for(const folder of ['content/chanting','content/dhammapada','content/suttas','content/collections','content/recordings','assets/audio'])fs.mkdirSync(path.join(root,folder),{recursive:true});
+  const section={id:'s1',number:1,pali:'Namo',english:'Homage'};
+  const chant={id:'chant',title:'Homage',paliTitle:'Namo',sections:[{...section,audioFile:'/assets/audio/chant.mp3'}]};
+  write('content/chanting/chant.json',chant);
+  write('content/chanting/broken.json',{...chant,id:'broken',sections:[{...section,audioFile:'/assets/audio/missing.mp3'}]});
+  write('content/chanting/legacy.json',{...chant,id:'legacy',sections:[section]});
+  write('content/recordings/legacy.json',{id:'old',textId:'legacy',title:'Old recording',audio:'/assets/audio/chant.mp3',duration:30,markers:[]});
+  fs.writeFileSync(path.join(root,'assets/audio/chant.mp3'),'test asset');
+  function build(enabled){
+   write('content/site-settings.json',{audioEnabled:enabled});
+   const run=spawnSync(process.execPath,[fileURLToPath(new URL('./build-index.mjs',import.meta.url))],{cwd:root,encoding:'utf8'});
+   assert.equal(run.status,0,run.stderr);
+   return JSON.parse(fs.readFileSync(path.join(root,'content/index.json'),'utf8'));
+  }
+  const on=build(true);
+  assert.equal(on.audioEnabled,true);
+  assert.deepEqual(on.recordings.map(r=>r.textId).sort(),['chant','legacy']);
+  const off=build(false);
+  assert.equal(off.audioEnabled,false);
+  assert.deepEqual(off.recordings,[]);
+  assert.deepEqual(off.collections,on.collections);
+  assert.deepEqual(JSON.parse(fs.readFileSync(path.join(root,'content/chanting/chant.json'),'utf8')),chant);
+  assert.deepEqual(build(true).recordings,on.recordings);
+ }finally{fs.rmSync(root,{recursive:true,force:true})}
 });

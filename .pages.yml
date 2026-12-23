@@ -9,6 +9,17 @@ media:
     categories: [audio]
     rename: safe
 content:
+  - name: site-settings
+    label: Site settings
+    type: file
+    path: content/site-settings.json
+    format: json
+    fields:
+      - name: audioEnabled
+        label: Enable audio across the site
+        type: boolean
+        default: true
+        description: Show the audio player whenever a valid recording is assigned. Switch off to hide all players without deleting recordings or timestamps.
   - name: chanting
     label: Chanting book
     type: collection
@@ -51,7 +62,6 @@ content:
         type: object
         fields:
           - { name: id, label: Existing recording ID, type: string, hidden: true }
-          - { name: published, label: Publish chanting audio, type: boolean, default: false, description: Enable after adding the first MP3 in a passage below. }
           - { name: title, label: Recording title, type: string }
           - { name: speaker, label: Chanter / tradition, type: string }
       - name: sections
