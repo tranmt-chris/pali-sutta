@@ -12,9 +12,10 @@
     {
       "id": "pe-030",
       "number": 30,
-      "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n(repeat three times)",
-      "english": "Homage to the Blessed One, the Worthy One,\nthe Fully Awakened One.\n(repeat three times)",
-      "sourcePages": "17–18"
+      "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n\n(repeat three times)",
+      "english": "Homage to the Blessed One, the Worthy One,\nthe Fully Awakened One.\n\n(repeat three times)",
+      "audioFile": "/assets/audio/0-namaskara.mp3",
+      "sourcePages": ""
     }
   ]
 }
