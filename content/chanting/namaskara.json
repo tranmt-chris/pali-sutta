@@ -2,8 +2,9 @@
   "id": "namaskara",
   "title": "homage",
   "paliTitle": "NAMASKĀRA",
-  "order": 3,
+  "order": 0,
   "group": "Buddha Pūjā",
+  "canonical": [],
   "chantingAudio": {
     "published": false
   },
