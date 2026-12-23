@@ -1,198 +1,195 @@
 {
   "id": "buddha-vandana",
-  "title": "Homage to the Buddha",
+  "title": "Qualities Of The Buddha",
   "paliTitle": "Buddha Vandanā",
   "order": 1,
   "group": "Buddha Pūjā",
   "source": "The Path of Emancipation · Mangala Vihara Buddhist Temple",
+  "canonical": [],
+  "chantingAudio": {
+    "published": false
+  },
   "sections": [
-    {
-      "id": "pe-001",
-      "number": 1,
-      "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n(repeat three times)",
-      "english": "Homage to the Blessed One, the Worthy One,\nthe Fully Awakened One.\n(repeat three times)",
-      "paliHeading": "NAMASKĀRA",
-      "englishHeading": "HOMAGE",
-      "sourcePages": "1–2"
-    },
     {
       "id": "pe-002",
       "number": 2,
+      "paliHeading": "",
+      "englishHeading": "",
       "pali": "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho\nVijjā-caraṇa-sampanno\nSugato Lokavidū Anuttaro\nPurisa-damma-sārathī\nSatthā Deva-manussānaṃ\nBuddho Bhagavāti",
       "english": "The Blessed One is worthy and fully awakened,\naccomplished in wisdom and conduct,\nwell gone, a knower of worlds, unsurpassed,\na guide for those ready to be trained,\nteacher of devas and human beings,\nawakened and blessed.",
-      "paliHeading": "BUDDHA VANDANĀ",
-      "englishHeading": "QUALITIES OF THE BUDDHA",
+      "audioFile": "/assets/audio/03-itipiso.mp3",
+      "audioTimestamp": "0",
       "sourcePages": "1–2"
     },
     {
       "id": "pe-003",
       "number": 3,
-      "pali": "Iti pi so Bhagavā Arahaṃ\nArahaṃ vata so Bhagavā\nArahantaṃ saraṇaṃ gacchāmi\nArahantaṃ sirasa namāmi",
-      "english": "The Blessed One is truly worthy.\nTruly worthy is the Blessed One.\nI take refuge in the Worthy One.\nWith bowed head, I honour the Worthy One.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Arahaṃ\nArahaṃ vata so Bhagavā\nArahantaṃ saraṇaṃ gacchāmi\nArahantaṃ sirasa namāmi",
+      "english": "The Blessed One is truly worthy.\nTruly worthy is the Blessed One.\nI take refuge in the Worthy One.\nWith bowed head, I honour the Worthy One.",
       "sourcePages": "3–4"
     },
     {
       "id": "pe-004",
       "number": 4,
-      "pali": "Arahaṃ arahoti nāmena\nArahaṃ pāpaṃ pakāraye\nArahatta phalaṃ patto\nArahaṃ nāma te namo",
-      "english": "He is called Arahant, the Worthy One.\nEven in secret, he does no wrong.\nHe has attained the fruit of arahantship.\nTo you, the Worthy One, I offer homage.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Arahaṃ arahoti nāmena\nArahaṃ pāpaṃ pakāraye\nArahatta phalaṃ patto\nArahaṃ nāma te namo",
+      "english": "He is called Arahant, the Worthy One.\nEven in secret, he does no wrong.\nHe has attained the fruit of arahantship.\nTo you, the Worthy One, I offer homage.",
       "sourcePages": "3–4"
     },
     {
       "id": "pe-005",
       "number": 5,
-      "pali": "Iti pi so Bhagavā Sammā-sambuddho\nSammā sambuddho vata so Bhagavā\nSammā-sambuddhaṃ saraṇaṃ gacchāmi\nSammā sambuddhaṃ sirasā namāmi",
-      "english": "The Blessed One is fully awakened.\nFully awakened is the Blessed One.\nI take refuge in the Fully Awakened One.\nWith bowed head, I honour the Fully Awakened One.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Sammā-sambuddho\nSammā sambuddho vata so Bhagavā\nSammā-sambuddhaṃ saraṇaṃ gacchāmi\nSammā sambuddhaṃ sirasā namāmi",
+      "english": "The Blessed One is fully awakened.\nFully awakened is the Blessed One.\nI take refuge in the Fully Awakened One.\nWith bowed head, I honour the Fully Awakened One.",
       "sourcePages": "3–4"
     },
     {
       "id": "pe-006",
       "number": 6,
-      "pali": "Sammā-sambuddha-ñāṇena\nSammā-sambuddha-desanā\nSammā-sambuddha-lokasmiṃ\nSammā-sambuddha te namo",
-      "english": "His is the wisdom of a fully awakened Buddha.\nHis is the teaching of a fully awakened Buddha.\nHe is fully awakened in this world.\nTo you, the Fully Awakened One, I offer homage.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Sammā-sambuddha-ñāṇena\nSammā-sambuddha-desanā\nSammā-sambuddha-lokasmiṃ\nSammā-sambuddha te namo",
+      "english": "His is the wisdom of a fully awakened Buddha.\nHis is the teaching of a fully awakened Buddha.\nHe is fully awakened in this world.\nTo you, the Fully Awakened One, I offer homage.",
       "sourcePages": "3–4"
     },
     {
       "id": "pe-007",
       "number": 7,
-      "pali": "Iti pi so Bhagavā vijjā-caraṇa sampanno\nVijjā-caraṇa sampanno vata so Bhagavā\nVijjā-caraṇa sampannaṃ saraṇaṃ gacchāmi\nVijjā-caraṇa sampannaṃ sirasā namāmi",
-      "english": "The Blessed One has perfect wisdom and conduct.\nPerfect in wisdom and conduct is the Blessed One.\nIn one perfect in wisdom and conduct, I take refuge.\nWith bowed head, I honour his wisdom and conduct.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā vijjā-caraṇa sampanno\nVijjā-caraṇa sampanno vata so Bhagavā\nVijjā-caraṇa sampannaṃ saraṇaṃ gacchāmi\nVijjā-caraṇa sampannaṃ sirasā namāmi",
+      "english": "The Blessed One has perfect wisdom and conduct.\nPerfect in wisdom and conduct is the Blessed One.\nIn one perfect in wisdom and conduct, I take refuge.\nWith bowed head, I honour his wisdom and conduct.",
       "sourcePages": "5–6"
     },
     {
       "id": "pe-008",
       "number": 8,
-      "pali": "Vijjā-caraṇa sampanno\nTassa vijjā pakāsitā\nAtītā-nāga-tuppanno\nVijjā-caraṇa te namo",
-      "english": "He is accomplished in wisdom and conduct.\nHis wisdom shines forth.\nHe knows the past and the future.\nTo you, perfect in wisdom and conduct, I bow.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Vijjā-caraṇa sampanno\nTassa vijjā pakāsitā\nAtītā-nāga-tuppanno\nVijjā-caraṇa te namo",
+      "english": "He is accomplished in wisdom and conduct.\nHis wisdom shines forth.\nHe knows the past and the future.\nTo you, perfect in wisdom and conduct, I bow.",
       "sourcePages": "5–6"
     },
     {
       "id": "pe-009",
       "number": 9,
-      "pali": "Iti pi so Bhagavā Sugato\nSugato vata so Bhagavā\nSugataṃ saraṇaṃ gacchāmi\nSugataṃ sirasā namāmi",
-      "english": "The Blessed One is well gone.\nWell gone is the Blessed One.\nI take refuge in the Well-Gone One.\nWith bowed head, I honour the Well-Gone One.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Sugato\nSugato vata so Bhagavā\nSugataṃ saraṇaṃ gacchāmi\nSugataṃ sirasā namāmi",
+      "english": "The Blessed One is well gone.\nWell gone is the Blessed One.\nI take refuge in the Well-Gone One.\nWith bowed head, I honour the Well-Gone One.",
       "sourcePages": "5–6"
     },
     {
       "id": "pe-010",
       "number": 10,
-      "pali": "Sugato sugatattānaṃ\nSugato sundaraṃ pi ca\nNibbānaṃ sugatiṃ yanti\nSugato nāma te namo",
-      "english": "Through self-mastery, he is well gone.\nThrough goodness, he is well gone.\nHe has reached the peace of Nibbāna.\nTo you, the Well-Gone One, I offer homage.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Sugato sugatattānaṃ\nSugato sundaraṃ pi ca\nNibbānaṃ sugatiṃ yanti\nSugato nāma te namo",
+      "english": "Through self-mastery, he is well gone.\nThrough goodness, he is well gone.\nHe has reached the peace of Nibbāna.\nTo you, the Well-Gone One, I offer homage.",
       "sourcePages": "5–6"
     },
     {
       "id": "pe-011",
       "number": 11,
-      "pali": "Iti pi so Bhagavā Lokavidū\nLokavidū vata so Bhagavā\nLokaviduṃ saraṇaṃ gacchāmi\nLokaviduṃ sirasā namāmi",
-      "english": "The Blessed One knows the worlds.\nA knower of worlds is the Blessed One.\nI take refuge in the Knower of Worlds.\nWith bowed head, I honour the Knower of Worlds.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Lokavidū\nLokavidū vata so Bhagavā\nLokaviduṃ saraṇaṃ gacchāmi\nLokaviduṃ sirasā namāmi",
+      "english": "The Blessed One knows the worlds.\nA knower of worlds is the Blessed One.\nI take refuge in the Knower of Worlds.\nWith bowed head, I honour the Knower of Worlds.",
       "sourcePages": "7–8"
     },
     {
       "id": "pe-012",
       "number": 12,
-      "pali": "Lokavidūti nāmena\nAtītā-nāgate vidū\nSaṅkhārasatta mokāse\nLokavidū nāma te namo",
-      "english": "He is called Lokavidū, the Knower of Worlds.\nHe knows the past and the future.\nHe knows formations, beings and the world of space.\nTo you, the Knower of Worlds, I offer homage.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Lokavidūti nāmena\nAtītā-nāgate vidū\nSaṅkhārasatta mokāse\nLokavidū nāma te namo",
+      "english": "He is called Lokavidū, the Knower of Worlds.\nHe knows the past and the future.\nHe knows formations, beings and the world of space.\nTo you, the Knower of Worlds, I offer homage.",
       "sourcePages": "7–8"
     },
     {
       "id": "pe-013",
       "number": 13,
-      "pali": "Iti pi so Bhagavā Anuttaro\nAnuttaro vata so Bhagavā\nAnuttaraṃ saraṇaṃ gacchāmi\nAnuttaraṃ sirasā namāmi",
-      "english": "The Blessed One is unsurpassed.\nUnsurpassed is the Blessed One.\nI take refuge in the Unsurpassed One.\nWith bowed head, I honour the Unsurpassed One.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Anuttaro\nAnuttaro vata so Bhagavā\nAnuttaraṃ saraṇaṃ gacchāmi\nAnuttaraṃ sirasā namāmi",
+      "english": "The Blessed One is unsurpassed.\nUnsurpassed is the Blessed One.\nI take refuge in the Unsurpassed One.\nWith bowed head, I honour the Unsurpassed One.",
       "sourcePages": "7–8"
     },
     {
       "id": "pe-014",
       "number": 14,
-      "pali": "Anuttaro ñāna sīlena\nYo lokassa Anuttaro\nAnuttaro pūja lokasmiṃ\nTaṃ namassāmi Anuttaro",
-      "english": "In wisdom and virtue, he has no equal.\nHe is unrivalled in this world.\nThroughout the world, he is honoured as\nunsurpassed.\nI bow in homage to the Unsurpassed One.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Anuttaro ñāna sīlena\nYo lokassa Anuttaro\nAnuttaro pūja lokasmiṃ\nTaṃ namassāmi Anuttaro",
+      "english": "In wisdom and virtue, he has no equal.\nHe is unrivalled in this world.\nThroughout the world, he is honoured as\nunsurpassed.\nI bow in homage to the Unsurpassed One.",
       "sourcePages": "7–8"
     },
     {
       "id": "pe-015",
       "number": 15,
-      "pali": "Iti pi so Bhagavā purisa-damma-sārathī\nPurisa-damma-sārathi vata so Bhagavā\nPurisa-damma-sārathiṃ saraṇaṃ gacchāmi\nPurisa-damma-sārathiṃ sirasā namāmi",
-      "english": "The Blessed One guides those ready to be trained.\nA guide for those to be trained is the Blessed One.\nI take refuge in this supreme guide.\nWith bowed head, I honour this supreme guide.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā purisa-damma-sārathī\nPurisa-damma-sārathi vata so Bhagavā\nPurisa-damma-sārathiṃ saraṇaṃ gacchāmi\nPurisa-damma-sārathiṃ sirasā namāmi",
+      "english": "The Blessed One guides those ready to be trained.\nA guide for those to be trained is the Blessed One.\nI take refuge in this supreme guide.\nWith bowed head, I honour this supreme guide.",
       "sourcePages": "9–10"
     },
     {
       "id": "pe-016",
       "number": 16,
-      "pali": "Sārathī sārathī devā\nYo lokassa sārathī\nSārathī pūjā lokasmiṃ\nTaṃ namassāmi sārathī",
-      "english": "He guides devas with wisdom.\nHe is a guide to the world.\nHe is a revered guide in this world.\nI bow in homage to this supreme guide.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Sārathī sārathī devā\nYo lokassa sārathī\nSārathī pūjā lokasmiṃ\nTaṃ namassāmi sārathī",
+      "english": "He guides devas with wisdom.\nHe is a guide to the world.\nHe is a revered guide in this world.\nI bow in homage to this supreme guide.",
       "sourcePages": "9–10"
     },
     {
       "id": "pe-017",
       "number": 17,
-      "pali": "Iti pi so Bhagavā Satthā\nSatthā vata so Bhagavā\nSatthāraṃ saraṇaṃ gacchāmi\nSatthāraṃ sirasā namāmi",
-      "english": "The Blessed One is truly a teacher.\nA teacher is the Blessed One.\nI take refuge in this teacher.\nWith bowed head, I honour this teacher.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Satthā\nSatthā vata so Bhagavā\nSatthāraṃ saraṇaṃ gacchāmi\nSatthāraṃ sirasā namāmi",
+      "english": "The Blessed One is truly a teacher.\nA teacher is the Blessed One.\nI take refuge in this teacher.\nWith bowed head, I honour this teacher.",
       "sourcePages": "9–10"
     },
     {
       "id": "pe-018",
       "number": 18,
-      "pali": "Deva yakkha manussānaṃ\nLoke agga phalaṃ dadaṃ\nDadantaṃ damayantānaṃ\nPurisā-jañña te namo",
-      "english": "For devas, yakkhas and human beings,\nhe brings the highest fruits of the path.\nHe guides and trains those who come to him.\nTo you, noble among human beings, I offer homage.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Deva yakkha manussānaṃ\nLoke agga phalaṃ dadaṃ\nDadantaṃ damayantānaṃ\nPurisā-jañña te namo",
+      "english": "For devas, yakkhas and human beings,\nhe brings the highest fruits of the path.\nHe guides and trains those who come to him.\nTo you, noble among human beings, I offer homage.",
       "sourcePages": "9–10"
     },
     {
       "id": "pe-019",
       "number": 19,
-      "pali": "Iti pi so Bhagavā Bhagavā\nBhagavā vata so Bhagavā\nBhagavāntaṃ saraṇaṃ gacchāmi\nBhagavantaṃ sirasā namāmi",
-      "english": "The Blessed One is truly Bhagavā.\nBhagavā is the Blessed One.\nI take refuge in the Blessed One.\nWith bowed head, I honour the Blessed One.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Iti pi so Bhagavā Bhagavā\nBhagavā vata so Bhagavā\nBhagavāntaṃ saraṇaṃ gacchāmi\nBhagavantaṃ sirasā namāmi",
+      "english": "The Blessed One is truly Bhagavā.\nBhagavā is the Blessed One.\nI take refuge in the Blessed One.\nWith bowed head, I honour the Blessed One.",
       "sourcePages": "11–12"
     },
     {
       "id": "pe-020",
       "number": 20,
-      "pali": "Bhagavā Bhagavā yutto\nBhaggaṃ kilesa vāhato\nBhaggaṃ sansāra muttāro\nBhagavā nāma te namo",
-      "english": "The Blessed One is rich in noble qualities.\nHe has overcome all defilements.\nHe has crossed the ocean of saṃsāra.\nTo you, the Blessed One, I offer homage.",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Bhagavā Bhagavā yutto\nBhaggaṃ kilesa vāhato\nBhaggaṃ sansāra muttāro\nBhagavā nāma te namo",
+      "english": "The Blessed One is rich in noble qualities.\nHe has overcome all defilements.\nHe has crossed the ocean of saṃsāra.\nTo you, the Blessed One, I offer homage.",
       "sourcePages": "11–12"
     },
     {
       "id": "pe-021",
       "number": 21,
-      "pali": "Ete navā gunā yassa\nSambuddhassa sirīmato\nNamāmi taṃ mahāvīraṃ\nSabbaññuṃ dipaduttamaṃ\nSādhu ! Sādhu ! Sādhu !",
-      "english": "To the one endowed with these nine qualities,\nthe glorious Fully Awakened One,\nI bow in homage, the great hero,\nall-knowing, supreme among human beings.\nExcellent! Excellent! Excellent!",
       "paliHeading": "",
       "englishHeading": "",
+      "pali": "Ete navā gunā yassa\nSambuddhassa sirīmato\nNamāmi taṃ mahāvīraṃ\nSabbaññuṃ dipaduttamaṃ\nSādhu ! Sādhu ! Sādhu !",
+      "english": "To the one endowed with these nine qualities,\nthe glorious Fully Awakened One,\nI bow in homage, the great hero,\nall-knowing, supreme among human beings.\nExcellent! Excellent! Excellent!",
       "sourcePages": "11–12"
     }
   ]
