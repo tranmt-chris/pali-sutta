@@ -86,3 +86,14 @@ export function partForSection(parts,sections,sectionId){
     return first>=0&&index>=first&&index<=last;
   });
 }
+
+// Migrate the previous boolean Repeat setting and resolve playback completion in priority order.
+export function normalizeRepeatMode(value){return value===true||value==='page'?'page':value==='sutta'?'sutta':'off'}
+export function playbackCompletion({repeatMode,hasPageMarker,hasNextPart,hasNextText,jumpedToEnd}){
+  if(jumpedToEnd)return 'stop';
+  if(repeatMode==='page'&&hasPageMarker)return 'repeat-page';
+  if(hasNextPart)return 'next-part';
+  if(repeatMode==='sutta')return 'repeat-sutta';
+  if(hasNextText)return 'next-text';
+  return 'stop';
+}

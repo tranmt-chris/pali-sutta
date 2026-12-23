@@ -88,3 +88,20 @@ test('site setting hides all audio, then restores assigned files and legacy reco
   assert.deepEqual(build(true).recordings,on.recordings);
  }finally{fs.rmSync(root,{recursive:true,force:true})}
 });
+
+
+import {normalizeRepeatMode,playbackCompletion} from '../sync.mjs';
+test('repeat preferences migrate from previous boolean values',()=>{for(const [input,mode] of [[undefined,'off'],[false,'off'],[true,'page'],['off','off'],['page','page'],['sutta','sutta']])assert.equal(normalizeRepeatMode(input),mode)});
+test('playback completion respects three repeat modes, parts and collection order',()=>{
+ const base={repeatMode:'off',hasPageMarker:true,hasNextPart:true,hasNextText:true,jumpedToEnd:false};
+ const complete=overrides=>playbackCompletion({...base,...overrides});
+ assert.equal(complete({}),'next-part');
+ assert.equal(complete({repeatMode:'page'}),'repeat-page');
+ assert.equal(complete({repeatMode:'page',hasPageMarker:false}),'next-part');
+ assert.equal(complete({repeatMode:'sutta'}),'next-part');
+ assert.equal(complete({repeatMode:'sutta',hasNextPart:false}),'repeat-sutta');
+ assert.equal(complete({hasNextPart:false}),'next-text');
+ assert.equal(complete({repeatMode:'page',hasPageMarker:false,hasNextPart:false}),'next-text');
+ assert.equal(complete({hasNextPart:false,hasNextText:false}),'stop');
+ for(const repeatMode of ['off','page','sutta'])assert.equal(complete({repeatMode,jumpedToEnd:true}),'stop');
+});

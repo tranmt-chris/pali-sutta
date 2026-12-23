@@ -6,3 +6,9 @@
 @media(max-width:430px){.listen-dock{padding-inline:12px}.listen-row{gap:4px}.listen-row .restart,.listen-row .end{width:36px}.player-control{padding:0 7px}.player-control.speed{min-width:45px}}@media(max-width:310px){.listen-row{flex-wrap:wrap}}
 
 .english-heading{color:var(--ink);font-size:13px;font-weight:550;line-height:1.4;margin-bottom:10px;white-space:normal}.translation-text{white-space:pre-line}
+
+/* Compact three-mode repeat icon; all modes are named in its menu. */
+.listen-row .repeat-control{position:relative;flex-shrink:0;width:42px;height:42px;font:29px/1 system-ui,sans-serif;color:var(--muted);border:1px solid transparent;border-radius:12px}
+.listen-row .repeat-control:not([data-mode=off]){color:var(--accent);border-color:var(--accent)}
+.repeat-control small{position:absolute;bottom:2px;right:3px;font:600 11px/1 system-ui,sans-serif;background:var(--paper);padding:2px;border-radius:4px}
+.sheet .repeat-option[aria-checked=true]{color:var(--accent);font-weight:600}.sheet .repeat-option:disabled{opacity:.45;cursor:not-allowed}
