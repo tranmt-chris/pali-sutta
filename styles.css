@@ -7,8 +7,7 @@
 
 .english-heading{color:var(--ink);font-size:13px;font-weight:550;line-height:1.4;margin-bottom:10px;white-space:normal}.translation-text{white-space:pre-line}
 
-/* Compact three-mode repeat icon; all modes are named in its menu. */
-.listen-row .repeat-control{position:relative;flex-shrink:0;width:42px;height:42px;font:29px/1 system-ui,sans-serif;color:var(--muted);border:1px solid transparent;border-radius:12px}
+/* Horizontal repeat: muted = off, repeat-one = page, highlighted = sutta. */
+.listen-row .repeat-control{display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;width:42px;height:42px;color:var(--muted);border:1px solid transparent;border-radius:12px}
 .listen-row .repeat-control:not([data-mode=off]){color:var(--accent);border-color:var(--accent)}
-.repeat-control small{position:absolute;bottom:2px;right:3px;font:600 11px/1 system-ui,sans-serif;background:var(--paper);padding:2px;border-radius:4px}
-.sheet .repeat-option[aria-checked=true]{color:var(--accent);font-weight:600}.sheet .repeat-option:disabled{opacity:.45;cursor:not-allowed}
+.repeat-control svg{display:block;pointer-events:none}

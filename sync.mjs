@@ -89,6 +89,11 @@ export function partForSection(parts,sections,sectionId){
 
 // Migrate the previous boolean Repeat setting and resolve playback completion in priority order.
 export function normalizeRepeatMode(value){return value===true||value==='page'?'page':value==='sutta'?'sutta':'off'}
+// Skip the page-only mode when the current passage has no timestamp.
+export function nextRepeatMode(value,hasPageMarker){
+  const mode=normalizeRepeatMode(value);
+  return mode==='off'?(hasPageMarker?'page':'sutta'):mode==='page'?'sutta':'off';
+}
 export function playbackCompletion({repeatMode,hasPageMarker,hasNextPart,hasNextText,jumpedToEnd}){
   if(jumpedToEnd)return 'stop';
   if(repeatMode==='page'&&hasPageMarker)return 'repeat-page';

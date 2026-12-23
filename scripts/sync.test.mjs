@@ -90,7 +90,7 @@ test('site setting hides all audio, then restores assigned files and legacy reco
 });
 
 
-import {normalizeRepeatMode,playbackCompletion} from '../sync.mjs';
+import {normalizeRepeatMode,nextRepeatMode,playbackCompletion} from '../sync.mjs';
 test('repeat preferences migrate from previous boolean values',()=>{for(const [input,mode] of [[undefined,'off'],[false,'off'],[true,'page'],['off','off'],['page','page'],['sutta','sutta']])assert.equal(normalizeRepeatMode(input),mode)});
 test('playback completion respects three repeat modes, parts and collection order',()=>{
  const base={repeatMode:'off',hasPageMarker:true,hasNextPart:true,hasNextText:true,jumpedToEnd:false};
@@ -104,4 +104,13 @@ test('playback completion respects three repeat modes, parts and collection orde
  assert.equal(complete({repeatMode:'page',hasPageMarker:false,hasNextPart:false}),'next-text');
  assert.equal(complete({hasNextPart:false,hasNextText:false}),'stop');
  for(const repeatMode of ['off','page','sutta'])assert.equal(complete({repeatMode,jumpedToEnd:true}),'stop');
+});
+
+test('repeat cycles directly through off, page, sutta and skips page when untimed',()=>{
+ assert.equal(nextRepeatMode('off',true),'page');
+ assert.equal(nextRepeatMode('page',true),'sutta');
+ assert.equal(nextRepeatMode('sutta',true),'off');
+ assert.equal(nextRepeatMode('off',false),'sutta');
+ assert.equal(nextRepeatMode('page',false),'sutta');
+ assert.equal(nextRepeatMode('sutta',false),'off');
 });
