@@ -139,33 +139,6 @@ content:
         list: true
         fields:
           - { name: textId, label: Existing stable text ID, type: string, required: true }
-  - name: recordings
-    label: Legacy recordings (optional)
-    type: collection
-    path: content/recordings
-    format: json
-    filename: '{fields.id}.json'
-    view:
-      fields: [title, textId, speaker, duration, draft]
-      primary: title
-    fields:
-      - { name: id, label: Recording ID, type: string, required: true }
-      - { name: title, label: Recording name, type: string, required: true }
-      - { name: textId, label: Text ID (from text entry), type: string, required: true }
-      - { name: speaker, label: Chanter / tradition, type: string }
-      - { name: draft, label: Draft, type: boolean, default: true }
-      - { name: duration, label: Length in seconds, type: number, required: true }
-      - name: audio
-        label: Audio recording
-        type: file
-        options: { media: audio, categories: [audio] }
-      - name: markers
-        label: Synchronized section markers
-        type: object
-        list: true
-        fields:
-          - { name: sectionId, label: Stable section ID, type: string, required: true }
-          - { name: start, label: Start time (seconds), type: number, required: true }
   - name: word-guide
     label: Pāli word guide
     type: file

@@ -24,7 +24,7 @@ Open `http://localhost:8000/`. No packages or backend service are required. GitH
 
 ## Pages CMS administration
 
-Open [Pages CMS](https://app.pagescms.org/), sign in with GitHub and select this repository and branch `main`. The `.pages.yml` configuration exposes site settings, the chanting book, Dhammapada, other canonical suttas, curated collections, chanting audio recordings and editable word guide. Repository write access is required. Public visitors have no CMS or editing controls in the reader.
+Open [Pages CMS](https://app.pagescms.org/), sign in with GitHub and select this repository and branch `main`. The `.pages.yml` configuration exposes site settings, the chanting book, Dhammapada, other canonical suttas, curated collections, integrated passage audio fields and editable word guide. Repository write access is required. Public visitors have no CMS or editing controls in the reader.
 
 Texts live under `content/chanting`, `content/dhammapada`, and `content/suttas` with unique stable text IDs and numbered `sections`. Keep section IDs unchanged when editing translations. Set `canonical` (Nikāya, book, reference) to link a text into the Sutta navigation. Dhammapada defaults to KN / Dhammapada. Chanting chapters are also available via Chants.
 
@@ -43,7 +43,7 @@ In Pages CMS open **Chanting book**, **Dhammapada** or **Other canonical suttas*
 
 To hide audio everywhere, go to **Site settings** and turn off **Enable audio across the site**, then save. The next deployment hides every player (including legacy recordings) without deleting files or timestamps. Turn the setting on again to restore audio. This setting hides the app players, not public MP3 URLs.
 
-The previous **Legacy recordings (optional)** collection remains supported for standalone recordings or additional chanting versions. Don't publish the archived Atthavisati legacy entry alongside its migrated integrated recording. Existing text ID and section ID values are retained automatically; do not change them.
+Recordings are now managed exclusively within the text entries in Pages CMS. The archived legacy recording files remain in the repository for backward compatibility and backup; the archived Atthavisati entry remains a draft. Preserve existing text and section IDs when editing.
 
 GitHub is public: committed content, including audio and draft JSON, is visible to anyone who visits the repository, although drafts do not appear in the reader index. Confirm recording rights before committing. For large collections of audio, use an HTTPS audio hosting service and set the recording's audio URL accordingly via the JSON source. Valid assigned recordings appear automatically when site audio is enabled; cached reading text supports offline use but streaming audio may need a connection.
 
