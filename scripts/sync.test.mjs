@@ -114,3 +114,24 @@ test('repeat cycles directly through off, page, sutta and skips page when untime
  assert.equal(nextRepeatMode('page',false),'sutta');
  assert.equal(nextRepeatMode('sutta',false),'off');
 });
+
+import {offlineAudioPlan} from '../sync.mjs';
+import {runInNewContext} from 'node:vm';
+import {readFileSync as readWorker} from 'node:fs';
+test('offline downloads are scoped to the current collection and deduplicate shared audio parts',()=>{
+ const index={compilations:[{id:'a',textIds:['one','two']},{id:'b',textIds:['three']}],recordings:[{textId:'one',parts:[{audio:'/assets/audio/a.mp3'},{audio:'assets/audio/b.mp3'}]},{textId:'two',audio:'assets/audio/a.mp3'},{textId:'three',audio:'assets/audio/c.mp3'},{textId:'two',audio:'https://example.org/stream.mp3'}]};
+ const base='https://example.github.io/pali-sutta/#collections/a',prefix='https://example.github.io/pali-sutta/assets/audio/';
+ assert.deepEqual(offlineAudioPlan(index,'a',base),{urls:[prefix+'a.mp3',prefix+'b.mp3'],external:['https://example.org/stream.mp3']});
+ assert.deepEqual(offlineAudioPlan(index,'b',base),{urls:[prefix+'c.mp3'],external:[]});
+ assert.equal(offlineAudioPlan(index,null,base).urls.length,3);
+ assert.deepEqual(offlineAudioPlan(index,'unknown',base),{urls:[],external:[]});
+});
+test('saved audio supports offline playback, seeking, suffix ranges and invalid ranges',async()=>{
+ const ctx={self:{addEventListener(){}},Response,Headers,URL};runInNewContext(readWorker(new URL('../sw.js',import.meta.url),'utf8'),ctx);
+ const full=()=>new Response('0123456789',{headers:{'Content-Type':'audio/mpeg'}});
+ assert.equal(await (await ctx.storedAudioResponse(full(),null)).text(),'0123456789');
+ const partial=await ctx.storedAudioResponse(full(),'bytes=2-4');assert.equal(partial.status,206);assert.equal(partial.headers.get('Content-Range'),'bytes 2-4/10');assert.equal(partial.headers.get('Content-Length'),'3');assert.equal(await partial.text(),'234');
+ assert.equal(await (await ctx.storedAudioResponse(full(),'bytes=7-')).text(),'789');
+ assert.equal(await (await ctx.storedAudioResponse(full(),'bytes=-2')).text(),'89');
+ assert.equal((await ctx.storedAudioResponse(full(),'bytes=11-')).status,416);
+});

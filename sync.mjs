@@ -102,3 +102,15 @@ export function playbackCompletion({repeatMode,hasPageMarker,hasNextPart,hasNext
   if(hasNextText)return 'next-text';
   return 'stop';
 }
+
+// A collection download includes every assigned same-site audio part, without duplicates.
+// External streams continue to require a connection; never promise their offline availability.
+export function offlineAudioPlan(index,collectionId,baseUrl){
+ const scope=new URL('./',baseUrl),ids=collectionId?new Set(index?.compilations?.find(c=>c.id===collectionId)?.textIds??[]):null,local=new Set(),external=new Set();
+ for(const r of index?.recordings??[]){if(ids&&!ids.has(r.textId))continue;for(const p of r.parts?.length?r.parts:[r]){
+  if(!p.audio)continue;
+  try{const url=new URL(/^https:\/\//i.test(p.audio)?p.audio:String(p.audio).replace(/^\/+/,''),scope);url.hash='';
+   if(url.origin===scope.origin&&url.pathname.startsWith(scope.pathname))local.add(url.href);else external.add(url.href);
+  }catch{}
+ }} return {urls:[...local],external:[...external]};
+}
