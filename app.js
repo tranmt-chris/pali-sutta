@@ -1,4 +1,4 @@
-import {markerFor,sectionAtTime,markerEnd,collectionNeighbor,initialReaderPage,recordingParts,partForSection,normalizeRepeatMode,nextRepeatMode,playbackCompletion,offlineAudioPlan} from './sync.mjs?v=13';
+import {markerFor,sectionAtTime,markerEnd,collectionNeighbor,initialReaderPage,recordingParts,partForSection,normalizeRepeatMode,nextRepeatMode,playbackCompletion,offlineAudioPlan} from './sync.mjs?v=14';
 const $=id=>document.getElementById(id), main=$('main'), audio=$('reader-audio'), app=$('app');
 const esc=(v='')=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const key=v=>encodeURIComponent(v), normalize=v=>String(v??'').toLowerCase().normalize('NFC').replace(/ṁ/g,'ṃ');
@@ -90,7 +90,7 @@ function showWord(word,occurrence){const id=`${occurrence}:${word}`;if(sheetType
 function toggleOption(label,action,on){return `<button type="button" role="switch" aria-checked="${Boolean(on)}" class="option toggle-option" data-action="${action}"><span>${esc(label)}</span><span class="toggle-switch" aria-hidden="true"></span></button>`}
 function showOptions(){ensureBrowseSheet();sheetType='options';selectedWord='';updateReadingText();sheetContent(reader?'Reading options':'Options',toggleOption('English translation','translate',showEnglish())+`<div class="option"><span>Text size</span><div class="settings-buttons"><button type="button" data-action="smaller" aria-label="Smaller text">A−</button><button type="button" data-action="larger" aria-label="Larger text">A+</button></div></div>`+toggleOption('Dark appearance','theme',isDark())+toggleOption('Follow along with audio (auto-turn page)','follow',prefs.follow)+`<div id="offline-option"></div><button type="button" class="option" data-action="reload-app"><span>Reload app</span><span aria-hidden="true">↻</span></button>`);renderOfflineOption();refreshOfflineStatus()}
 
-const APP_CACHE='pali-sutta-v15', AUDIO_CACHE='pali-sutta-offline-audio-v1';
+const APP_CACHE='pali-sutta-v16', AUDIO_CACHE='pali-sutta-offline-audio-v1';
 const offlineState={ready:false,checking:true,cached:new Set(),job:null,error:''};
 let offlineCheck=0;
 function offlineSupported(){return 'serviceWorker' in navigator&&'caches' in window}
@@ -98,13 +98,21 @@ function offlineScope(){const [type,id]=partsOf(reader?.back||route);return type
 function offlinePlan(){return offlineAudioPlan(db.index,offlineScope(),document.baseURI)}
 function ensureBrowseSheet(){if(!$('sheet'))main.insertAdjacentHTML('beforeend','<div id="sheet-backdrop" class="sheet-backdrop" hidden></div><section id="sheet" class="sheet" aria-live="polite" hidden></section>')}
 const absolute=v=>new URL(v,document.baseURI).href;
-async function coreIsReady(){
- if(!navigator.serviceWorker.controller||!await caches.has(APP_CACHE)||!db.index)return false;
- const cache=await caches.open(APP_CACHE),keys=new Set((await cache.keys()).map(r=>r.url));
- const dpd=await cache.match(absolute('content/word-guide/dpd-index.json'));if(!dpd)return false;
+const offlineCorePaths=['./','index.html','app.js?v=14','styles.css?v=12','sync.mjs?v=14','manifest.webmanifest','assets/icon.svg','assets/icon-192.png','assets/icon-512.png','content/index.json','content/word-guide/words.json','content/word-guide/dpd-index.json'];
+function cachedFile(cache,path){return cache.match(absolute(path),{ignoreVary:true})}
+async function neededOfflinePaths(cache){
+ const dpd=await cachedFile(cache,'content/word-guide/dpd-index.json');if(!dpd)return null;
  const shards=(await dpd.json()).shards??[];
- const needed=['./','index.html','app.js?v=13','styles.css?v=12','sync.mjs?v=13','manifest.webmanifest','content/index.json','content/word-guide/words.json','content/word-guide/dpd-index.json',...Object.values(db.index.collections).flat().map(t=>t.path),...shards.map(s=>'content/word-guide/'+s)];
- return needed.every(path=>keys.has(absolute(path)));
+ return [...offlineCorePaths,...Object.values(db.index.collections).flat().map(t=>t.path),...shards.map(s=>'content/word-guide/'+s)];
+}
+async function coreIsReady(){
+ if(!db.index||!await caches.has(APP_CACHE))return false;
+ const reg=await navigator.serviceWorker.getRegistration();
+ if(!navigator.serviceWorker.controller&&!reg?.active)return false;
+ const cache=await caches.open(APP_CACHE),needed=await neededOfflinePaths(cache);
+ if(!needed)return false;
+ const results=await Promise.all(needed.map(path=>cachedFile(cache,path)));
+ return results.every(Boolean);
 }
 async function refreshOfflineStatus(){
  const seq=++offlineCheck;
@@ -131,7 +139,26 @@ function renderOfflineOption(){
 }
 async function waitForOfflineCore(){
  try{await navigator.serviceWorker.register('sw.js')}catch{}
- for(let attempt=0;attempt<60;attempt++){if(await coreIsReady())return;await new Promise(resolve=>setTimeout(resolve,500))}
+ for(let attempt=0;attempt<60;attempt++){
+  if(await coreIsReady())return;
+  const reg=await navigator.serviceWorker.getRegistration();
+  if(reg?.active&&!reg.installing&&await caches.has(APP_CACHE)){
+   // Repair any uncached pages introduced by a CMS content update or lost from cache.
+   if(!navigator.onLine)break;
+   const cache=await caches.open(APP_CACHE);
+   async function ensure(path){
+    if(await cachedFile(cache,path))return;
+    const url=absolute(path),response=await fetch(url,{cache:'reload'});
+    if(!response.ok)throw Error('Unable to save the offline library. Please try again.');
+    await cache.put(url,response);
+   }
+   await ensure('content/word-guide/dpd-index.json');
+   const needed=await neededOfflinePaths(cache);
+   for(let i=0;i<needed.length;i+=8)await Promise.all(needed.slice(i,i+8).map(ensure));
+   if(await coreIsReady())return;
+  }
+  await new Promise(resolve=>setTimeout(resolve,500));
+ }
  throw Error('Offline library is not ready. Connect to the internet and reload the app, then try again.');
 }
 async function downloadOffline(){
@@ -143,7 +170,7 @@ async function downloadOffline(){
   await waitForOfflineCore();offlineState.ready=true;
   const cache=await caches.open(AUDIO_CACHE);offlineState.job.phase='audio';renderOfflineOption();
   for(const url of urls){
-   if(refresh||!await cache.match(url)){
+   if(refresh||!await cache.match(url,{ignoreVary:true})){
     const response=await fetch(url,{cache:'reload'});
     if(response.status!==200||response.headers.get('Content-Type')?.includes('text/html'))throw Error('One of the audio files could not be downloaded. Please retry.');
     await cache.put(url,response);

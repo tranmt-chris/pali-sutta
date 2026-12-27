@@ -1,6 +1,6 @@
-const CACHE='pali-sutta-v15',AUDIO_CACHE='pali-sutta-offline-audio-v1';
-const CORE=['./','./index.html','./styles.css?v=12','./app.js?v=13','./sync.mjs?v=13','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./content/index.json','./content/word-guide/words.json','./content/word-guide/dpd-index.json'];
-self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);const r=await c.match('./content/index.json');const index=await r.json();const texts=Object.values(index.collections).flat().map(t=>t.path);const dpd=await (await c.match('./content/word-guide/dpd-index.json')).json();await c.addAll([...texts,...dpd.shards.map(s=>'./content/word-guide/'+s)]);await self.skipWaiting()})()));
+const CACHE='pali-sutta-v16',AUDIO_CACHE='pali-sutta-offline-audio-v1';
+const CORE=['./','./index.html','./styles.css?v=12','./app.js?v=14','./sync.mjs?v=14','./manifest.webmanifest','./assets/icon.svg','./assets/icon-192.png','./assets/icon-512.png','./content/index.json','./content/word-guide/words.json','./content/word-guide/dpd-index.json'];
+self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE.map(path=>new Request(path,{cache:'reload'})));const r=await c.match('./content/index.json');const index=await r.json();const texts=Object.values(index.collections).flat().map(t=>t.path);const dpd=await (await c.match('./content/word-guide/dpd-index.json')).json();await c.addAll([...texts,...dpd.shards.map(s=>'./content/word-guide/'+s)].map(path=>new Request(path,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',event=>event.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('pali-sutta-')&&k!==CACHE&&k!==AUDIO_CACHE)await caches.delete(k);await self.clients.claim()})()));
 // Media elements commonly request byte ranges, even when reading a completely saved file.
 async function storedAudioResponse(response,range){
@@ -16,7 +16,7 @@ async function storedAudioResponse(response,range){
 async function mediaResponse(req){
  // Explicit refreshes fetch the complete current file instead of a saved version.
  if(req.cache!=='reload'&&await caches.has(AUDIO_CACHE)){
-  const saved=await (await caches.open(AUDIO_CACHE)).match(req.url);
+  const saved=await (await caches.open(AUDIO_CACHE)).match(req.url,{ignoreVary:true});
   if(saved?.status===200)return storedAudioResponse(saved,req.headers.get('range'));
  }
  return fetch(req);
@@ -26,5 +26,5 @@ self.addEventListener('fetch',event=>{
  if(req.method!=='GET'||url.origin!==self.location.origin||!url.pathname.startsWith(new URL(self.registration.scope).pathname))return;
  if(req.destination==='audio'||/\.(mp3|m4a|wav|ogg|opus|webm|aac|flac)$/i.test(url.pathname)){event.respondWith(mediaResponse(req));return}
  if(req.headers.has('range'))return;
- event.respondWith((async()=>{const c=await caches.open(CACHE);try{const response=await fetch(req,{cache:'no-cache'});if(response.ok)await c.put(req,response.clone());return response}catch{const cached=await c.match(req);if(cached)return cached;if(req.mode==='navigate')return c.match('./index.html');return new Response('Offline and not cached',{status:503})}})());
+ event.respondWith((async()=>{const c=await caches.open(CACHE);try{const response=await fetch(req,{cache:'no-cache'});if(response.ok)await c.put(req,response.clone());return response}catch{const cached=await c.match(req,{ignoreVary:true});if(cached)return cached;if(req.mode==='navigate')return c.match('./index.html',{ignoreVary:true});return new Response('Offline and not cached',{status:503})}})());
 });
