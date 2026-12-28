@@ -10,6 +10,7 @@
     {
       "id": "dhp-167",
       "number": 167,
+      "passageName": "Hīnaṁ dhammaṁ na seveyya,",
       "pali": "Hīnaṁ dhammaṁ na seveyya,\npamādena na saṁvase;\nMicchādiṭṭhiṁ na seveyya,\nna siyā lokavaḍḍhano.",
       "english": "Don’t resort to lowly things,\ndon’t abide in negligence,\ndon’t resort to wrong views,\ndon’t perpetuate the world.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-168",
       "number": 168,
+      "passageName": "Uttiṭṭhe nappamajjeyya,",
       "pali": "Uttiṭṭhe nappamajjeyya,\ndhammaṁ sucaritaṁ care;\nDhammacārī sukhaṁ seti,\nasmiṁ loke paramhi ca.",
       "english": "Get up, don’t be heedless,\nlive by principle, with good conduct.\nFor one of good conduct sleeps at ease,\nin this world and the next.",
       "paliHeading": "Suddhodanavatthu",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-169",
       "number": 169,
+      "passageName": "Dhammaṁ care sucaritaṁ,",
       "pali": "Dhammaṁ care sucaritaṁ,\nna naṁ duccaritaṁ care;\nDhammacārī sukhaṁ seti,\nasmiṁ loke paramhi ca.",
       "english": "Live by principle, with good conduct,\ndon’t conduct yourself badly.\nFor one of good conduct sleeps at ease,\nin this world and the next.",
       "paliHeading": "",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-170",
       "number": 170,
+      "passageName": "Yathā pubbuḷakaṁ passe,",
       "pali": "Yathā pubbuḷakaṁ passe,\nyathā passe marīcikaṁ;\nEvaṁ lokaṁ avekkhantaṁ,\nmaccurājā na passati.",
       "english": "Look upon the world\nas a bubble\nor a mirage,\nthen the King of Death won’t see you.",
       "paliHeading": "Pañcasatavipassakabhikkhuvatthu",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-171",
       "number": 171,
+      "passageName": "Etha passathimaṁ lokaṁ,",
       "pali": "Etha passathimaṁ lokaṁ,\ncittaṁ rājarathūpamaṁ;\nYattha bālā visīdanti,\nnatthi saṅgo vijānataṁ.",
       "english": "Come, see this world decked out\nlike a fancy royal chariot.\nHere fools founder,\nbut the discerning are not chained.",
       "paliHeading": "Abhayarājakumāravatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-172",
       "number": 172,
+      "passageName": "Yo ca pubbe pamajjitvā,",
       "pali": "Yo ca pubbe pamajjitvā,\npacchā so nappamajjati;\nSomaṁ lokaṁ pabhāseti,\nabbhā muttova candimā.",
       "english": "He who once was heedless,\nbut turned to heedfulness,\nshines upon this world\nlike the moon freed from clouds.",
       "paliHeading": "Sammajjanattheravatthu",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-173",
       "number": 173,
+      "passageName": "Yassa pāpaṁ kataṁ kammaṁ,",
       "pali": "Yassa pāpaṁ kataṁ kammaṁ,\nkusalena pidhīyati;\nSomaṁ lokaṁ pabhāseti,\nabbhā muttova candimā.",
       "english": "Someone whose bad deed\nis supplanted by the good,\nshines upon this world,\nlike the moon freed from clouds.",
       "paliHeading": "Aṅgulimālattheravatthu",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-174",
       "number": 174,
+      "passageName": "Andhabhūto ayaṁ loko,",
       "pali": "Andhabhūto ayaṁ loko,\ntanukettha vipassati;\nSakuṇo jālamuttova,\nappo saggāya gacchati.",
       "english": "Blind is the world,\nfew are those who clearly see.\nOnly a handful go to heaven,\nlike a bird freed from a net.",
       "paliHeading": "Pesakāradhītāvatthu",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-175",
       "number": 175,
+      "passageName": "Haṁsādiccapathe yanti,",
       "pali": "Haṁsādiccapathe yanti,\nākāse yanti iddhiyā;\nNīyanti dhīrā lokamhā,\njetvā māraṁ savāhiniṁ.",
       "english": "Swans fly by the sun’s path,\npsychic sages fly through space.\nThe attentive leave the world,\nhaving vanquished Māra with his legions.",
       "paliHeading": "Tiṁsabhikkhuvatthu",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-176",
       "number": 176,
+      "passageName": "Ekaṁ dhammaṁ atītassa,",
       "pali": "Ekaṁ dhammaṁ atītassa,\nmusāvādissa jantuno;\nVitiṇṇaparalokassa,\nnatthi pāpaṁ akāriyaṁ.",
       "english": "When a personage, spurning the hereafter,\ntransgresses in just one thing—\nlying—\nthere is no evil they would not do.",
       "paliHeading": "Ciñcamāṇavikāvatthu",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-177",
       "number": 177,
+      "passageName": "Na ve kadariyā devalokaṁ vajanti,",
       "pali": "Na ve kadariyā devalokaṁ vajanti,\nBālā have nappasaṁsanti dānaṁ;\nDhīro ca dānaṁ anumodamāno,\nTeneva so hoti sukhī parattha.",
       "english": "The miserly don’t ascend to heaven,\nit takes a fool to not praise giving.\nThe attentive celebrate giving,\nand so find happiness in the hereafter.",
       "paliHeading": "Asadisadānavatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-178",
       "number": 178,
+      "passageName": "Pathabyā ekarajjena,",
       "pali": "Pathabyā ekarajjena,\nsaggassa gamanena vā;\nSabbalokādhipaccena,\nsotāpattiphalaṁ varaṁ.",
       "english": "The fruit of stream-entry is better\nthan being the one king of the earth,\nthan going to heaven,\nthan lordship over all the world.",
       "paliHeading": "Anāthapiṇḍikaputtakālavatthu",

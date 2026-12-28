@@ -14,6 +14,7 @@
     {
       "id": "pe-030",
       "number": 30,
+      "passageName": "Namo Tassa Bhagavato Arahato",
       "paliHeading": "NAMASKĀRA",
       "englishHeading": "HOMAGE",
       "pali": "Namo Tassa Bhagavato Arahato\nSammā-sambuddhassa\n(repeat three times)",
@@ -23,6 +24,7 @@
     {
       "id": "pe-031",
       "number": 31,
+      "passageName": "Buddhaṃ saraṇaṃ gacchāmi",
       "paliHeading": "TI-SARAṆA",
       "englishHeading": "THE THREE REFUGES",
       "pali": "Buddhaṃ saraṇaṃ gacchāmi\nDhammaṃ saraṇaṃ gacchāmi\nSaṅghaṃ saraṇaṃ gacchāmi",
@@ -32,6 +34,7 @@
     {
       "id": "pe-032",
       "number": 32,
+      "passageName": "Dutiyampi Buddhaṃ saraṇaṃ gacchāmi",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Dutiyampi Buddhaṃ saraṇaṃ gacchāmi\nDutiyampi Dhammaṃ saraṇaṃ gacchāmi\nDutiyampi Saṅghaṃ saraṇaṃ gacchāmi",
@@ -41,6 +44,7 @@
     {
       "id": "pe-033",
       "number": 33,
+      "passageName": "Tatiyampi Buddhaṃ saraṇaṃ gacchāmi",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Tatiyampi Buddhaṃ saraṇaṃ gacchāmi\nTatiyampi Dhammaṃ saraṇaṃ gacchāmi\nTatiyampi Saṅghaṃ saraṇaṃ gacchāmi",

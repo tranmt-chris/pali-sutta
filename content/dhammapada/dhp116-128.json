@@ -10,6 +10,7 @@
     {
       "id": "dhp-116",
       "number": 116,
+      "passageName": "Abhittharetha kalyāṇe,",
       "pali": "Abhittharetha kalyāṇe,\npāpā cittaṁ nivāraye;\nDandhañhi karoto puññaṁ,\npāpasmiṁ ramatī mano.",
       "english": "Rush to do good,\nshield your mind from evil;\nfor when you’re slow to do good,\nyour thoughts delight in wickedness.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-117",
       "number": 117,
+      "passageName": "Pāpañce puriso kayirā,",
       "pali": "Pāpañce puriso kayirā,\nNa naṁ kayirā punappunaṁ;\nNa tamhi chandaṁ kayirātha,\nDukkho pāpassa uccayo.",
       "english": "If you do something bad,\ndon’t do it again and again,\ndon’t set your heart on it,\nfor piling up evil is suffering.",
       "paliHeading": "Seyyasakattheravatthu",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-118",
       "number": 118,
+      "passageName": "Puññañce puriso kayirā,",
       "pali": "Puññañce puriso kayirā,\nkayirā naṁ punappunaṁ;\nTamhi chandaṁ kayirātha,\nsukho puññassa uccayo.",
       "english": "If you do something good,\ndo it again and again,\nset your heart on it,\nfor piling up goodness is joyful.",
       "paliHeading": "Lājadevadhītāvatthu",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-119",
       "number": 119,
+      "passageName": "Pāpopi passati bhadraṁ,",
       "pali": "Pāpopi passati bhadraṁ,\nYāva pāpaṁ na paccati;\nYadā ca paccati pāpaṁ,\nAtha pāpo pāpāni passati.",
       "english": "Even the wicked see good things,\nso long as their wickedness has not ripened.\nBut as soon as that wickedness ripens,\nthen the wicked see wicked things.",
       "paliHeading": "Anāthapiṇḍikaseṭṭhivatthu",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-120",
       "number": 120,
+      "passageName": "Bhadropi passati pāpaṁ,",
       "pali": "Bhadropi passati pāpaṁ,\nYāva bhadraṁ na paccati;\nYadā ca paccati bhadraṁ,\nAtha bhadro bhadrāni passati.",
       "english": "Even the good see wicked things,\nso long as their goodness has not ripened.\nBut as soon as that goodness ripens,\nthen the good see good things.",
       "paliHeading": "",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-121",
       "number": 121,
+      "passageName": "Māvamaññetha pāpassa,",
       "pali": "Māvamaññetha pāpassa,\nna mantaṁ āgamissati;\nUdabindunipātena,\nudakumbhopi pūrati;\nBālo pūrati pāpassa,\nthokaṁ thokampi ācinaṁ.",
       "english": "Think not lightly of evil,\nthat it won’t come back to you.\nThe pot is filled with water\nfalling drop by drop;\nthe fool is filled with wickedness\npiled up bit by bit.",
       "paliHeading": "Asaññataparikkhāravatthu",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-122",
       "number": 122,
+      "passageName": "Māvamaññetha puññassa,",
       "pali": "Māvamaññetha puññassa,\nna mandaṁ āgamissati;\nUdabindunipātena,\nudakumbhopi pūrati;\nDhīro pūrati puññassa,\nthokaṁ thokampi ācinaṁ.",
       "english": "Think not lightly of goodness,\nthat it won’t come back to you.\nThe pot is filled with water\nfalling drop by drop;\nthe attentive one is filled with goodness\npiled up bit by bit.",
       "paliHeading": "Biḷālapādakaseṭṭhivatthu",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-123",
       "number": 123,
+      "passageName": "Vāṇijova bhayaṁ maggaṁ,",
       "pali": "Vāṇijova bhayaṁ maggaṁ,\nappasattho mahaddhano;\nVisaṁ jīvitukāmova,\npāpāni parivajjaye.",
       "english": "Avoid wickedness,\nas a merchant with rich cargo and small escort\nwould avoid a dangerous road,\nor one who loves life would avoid drinking poison.",
       "paliHeading": "Mahādhanavāṇijavatthu",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-124",
       "number": 124,
+      "passageName": "Pāṇimhi ce vaṇo nāssa,",
       "pali": "Pāṇimhi ce vaṇo nāssa,\nhareyya pāṇinā visaṁ;\nNābbaṇaṁ visamanveti,\nnatthi pāpaṁ akubbato.",
       "english": "You can carry poison in your hand\nif it has no wound,\nfor poison does not infect without a wound;\nnothing bad happens unless you do bad.",
       "paliHeading": "Kukkuṭamittanesādavatthu",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-125",
       "number": 125,
+      "passageName": "Yo appaduṭṭhassa narassa dussati,",
       "pali": "Yo appaduṭṭhassa narassa dussati,\nSuddhassa posassa anaṅgaṇassa;\nTameva bālaṁ pacceti pāpaṁ,\nSukhumo rajo paṭivātaṁva khitto.",
       "english": "Whoever wrongs a man who has done no wrong,\na pure man who has not a blemish,\nthe evil backfires on the fool,\nlike fine dust thrown upwind.",
       "paliHeading": "Kokasunakhaluddakavatthu",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-126",
       "number": 126,
+      "passageName": "Gabbhameke uppajjanti,",
       "pali": "Gabbhameke uppajjanti,\nnirayaṁ pāpakammino;\nSaggaṁ sugatino yanti,\nparinibbanti anāsavā.",
       "english": "Some are born in a womb;\nevildoers go to hell;\nthe virtuous go to heaven;\nthe undefiled are fully extinguished.",
       "paliHeading": "Maṇikārakulūpakatissattheravatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-127",
       "number": 127,
+      "passageName": "Na antalikkhe na samuddamajjhe,",
       "pali": "Na antalikkhe na samuddamajjhe,\nNa pabbatānaṁ vivaraṁ pavissa;\nNa vijjatī so jagatippadeso,\nYatthaṭṭhito mucceyya pāpakammā.",
       "english": "Not in midair, nor mid-ocean,\nnor hiding in a mountain cleft;\nyou’ll find no place on the planet\nto escape your wicked deeds.",
       "paliHeading": "Tayojanavatthu",
@@ -118,6 +130,7 @@
     {
       "id": "dhp-128",
       "number": 128,
+      "passageName": "Na antalikkhe na samuddamajjhe,",
       "pali": "Na antalikkhe na samuddamajjhe,\nNa pabbatānaṁ vivaraṁ pavissa;\nNa vijjatī so jagatippadeso,\nYatthaṭṭhitaṁ nappasaheyya maccu.",
       "english": "Not in midair, nor mid-ocean,\nnor hiding in a mountain cleft;\nyou’ll find no place on the planet\nwhere you won’t be vanquished by death.",
       "paliHeading": "Suppabuddhasakyavatthu",

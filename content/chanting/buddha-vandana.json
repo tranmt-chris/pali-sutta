@@ -13,6 +13,7 @@
     {
       "id": "pe-002",
       "number": 2,
+      "passageName": "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Arahaṃ Sammā-sambuddho\nVijjā-caraṇa-sampanno\nSugato Lokavidū Anuttaro\nPurisa-damma-sārathī\nSatthā Deva-manussānaṃ\nBuddho Bhagavāti",
@@ -25,6 +26,7 @@
     {
       "id": "pe-003",
       "number": 3,
+      "passageName": "Iti pi so Bhagavā Arahaṃ",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Arahaṃ\nArahaṃ vata so Bhagavā\nArahantaṃ saraṇaṃ gacchāmi\nArahantaṃ sirasa namāmi",
@@ -36,6 +38,7 @@
     {
       "id": "pe-004",
       "number": 4,
+      "passageName": "Arahaṃ arahoti nāmena",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Arahaṃ arahoti nāmena\nArahaṃ pāpaṃ pakāraye\nArahatta phalaṃ patto\nArahaṃ nāma te namo",
@@ -46,6 +49,7 @@
     {
       "id": "pe-005",
       "number": 5,
+      "passageName": "Iti pi so Bhagavā Sammā-sambuddho",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Sammā-sambuddho\nSammā sambuddho vata so Bhagavā\nSammā-sambuddhaṃ saraṇaṃ gacchāmi\nSammā sambuddhaṃ sirasā namāmi",
@@ -56,6 +60,7 @@
     {
       "id": "pe-006",
       "number": 6,
+      "passageName": "Sammā-sambuddha-ñāṇena",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Sammā-sambuddha-ñāṇena\nSammā-sambuddha-desanā\nSammā-sambuddha-lokasmiṃ\nSammā-sambuddha te namo",
@@ -66,6 +71,7 @@
     {
       "id": "pe-007",
       "number": 7,
+      "passageName": "Iti pi so Bhagavā vijjā-caraṇa sampanno",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā vijjā-caraṇa sampanno\nVijjā-caraṇa sampanno vata so Bhagavā\nVijjā-caraṇa sampannaṃ saraṇaṃ gacchāmi\nVijjā-caraṇa sampannaṃ sirasā namāmi",
@@ -76,6 +82,7 @@
     {
       "id": "pe-008",
       "number": 8,
+      "passageName": "Vijjā-caraṇa sampanno",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Vijjā-caraṇa sampanno\nTassa vijjā pakāsitā\nAtītā-nāga-tuppanno\nVijjā-caraṇa te namo",
@@ -86,6 +93,7 @@
     {
       "id": "pe-009",
       "number": 9,
+      "passageName": "Iti pi so Bhagavā Sugato",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Sugato\nSugato vata so Bhagavā\nSugataṃ saraṇaṃ gacchāmi\nSugataṃ sirasā namāmi",
@@ -96,6 +104,7 @@
     {
       "id": "pe-010",
       "number": 10,
+      "passageName": "Sugato sugatattānaṃ",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Sugato sugatattānaṃ\nSugato sundaraṃ pi ca\nNibbānaṃ sugatiṃ yanti\nSugato nāma te namo",
@@ -106,6 +115,7 @@
     {
       "id": "pe-011",
       "number": 11,
+      "passageName": "Iti pi so Bhagavā Lokavidū",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Lokavidū\nLokavidū vata so Bhagavā\nLokaviduṃ saraṇaṃ gacchāmi\nLokaviduṃ sirasā namāmi",
@@ -116,6 +126,7 @@
     {
       "id": "pe-012",
       "number": 12,
+      "passageName": "Lokavidūti nāmena",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Lokavidūti nāmena\nAtītā-nāgate vidū\nSaṅkhārasatta mokāse\nLokavidū nāma te namo",
@@ -126,6 +137,7 @@
     {
       "id": "pe-013",
       "number": 13,
+      "passageName": "Iti pi so Bhagavā Anuttaro",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Anuttaro\nAnuttaro vata so Bhagavā\nAnuttaraṃ saraṇaṃ gacchāmi\nAnuttaraṃ sirasā namāmi",
@@ -136,6 +148,7 @@
     {
       "id": "pe-014",
       "number": 14,
+      "passageName": "Anuttaro ñāna sīlena",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Anuttaro ñāna sīlena\nYo lokassa Anuttaro\nAnuttaro pūja lokasmiṃ\nTaṃ namassāmi Anuttaro",
@@ -146,6 +159,7 @@
     {
       "id": "pe-015",
       "number": 15,
+      "passageName": "Iti pi so Bhagavā purisa-damma-sārathī",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā purisa-damma-sārathī\nPurisa-damma-sārathi vata so Bhagavā\nPurisa-damma-sārathiṃ saraṇaṃ gacchāmi\nPurisa-damma-sārathiṃ sirasā namāmi",
@@ -156,6 +170,7 @@
     {
       "id": "pe-016",
       "number": 16,
+      "passageName": "Sārathī sārathī devā",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Sārathī sārathī devā\nYo lokassa sārathī\nSārathī pūjā lokasmiṃ\nTaṃ namassāmi sārathī",
@@ -166,6 +181,7 @@
     {
       "id": "pe-017",
       "number": 17,
+      "passageName": "Iti pi so Bhagavā Satthā",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Satthā\nSatthā vata so Bhagavā\nSatthāraṃ saraṇaṃ gacchāmi\nSatthāraṃ sirasā namāmi",
@@ -176,6 +192,7 @@
     {
       "id": "pe-018",
       "number": 18,
+      "passageName": "Deva yakkha manussānaṃ",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Deva yakkha manussānaṃ\nLoke agga phalaṃ dadaṃ\nDadantaṃ damayantānaṃ\nPurisā-jañña te namo",
@@ -186,6 +203,7 @@
     {
       "id": "pe-019",
       "number": 19,
+      "passageName": "Iti pi so Bhagavā Bhagavā",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Iti pi so Bhagavā Bhagavā\nBhagavā vata so Bhagavā\nBhagavāntaṃ saraṇaṃ gacchāmi\nBhagavantaṃ sirasā namāmi",
@@ -196,6 +214,7 @@
     {
       "id": "pe-020",
       "number": 20,
+      "passageName": "Bhagavā Bhagavā yutto",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Bhagavā Bhagavā yutto\nBhaggaṃ kilesa vāhato\nBhaggaṃ sansāra muttāro\nBhagavā nāma te namo",
@@ -206,6 +225,7 @@
     {
       "id": "pe-021",
       "number": 21,
+      "passageName": "Ete navā gunā yassa",
       "paliHeading": "",
       "englishHeading": "",
       "pali": "Ete navā gunā yassa\nSambuddhassa sirīmato\nNamāmi taṃ mahāvīraṃ\nSabbaññuṃ dipaduttamaṃ\n\nSādhu ! Sādhu ! Sādhu !",

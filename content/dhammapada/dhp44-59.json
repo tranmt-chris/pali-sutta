@@ -10,6 +10,7 @@
     {
       "id": "dhp-044",
       "number": 44,
+      "passageName": "Ko imaṁ pathaviṁ vicessati,",
       "pali": "Ko imaṁ pathaviṁ vicessati,\nYamalokañca imaṁ sadevakaṁ;\nKo dhammapadaṁ sudesitaṁ,\nKusalo pupphamiva pacessati.",
       "english": "Who bestirs this earth,\nand the Yama realm with its gods?\nWho sets out the well-taught word of truth,\nas an expert a flower?",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-045",
       "number": 45,
+      "passageName": "Sekho pathaviṁ vicessati,",
       "pali": "Sekho pathaviṁ vicessati,\nYamalokañca imaṁ sadevakaṁ;\nSekho dhammapadaṁ sudesitaṁ,\nKusalo pupphamiva pacessati.",
       "english": "A trainee bestirs this earth,\nand the Yama realm with its gods.\nA trainee sets out the well-taught word of truth,\nas an expert a flower.",
       "paliHeading": "",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-046",
       "number": 46,
+      "passageName": "Pheṇūpamaṁ kāyamimaṁ viditvā,",
       "pali": "Pheṇūpamaṁ kāyamimaṁ viditvā,\nMarīcidhammaṁ abhisambudhāno;\nChetvāna mārassa papupphakāni,\nAdassanaṁ maccurājassa gacche.",
       "english": "Knowing this body’s like foam,\nrealizing it’s all just a mirage,\nand cutting off Māra’s blossoming,\nvanish from the King of Death.",
       "paliHeading": "Marīcikammaṭṭhānikabhikkhuvatthu",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-047",
       "number": 47,
+      "passageName": "Pupphāni heva pacinantaṁ,",
       "pali": "Pupphāni heva pacinantaṁ,\nbyāsattamanasaṁ naraṁ;\nSuttaṁ gāmaṁ mahoghova,\nmaccu ādāya gacchati.",
       "english": "As a mighty flood sweeps off a sleeping village,\ndeath steals away a man\neven as he gathers flowers,\nhis mind caught up in them.",
       "paliHeading": "Viṭaṭūbhavatthu",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-048",
       "number": 48,
+      "passageName": "Pupphāni heva pacinantaṁ,",
       "pali": "Pupphāni heva pacinantaṁ,\nbyāsattamanasaṁ naraṁ;\nAtittaññeva kāmesu,\nantako kurute vasaṁ.",
       "english": "The terminator gains control of the man\nwho has not had his fill of pleasures,\neven as he gathers flowers,\nhis mind caught up in them.",
       "paliHeading": "Patipūjikakumārivatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-049",
       "number": 49,
+      "passageName": "Yathāpi bhamaro pupphaṁ,",
       "pali": "Yathāpi bhamaro pupphaṁ,\nvaṇṇagandhamaheṭhayaṁ;\nPaleti rasamādāya,\nevaṁ gāme munī care.",
       "english": "A bee takes the nectar\nand moves on, doing no damage\nto the flower’s beauty and fragrance;\nand that’s how a sage should walk in the village.",
       "paliHeading": "Macchariyakosiyaseṭṭhivatthu",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-050",
       "number": 50,
+      "passageName": "Na paresaṁ vilomāni,",
       "pali": "Na paresaṁ vilomāni,\nna paresaṁ katākataṁ;\nAttanova avekkheyya,\nkatāni akatāni ca.",
       "english": "Don’t find fault with others,\nwith what they’ve done or left undone.\nYou should only watch yourself,\nwhat you’ve done or left undone.",
       "paliHeading": "Pāveyyaājīvakavatthu",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-051",
       "number": 51,
+      "passageName": "Yathāpi ruciraṁ pupphaṁ,",
       "pali": "Yathāpi ruciraṁ pupphaṁ,\nvaṇṇavantaṁ agandhakaṁ;\nEvaṁ subhāsitā vācā,\naphalā hoti akubbato.",
       "english": "Just like a glorious flower\nthat’s colorful but lacks fragrance;\neloquent speech is fruitless\nfor one who does not act on it.",
       "paliHeading": "Chattapāṇiupāsakavatthu",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-052",
       "number": 52,
+      "passageName": "Yathāpi ruciraṁ pupphaṁ,",
       "pali": "Yathāpi ruciraṁ pupphaṁ,\nVaṇṇavantaṁ sagandhakaṁ;\nEvaṁ subhāsitā vācā,\nSaphalā hoti kubbato.",
       "english": "Just like a glorious flower\nthat’s both colorful and fragrant,\neloquent speech is fruitful\nfor one who acts on it.",
       "paliHeading": "",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-053",
       "number": 53,
+      "passageName": "Yathāpi puppharāsimhā,",
       "pali": "Yathāpi puppharāsimhā,\nkayirā mālāguṇe bahū;\nEvaṁ jātena maccena,\nkattabbaṁ kusalaṁ bahuṁ.",
       "english": "Just as one would create many garlands\nfrom a heap of flowers,\nwhen a person has come to be born,\nthey should do many skillful things.",
       "paliHeading": "Visākhāvatthu",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-054",
       "number": 54,
+      "passageName": "Na pupphagandho paṭivātameti,",
       "pali": "Na pupphagandho paṭivātameti,\nNa candanaṁ tagaramallikā vā;\nSatañca gandho paṭivātameti,\nSabbā disā sappuriso pavāyati.",
       "english": "The fragrance of flowers doesn’t spread upwind,\nnor sandalwood, pinwheel, or jasmine;\nbut the fragrance of the good spreads upwind;\na true person’s virtue spreads in every direction.",
       "paliHeading": "Ānandattherapañhavatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-055",
       "number": 55,
+      "passageName": "Candanaṁ tagaraṁ vāpi,",
       "pali": "Candanaṁ tagaraṁ vāpi,\nuppalaṁ atha vassikī;\nEtesaṁ gandhajātānaṁ,\nsīlagandho anuttaro.",
       "english": "Among all the fragrances—\nsandalwood or pinwheel\nor lotus or jasmine—\nthe fragrance of virtue is supreme.",
       "paliHeading": "",
@@ -118,6 +130,7 @@
     {
       "id": "dhp-056",
       "number": 56,
+      "passageName": "Appamatto ayaṁ gandho,",
       "pali": "Appamatto ayaṁ gandho,\nyāyaṁ tagaracandanī;\nYo ca sīlavataṁ gandho,\nvāti devesu uttamo.",
       "english": "Faint is the fragrance\nof sandal or pinwheel;\nbut the fragrance of the virtuous\nfloats to the highest gods.",
       "paliHeading": "Mahākassapattherapiṇḍapātadinnavatthu",
@@ -127,6 +140,7 @@
     {
       "id": "dhp-057",
       "number": 57,
+      "passageName": "Tesaṁ sampannasīlānaṁ,",
       "pali": "Tesaṁ sampannasīlānaṁ,\nappamādavihārinaṁ;\nSammadaññāvimuttānaṁ,\nmāro maggaṁ na vindati.",
       "english": "For those accomplished in ethics,\nmeditating diligently,\nfreed through the highest knowledge,\nMāra cannot find their path.",
       "paliHeading": "Godhikattheraparinibbānavatthu",
@@ -136,6 +150,7 @@
     {
       "id": "dhp-058",
       "number": 58,
+      "passageName": "Yathā saṅkāradhānasmiṁ,",
       "pali": "Yathā saṅkāradhānasmiṁ,\nujjhitasmiṁ mahāpathe;\nPadumaṁ tattha jāyetha,\nsucigandhaṁ manoramaṁ.",
       "english": "From a heap of trash\ndiscarded on the highway,\na lotus might blossom,\nfragrant and delightful.",
       "paliHeading": "Garahadinnavatthu",
@@ -145,6 +160,7 @@
     {
       "id": "dhp-059",
       "number": 59,
+      "passageName": "Evaṁ saṅkārabhūtesu,",
       "pali": "Evaṁ saṅkārabhūtesu,\nandhabhūte puthujjane;\nAtirocati paññāya,\nsammāsambuddhasāvako.",
       "english": "So too, among those thought of as trash,\na disciple of the perfect Buddha\noutshines with their wisdom\nthe blind ordinary folk.",
       "paliHeading": "",

@@ -9,6 +9,7 @@
     {
       "id": "pe-066",
       "number": 66,
+      "passageName": "Vandāmi cetiyaṃ sabbaṃ",
       "pali": "Vandāmi cetiyaṃ sabbaṃ\nSabbaṭṭhānesu patiṭṭhitaṃ\nSārīrikadhātu-mahābodhiṃ\nBuddharūpaṃ sakalaṃ sadā",
       "english": "I pay homage to every shrine,\nwherever it may stand,\nto the sacred relics and the great Bodhi tree,\nand always to all images of the Buddha.",
       "paliHeading": "CETIYA VANDANĀ",
@@ -18,6 +19,7 @@
     {
       "id": "pe-067",
       "number": 67,
+      "passageName": "Yassa mūle nisinno va",
       "pali": "Yassa mūle nisinno va\nSabbāri vijayaṃ akā\nPatto sabbaññutaṃ satthā\nVande taṃ bodhipādapaṃ",
       "english": "Beneath this tree, seated at its root,\nthe Teacher overcame all obstacles\nand attained perfect awakening.\nTo that Bodhi tree, I offer homage.",
       "paliHeading": "BODHI VANDANĀ",
@@ -27,6 +29,7 @@
     {
       "id": "pe-068",
       "number": 68,
+      "passageName": "Ime ete mahā-Bodhī",
       "pali": "Ime ete mahā-Bodhī\nLokanāthena pūjitā\nAhaṃ pi te namassāmi\nBodhirāja namatthu te\nSādhu ! Sādhu ! Sādhu !",
       "english": "To these great trees of awakening,\nhonoured by the Teacher of the world,\nI, too, offer reverent homage.\nHomage to you, great Bodhi tree.\nExcellent! Excellent! Excellent!",
       "paliHeading": "",

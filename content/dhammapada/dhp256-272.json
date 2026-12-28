@@ -10,6 +10,7 @@
     {
       "id": "dhp-256",
       "number": 256,
+      "passageName": "Na tena hoti dhammaṭṭho,",
       "pali": "Na tena hoti dhammaṭṭho,\nyenatthaṁ sāhasā naye;\nYo ca atthaṁ anatthañca,\nubho niccheyya paṇḍito.",
       "english": "You don’t become just\nby passing hasty judgment.\nAn astute person evaluates both\nwhat is pertinent and what is irrelevant.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-257",
       "number": 257,
+      "passageName": "Asāhasena dhammena,",
       "pali": "Asāhasena dhammena,\nsamena nayatī pare;\nDhammassa gutto medhāvī,\n“dhammaṭṭho”ti pavuccati.",
       "english": "A wise one judges others without haste,\njustly and impartially;\nthat guardian of the law\nis said to be just.",
       "paliHeading": "",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-258",
       "number": 258,
+      "passageName": "Na tena paṇḍito hoti,",
       "pali": "Na tena paṇḍito hoti,\nyāvatā bahu bhāsati;\nKhemī averī abhayo,\n“paṇḍito”ti pavuccati.",
       "english": "You’re not an astute scholar\njust because you speak a lot.\nOne who is secure, free of enmity and fear,\nis said to be astute.",
       "paliHeading": "Chabbaggiyavatthu",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-259",
       "number": 259,
+      "passageName": "Na tāvatā dhammadharo,",
       "pali": "Na tāvatā dhammadharo,\nyāvatā bahu bhāsati;\nYo ca appampi sutvāna,\ndhammaṁ kāyena passati;\nSa ve dhammadharo hoti,\nyo dhammaṁ nappamajjati.",
       "english": "You’re not one who has memorized the teaching\njust because you recite a lot.\nSomeone who directly sees the teaching\nafter hearing only a little\nis truly one who has memorized the teaching,\nfor they can never forget it.",
       "paliHeading": "Ekudānakhīṇāsavavatthu",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-260",
       "number": 260,
+      "passageName": "Na tena thero so hoti,",
       "pali": "Na tena thero so hoti,\nyenassa palitaṁ siro;\nParipakko vayo tassa,\n“moghajiṇṇo”ti vuccati.",
       "english": "You don’t become a senior\nby getting some grey hairs;\nfor one ripe only in age,\nis said to have aged in vain.",
       "paliHeading": "Lakuṇḍakabhaddiyattheravatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-261",
       "number": 261,
+      "passageName": "Yamhi saccañca dhammo ca,",
       "pali": "Yamhi saccañca dhammo ca,\nahiṁsā saṁyamo damo;\nSa ve vantamalo dhīro,\n“thero” iti pavuccati.",
       "english": "One who is truthful and principled,\nharmless, restrained, and self-controlled,\nattentive, purged of stains,\nis said to be a senior.",
       "paliHeading": "",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-262",
       "number": 262,
+      "passageName": "Na vākkaraṇamattena,",
       "pali": "Na vākkaraṇamattena,\nvaṇṇapokkharatāya vā;\nSādhurūpo naro hoti,\nissukī maccharī saṭho.",
       "english": "Not by mere enunciation,\nor a beautiful complexion\ndoes a person become holy,\nif they’re jealous, stingy, and devious.",
       "paliHeading": "Sambahulabhikkhuvatthu",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-263",
       "number": 263,
+      "passageName": "Yassa cetaṁ samucchinnaṁ,",
       "pali": "Yassa cetaṁ samucchinnaṁ,\nmūlaghaccaṁ samūhataṁ;\nSa vantadoso medhāvī,\n“sādhurūpo”ti vuccati.",
       "english": "But if they’ve cut that out,\ndug it up at the root, eradicated it,\nthat intelligent one, purged of vice,\nis said to be holy.",
       "paliHeading": "",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-264",
       "number": 264,
+      "passageName": "Na muṇḍakena samaṇo,",
       "pali": "Na muṇḍakena samaṇo,\nabbato alikaṁ bhaṇaṁ;\nIcchālobhasamāpanno,\nsamaṇo kiṁ bhavissati.",
       "english": "A liar and breaker of vows is no ascetic\njust because they shave their head.\nHow on earth can one be an ascetic\nwho’s full of desire and greed?",
       "paliHeading": "Hatthakavatthu",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-265",
       "number": 265,
+      "passageName": "Yo ca sameti pāpāni,",
       "pali": "Yo ca sameti pāpāni,\naṇuṁthūlāni sabbaso;\nSamitattā hi pāpānaṁ,\n“samaṇo”ti pavuccati.",
       "english": "One who stops all wicked deeds,\ngreat and small,\nbecause of stopping wicked deeds\nis said to be an ascetic.",
       "paliHeading": "",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-266",
       "number": 266,
+      "passageName": "Na tena bhikkhu so hoti,",
       "pali": "Na tena bhikkhu so hoti,\nyāvatā bhikkhate pare;\nVissaṁ dhammaṁ samādāya,\nbhikkhu hoti na tāvatā.",
       "english": "You don’t become a mendicant\njust by begging from others.\nOne who has undertaken domestic duties\nhas not yet become a mendicant.",
       "paliHeading": "Aññatarabrāhmaṇavatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-267",
       "number": 267,
+      "passageName": "Yodha puññañca pāpañca,",
       "pali": "Yodha puññañca pāpañca,\nbāhetvā brahmacariyavā;\nSaṅkhāya loke carati,\nsa ve “bhikkhū”ti vuccati.",
       "english": "But one living a spiritual life,\nwho has banished both merit and evil,\nwho wanders having appraised the world,\nis said to be a mendicant.",
       "paliHeading": "",
@@ -118,6 +130,7 @@
     {
       "id": "dhp-268",
       "number": 268,
+      "passageName": "Na monena munī hoti,",
       "pali": "Na monena munī hoti,\nmūḷharūpo aviddasu;\nYo ca tulaṁva paggayha,\nvaramādāya paṇḍito.",
       "english": "You don’t become a sage by being sagelike,\nwhile still confused and ignorant.\nThe astute one who holds the scales,\ntaking only the best,",
       "paliHeading": "Titthiyavatthu",
@@ -127,6 +140,7 @@
     {
       "id": "dhp-269",
       "number": 269,
+      "passageName": "Pāpāni parivajjeti,",
       "pali": "Pāpāni parivajjeti,\nsa munī tena so muni;\nYo munāti ubho loke,\n“muni” tena pavuccati.",
       "english": "and shunning the bad—\nthat is a sage, <j>and that is how one becomes a sage.\nOne who sagely weighs both in the world,\nis thereby said to be a sage.",
       "paliHeading": "",
@@ -136,6 +150,7 @@
     {
       "id": "dhp-270",
       "number": 270,
+      "passageName": "Na tena ariyo hoti,",
       "pali": "Na tena ariyo hoti,\nyena pāṇāni hiṁsati;\nAhiṁsā sabbapāṇānaṁ,\n“ariyo”ti pavuccati.",
       "english": "You don’t become a noble one\nby harming living beings.\nOne harmless toward all living beings\nis said to be a noble one.",
       "paliHeading": "Bālisikavatthu",
@@ -145,6 +160,7 @@
     {
       "id": "dhp-271",
       "number": 271,
+      "passageName": "Na sīlabbatamattena,",
       "pali": "Na sīlabbatamattena,\nbāhusaccena vā pana;\nAtha vā samādhilābhena,\nvivittasayanena vā.",
       "english": "Not by precepts and observances,\nnor by much learning,\nnor by meditative immersion,\nnor by living in seclusion,",
       "paliHeading": "Sambahulasīlādisampannabhikkhuvatthu",
@@ -154,6 +170,7 @@
     {
       "id": "dhp-272",
       "number": 272,
+      "passageName": "Phusāmi nekkhammasukhaṁ,",
       "pali": "Phusāmi nekkhammasukhaṁ,\naputhujjanasevitaṁ;\nBhikkhu vissāsamāpādi,\nappatto āsavakkhayaṁ.",
       "english": "do I experience the bliss of renunciation\nnot frequented by ordinary people.\nA mendicant cannot rest confident\nwithout attaining the end of defilements.",
       "paliHeading": "",

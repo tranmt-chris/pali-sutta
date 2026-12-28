@@ -10,6 +10,7 @@
     {
       "id": "dhp-273",
       "number": 273,
+      "passageName": "Maggānaṭṭhaṅgiko seṭṭho,",
       "pali": "Maggānaṭṭhaṅgiko seṭṭho,\nsaccānaṁ caturo padā;\nVirāgo seṭṭho dhammānaṁ,\ndvipadānañca cakkhumā.",
       "english": "Of paths, the eightfold is the best;\nof truths, the four statements;\ndispassion is the best of things,\nand the Clear-eyed One is the best of humans.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-274",
       "number": 274,
+      "passageName": "Eseva maggo natthañño,",
       "pali": "Eseva maggo natthañño,\nDassanassa visuddhiyā;\nEtañhi tumhe paṭipajjatha,\nMārassetaṁ pamohanaṁ.",
       "english": "<em>This</em> is the path, there is no other\nfor the purification of vision.\nYou all must practice this,\nit is the way to baffle Māra.",
       "paliHeading": "",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-275",
       "number": 275,
+      "passageName": "Etañhi tumhe paṭipannā,",
       "pali": "Etañhi tumhe paṭipannā,\ndukkhassantaṁ karissatha;\nAkkhāto vo mayā maggo,\naññāya sallakantanaṁ.",
       "english": "When you all are practicing this,\nyou’ll make an end of suffering.\nI have explained the path to you\nfor extracting the thorn with wisdom.",
       "paliHeading": "",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-276",
       "number": 276,
+      "passageName": "Tumhehi kiccamātappaṁ,",
       "pali": "Tumhehi kiccamātappaṁ,\nakkhātāro tathāgatā;\nPaṭipannā pamokkhanti,\njhāyino mārabandhanā.",
       "english": "You yourselves must do the work,\nthe Realized Ones just show the way.\nMeditators practicing absorption\nare released from Māra’s bonds.",
       "paliHeading": "",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-277",
       "number": 277,
+      "passageName": "“Sabbe saṅkhārā aniccā”ti,",
       "pali": "“Sabbe saṅkhārā aniccā”ti,\nyadā paññāya passati;\nAtha nibbindati dukkhe,\nesa maggo visuddhiyā.",
       "english": "All conditions are impermanent—\nwhen this is seen with wisdom,\none grows disillusioned with suffering:\nthis is the path to purity.",
       "paliHeading": "Aniccalakkhaṇavatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-278",
       "number": 278,
+      "passageName": "“Sabbe saṅkhārā dukkhā”ti,",
       "pali": "“Sabbe saṅkhārā dukkhā”ti,\nyadā paññāya passati;\nAtha nibbindati dukkhe,\nesa maggo visuddhiyā.",
       "english": "All conditions are suffering—\nwhen this is seen with wisdom,\none grows disillusioned with suffering:\nthis is the path to purity.",
       "paliHeading": "Dukkhalakkhaṇavatthu",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-279",
       "number": 279,
+      "passageName": "“Sabbe dhammā anattā”ti,",
       "pali": "“Sabbe dhammā anattā”ti,\nyadā paññāya passati;\nAtha nibbindati dukkhe,\nesa maggo visuddhiyā.",
       "english": "All things are not-self—\nwhen this is seen with wisdom,\none grows disillusioned with suffering:\nthis is the path to purity.",
       "paliHeading": "Anattalakkhaṇavatthu",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-280",
       "number": 280,
+      "passageName": "Uṭṭhānakālamhi anuṭṭhahāno,",
       "pali": "Uṭṭhānakālamhi anuṭṭhahāno,\nYuvā balī ālasiyaṁ upeto;\nSaṁsannasaṅkappamano kusīto,\nPaññāya maggaṁ alaso na vindati.",
       "english": "They don’t get going when it’s time to start;\nthey’re young and strong, but given to sloth.\nTheir mind depressed in sunken thought,\nlazy and slothful, they can’t discern the path.",
       "paliHeading": "Padhānakammikatissattheravatthu",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-281",
       "number": 281,
+      "passageName": "Vācānurakkhī manasā susaṁvuto,",
       "pali": "Vācānurakkhī manasā susaṁvuto,\nKāyena ca nākusalaṁ kayirā;\nEte tayo kammapathe visodhaye,\nĀrādhaye maggamisippaveditaṁ.",
       "english": "Guarded in speech, restrained in mind,\ndoing no unskillful bodily deed.\nPurify these three ways of performing deeds,\nand win the path known to seers.",
       "paliHeading": "Sūkarapetavatthu",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-282",
       "number": 282,
+      "passageName": "Yogā ve jāyatī bhūri,",
       "pali": "Yogā ve jāyatī bhūri,\nayogā bhūrisaṅkhayo;\nEtaṁ dvedhāpathaṁ ñatvā,\nbhavāya vibhavāya ca;\nTathāttānaṁ niveseyya,\nyathā bhūri pavaḍḍhati.",
       "english": "From meditation springs wisdom,\nwithout meditation, wisdom ends.\nKnowing these two paths—\nof progress and decline—\nyou should conduct yourself\nso that wisdom grows.",
       "paliHeading": "Poṭṭhilattheravatthu",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-283",
       "number": 283,
+      "passageName": "Vanaṁ chindatha mā rukkhaṁ,",
       "pali": "Vanaṁ chindatha mā rukkhaṁ,\nvanato jāyate bhayaṁ;\nChetvā vanañca vanathañca,\nnibbanā hotha bhikkhavo.",
       "english": "Cut down the jungle, not just a tree;\nfrom the jungle springs fear.\nHaving cut down jungle and snarl,\nbe free of jungles, mendicants!",
       "paliHeading": "Pañcamahallakabhikkhuvatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-284",
       "number": 284,
+      "passageName": "Yāva hi vanatho na chijjati,",
       "pali": "Yāva hi vanatho na chijjati,\nAṇumattopi narassa nārisu;\nPaṭibaddhamanova tāva so,\nVaccho khīrapakova mātari.",
       "english": "So long as the vine, no matter how small,\nthat ties a man to women is not cut,\nhis mind remains trapped,\nlike a calf suckling its mother.",
       "paliHeading": "",
@@ -118,6 +130,7 @@
     {
       "id": "dhp-285",
       "number": 285,
+      "passageName": "Ucchinda sinehamattano,",
       "pali": "Ucchinda sinehamattano,\nKumudaṁ sāradikaṁva pāṇinā;\nSantimaggameva brūhaya,\nNibbānaṁ sugatena desitaṁ.",
       "english": "Cut out affection for oneself,\nlike plucking an autumn lotus.\nFoster only the path to peace,\nthe extinguishment the Holy One taught.",
       "paliHeading": "Suvaṇṇakārattheravatthu",
@@ -127,6 +140,7 @@
     {
       "id": "dhp-286",
       "number": 286,
+      "passageName": "Idha vassaṁ vasissāmi,",
       "pali": "Idha vassaṁ vasissāmi,\nidha hemantagimhisu;\nIti bālo vicinteti,\nantarāyaṁ na bujjhati.",
       "english": "“Here I will stay for the rains;\nhere for winter, here the summer”;\nthus the fool thinks,\nnot realizing the danger.",
       "paliHeading": "Mahādhanavāṇijavatthu",
@@ -136,6 +150,7 @@
     {
       "id": "dhp-287",
       "number": 287,
+      "passageName": "Taṁ puttapasusammattaṁ,",
       "pali": "Taṁ puttapasusammattaṁ,\nbyāsattamanasaṁ naraṁ;\nSuttaṁ gāmaṁ mahoghova,\nmaccu ādāya gacchati.",
       "english": "As a mighty flood sweeps away a sleeping village,\ndeath steals away a man\nwho dotes on children and cattle,\nhis mind caught up in them.",
       "paliHeading": "Kisāgotamīvatthu",
@@ -145,6 +160,7 @@
     {
       "id": "dhp-288",
       "number": 288,
+      "passageName": "Na santi puttā tāṇāya,",
       "pali": "Na santi puttā tāṇāya,\nna pitā nāpi bandhavā;\nAntakenādhipannassa,\nnatthi ñātīsu tāṇatā.",
       "english": "Children provide you no shelter,\nnor does father, nor relatives.\nWhen you’re seized by the terminator,\nthere’s no shelter in family.",
       "paliHeading": "Paṭācārāvatthu",
@@ -154,6 +170,7 @@
     {
       "id": "dhp-289",
       "number": 289,
+      "passageName": "Etamatthavasaṁ ñatvā,",
       "pali": "Etamatthavasaṁ ñatvā,\npaṇḍito sīlasaṁvuto;\nNibbānagamanaṁ maggaṁ,\nkhippameva visodhaye.",
       "english": "Knowing the reason for this,\nastute, and ethically restrained,\none would quickly clear the path\nthat leads to extinguishment.",
       "paliHeading": "",

@@ -10,6 +10,7 @@
     {
       "id": "dhp-334",
       "number": 334,
+      "passageName": "Manujassa pamattacārino,",
       "pali": "Manujassa pamattacārino,\nTaṇhā vaḍḍhati māluvā viya;\nSo plavatī hurā huraṁ,\nPhalamicchaṁva vanasmi vānaro.",
       "english": "When a man lives heedlessly,\ncraving grows in them like a camel’s foot creeper.\nThey jump from one thing to the next, like a langur\ngreedy for fruit in a forest grove.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-335",
       "number": 335,
+      "passageName": "Yaṁ esā sahate jammī,",
       "pali": "Yaṁ esā sahate jammī,\ntaṇhā loke visattikā;\nSokā tassa pavaḍḍhanti,\nabhivaṭṭhaṁva bīraṇaṁ.",
       "english": "Whoever is beaten by this wretched craving,\nthis attachment to the world,\ntheir sorrow grows,\nlike grass in the rain.",
       "paliHeading": "",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-336",
       "number": 336,
+      "passageName": "Yo cetaṁ sahate jammiṁ,",
       "pali": "Yo cetaṁ sahate jammiṁ,\ntaṇhaṁ loke duraccayaṁ;\nSokā tamhā papatanti,\nudabinduva pokkharā.",
       "english": "But whoever prevails over this wretched craving,\nso hard to get over in the world,\ntheir sorrows fall from them,\nlike a drop from a lotus-leaf.",
       "paliHeading": "",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-337",
       "number": 337,
+      "passageName": "Taṁ vo vadāmi bhaddaṁ vo,",
       "pali": "Taṁ vo vadāmi bhaddaṁ vo,\nyāvantettha samāgatā;\nTaṇhāya mūlaṁ khaṇatha,\nusīratthova bīraṇaṁ;\nMā vo naḷaṁva sotova,\nmāro bhañji punappunaṁ.",
       "english": "I say this to you, good people,\nall those who have gathered here:\ndig up the root of craving,\nas you’d dig up grass in search of roots.\nDon’t let Māra break you again and again,\nlike a stream breaking a reed.",
       "paliHeading": "",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-338",
       "number": 338,
+      "passageName": "Yathāpi mūle anupaddave daḷhe,",
       "pali": "Yathāpi mūle anupaddave daḷhe,\nChinnopi rukkho punareva rūhati;\nEvampi taṇhānusaye anūhate,\nNibbattatī dukkhamidaṁ punappunaṁ.",
       "english": "A tree grows back even when cut down,\nso long as its roots are strong and undamaged;\nsuffering springs up again and again,\nso long as the tendency to craving is not pulled out.",
       "paliHeading": "Sūkarapotikāvatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-339",
       "number": 339,
+      "passageName": "Yassa chattiṁsati sotā,",
       "pali": "Yassa chattiṁsati sotā,\nmanāpasavanā bhusā;\nMahāvahanti duddiṭṭhiṁ,\nsaṅkappā rāganissitā.",
       "english": "A person of low views\nin whom the thirty-six streams\nthat flow to pleasure are mighty,\nis swept away by lustful thoughts.",
       "paliHeading": "",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-340",
       "number": 340,
+      "passageName": "Savanti sabbadhi sotā,",
       "pali": "Savanti sabbadhi sotā,\nlatā uppajja tiṭṭhati;\nTañca disvā lataṁ jātaṁ,\nmūlaṁ paññāya chindatha.",
       "english": "The streams flow everywhere;\na weed springs up and remains.\nSeeing this weed that has been born,\ncut the root with wisdom.",
       "paliHeading": "",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-341",
       "number": 341,
+      "passageName": "Saritāni sinehitāni ca,",
       "pali": "Saritāni sinehitāni ca,\nSomanassāni bhavanti jantuno;\nTe sātasitā sukhesino,\nTe ve jātijarūpagā narā.",
       "english": "A personage’s joys\nflow from senses and cravings.\nSeekers of happiness, bent on pleasure,\ncontinue to be reborn and grow old.",
       "paliHeading": "",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-342",
       "number": 342,
+      "passageName": "Tasiṇāya purakkhatā pajā,",
       "pali": "Tasiṇāya purakkhatā pajā,\nParisappanti sasova bandhito;\nSaṁyojanasaṅgasattakā,\nDukkhamupenti punappunaṁ cirāya.",
       "english": "People governed by thirst,\ncrawl about like a trapped rabbit.\nBound and fettered, for a long time\nthey return to pain time and again.",
       "paliHeading": "",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-343",
       "number": 343,
+      "passageName": "Tasiṇāya purakkhatā pajā,",
       "pali": "Tasiṇāya purakkhatā pajā,\nParisappanti sasova bandhito;\nTasmā tasiṇaṁ vinodaye,\nĀkaṅkhanta virāgamattano.",
       "english": "People governed by thirst,\ncrawl about like a trapped rabbit.\nThat’s why one who longs for dispassion\nshould dispel thirst.",
       "paliHeading": "",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-344",
       "number": 344,
+      "passageName": "Yo nibbanatho vanādhimutto,",
       "pali": "Yo nibbanatho vanādhimutto,\nVanamutto vanameva dhāvati;\nTaṁ puggalametha passatha,\nMutto bandhanameva dhāvati.",
       "english": "Unsnarled, they set out for the jungle,\nthen they run right back to the jungle they left behind.\nJust look at this individual!\nFreed, they run to bondage.",
       "paliHeading": "Vibbhantabhikkhuvatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-345",
       "number": 345,
+      "passageName": "Na taṁ daḷhaṁ bandhanamāhu dhīrā,",
       "pali": "Na taṁ daḷhaṁ bandhanamāhu dhīrā,\nYadāyasaṁ dārujapabbajañca;\nSārattarattā maṇikuṇḍalesu,\nPuttesu dāresu ca yā apekkhā.",
       "english": "The attentive say that shackle is not strong\nthat’s made of iron, wood, or knots.\nBut obsession with jeweled earrings,\nconcern for your partners and children:",
       "paliHeading": "Bandhanāgāravatthu",
@@ -118,6 +130,7 @@
     {
       "id": "dhp-346",
       "number": 346,
+      "passageName": "Etaṁ daḷhaṁ bandhanamāhu dhīrā,",
       "pali": "Etaṁ daḷhaṁ bandhanamāhu dhīrā,\nOhārinaṁ sithilaṁ duppamuñcaṁ;\nEtampi chetvāna paribbajanti,\nAnapekkhino kāmasukhaṁ pahāya.",
       "english": "this, say the attentive, is a strong shackle\ndragging the indulgent down, hard to escape.\nHaving cut this one too they go forth,\nunconcerned, having given up sensual pleasures.",
       "paliHeading": "",
@@ -127,6 +140,7 @@
     {
       "id": "dhp-347",
       "number": 347,
+      "passageName": "Ye rāgarattānupatanti sotaṁ,",
       "pali": "Ye rāgarattānupatanti sotaṁ,\nSayaṅkataṁ makkaṭakova jālaṁ;\nEtampi chetvāna vajanti dhīrā,\nAnapekkhino sabbadukkhaṁ pahāya.",
       "english": "Besotted by lust they fall into the stream,\nlike a spider caught in the web she wove.\nThe attentive proceed, having cut this one too,\nunconcerned, having given up all suffering.",
       "paliHeading": "Khemātherīvatthu",
@@ -136,6 +150,7 @@
     {
       "id": "dhp-348",
       "number": 348,
+      "passageName": "Muñca pure muñca pacchato,",
       "pali": "Muñca pure muñca pacchato,\nMajjhe muñca bhavassa pāragū;\nSabbattha vimuttamānaso,\nNa punaṁ jātijaraṁ upehisi.",
       "english": "Let go of the past, let go of the future,\nlet go of the present, having gone beyond rebirth.\nWith your heart freed in every respect,\nyou’ll not come again to rebirth and old age.",
       "paliHeading": "Uggasenavatthu",
@@ -145,6 +160,7 @@
     {
       "id": "dhp-349",
       "number": 349,
+      "passageName": "Vitakkamathitassa jantuno,",
       "pali": "Vitakkamathitassa jantuno,\nTibbarāgassa subhānupassino;\nBhiyyo taṇhā pavaḍḍhati,\nEsa kho daḷhaṁ karoti bandhanaṁ.",
       "english": "For a personage churned by thoughts,\nvery lustful, focusing on beauty,\ntheir craving grows and grows,\ntying them with a stout bond.",
       "paliHeading": "Cūḷadhanuggahapaṇḍitavatthu",
@@ -154,6 +170,7 @@
     {
       "id": "dhp-350",
       "number": 350,
+      "passageName": "Vitakkūpasame ca yo rato,",
       "pali": "Vitakkūpasame ca yo rato,\nAsubhaṁ bhāvayate sadā sato;\nEsa kho byanti kāhiti,\nEsa checchati mārabandhanaṁ.",
       "english": "But one who loves to calm their thoughts,\ndeveloping perception of ugliness, ever mindful,\nwill surely eliminate that craving,\ncutting off the bonds of Māra.",
       "paliHeading": "",
@@ -163,6 +180,7 @@
     {
       "id": "dhp-351",
       "number": 351,
+      "passageName": "Niṭṭhaṅgato asantāsī,",
       "pali": "Niṭṭhaṅgato asantāsī,\nvītataṇho anaṅgaṇo;\nAcchindi bhavasallāni,\nantimoyaṁ samussayo.",
       "english": "One who is confident, unafraid,\nrid of craving, free of blemish,\nhaving struck down the arrows flying to future lives,\nthis bag of bones is their last.",
       "paliHeading": "Māravatthu",
@@ -172,6 +190,7 @@
     {
       "id": "dhp-352",
       "number": 352,
+      "passageName": "Vītataṇho anādāno,",
       "pali": "Vītataṇho anādāno,\nNiruttipadakovido;\nAkkharānaṁ sannipātaṁ,\nJaññā pubbāparāni ca;\nSa ve “antimasārīro,\nMahāpañño mahāpuriso”ti vuccati.",
       "english": "Rid of craving, free of grasping,\nexpert in the definition of terms,\nknowing the correct\nstructure and sequence of syllables,\nthey are said to be one who bears their final body,\none of great wisdom, a great person.",
       "paliHeading": "",
@@ -181,6 +200,7 @@
     {
       "id": "dhp-353",
       "number": 353,
+      "passageName": "Sabbābhibhū sabbavidūhamasmi,",
       "pali": "Sabbābhibhū sabbavidūhamasmi,\nSabbesu dhammesu anūpalitto;\nSabbañjaho taṇhakkhaye vimutto,\nSayaṁ abhiññāya kamuddiseyyaṁ.",
       "english": "I am the vanquisher of all, the knower of all,\nunsullied in the midst of all things.\nI’ve given up all, freed in the ending of craving.\nSince I know for myself, whose follower should I be?",
       "paliHeading": "Upakājīvakavatthu",
@@ -190,6 +210,7 @@
     {
       "id": "dhp-354",
       "number": 354,
+      "passageName": "Sabbadānaṁ dhammadānaṁ jināti,",
       "pali": "Sabbadānaṁ dhammadānaṁ jināti,\nSabbarasaṁ dhammaraso jināti;\nSabbaratiṁ dhammarati jināti,\nTaṇhakkhayo sabbadukkhaṁ jināti.",
       "english": "The gift of the teaching surmounts all other gifts;\nthe taste of the teaching surmounts all other tastes;\nthe joy of the teaching surmounts all other joys;\nthe ending of craving surmounts all suffering.",
       "paliHeading": "Sakkapañhavatthu",
@@ -199,6 +220,7 @@
     {
       "id": "dhp-355",
       "number": 355,
+      "passageName": "Hananti bhogā dummedhaṁ,",
       "pali": "Hananti bhogā dummedhaṁ,\nno ca pāragavesino;\nBhogataṇhāya dummedho,\nhanti aññeva attanaṁ.",
       "english": "Riches ruin a simpleton,\nbut not a seeker of the far shore.\nFrom craving for wealth, a simpleton\nruins themselves and others.",
       "paliHeading": "Aputtakaseṭṭhivatthu",
@@ -208,6 +230,7 @@
     {
       "id": "dhp-356",
       "number": 356,
+      "passageName": "Tiṇadosāni khettāni,",
       "pali": "Tiṇadosāni khettāni,\nrāgadosā ayaṁ pajā;\nTasmā hi vītarāgesu,\ndinnaṁ hoti mahapphalaṁ.",
       "english": "Weeds are the bane of crops,\nbut greed is these folk’s bane.\nThat’s why a gift to one rid of greed\nis so very fruitful.",
       "paliHeading": "Aṅkuravatthu",
@@ -217,6 +240,7 @@
     {
       "id": "dhp-357",
       "number": 357,
+      "passageName": "Tiṇadosāni khettāni,",
       "pali": "Tiṇadosāni khettāni,\ndosadosā ayaṁ pajā;\nTasmā hi vītadosesu,\ndinnaṁ hoti mahapphalaṁ.",
       "english": "Weeds are the bane of crops,\nbut hate is these folk’s bane.\nThat’s why a gift to one rid of hate\nis so very fruitful.",
       "paliHeading": "",
@@ -226,6 +250,7 @@
     {
       "id": "dhp-358",
       "number": 358,
+      "passageName": "Tiṇadosāni khettāni,",
       "pali": "Tiṇadosāni khettāni,\nmohadosā ayaṁ pajā;\nTasmā hi vītamohesu,\ndinnaṁ hoti mahapphalaṁ.",
       "english": "Weeds are the bane of crops,\nbut delusion is these folk’s bane.\nThat’s why a gift to one rid of delusion\nis so very fruitful.",
       "paliHeading": "",
@@ -235,6 +260,7 @@
     {
       "id": "dhp-359",
       "number": 359,
+      "passageName": "Tiṇadosāni khettāni,",
       "pali": "Tiṇadosāni khettāni,\nicchādosā ayaṁ pajā;\nTasmā hi vigaticchesu,\ndinnaṁ hoti mahapphalaṁ.",
       "english": "Weeds are the bane of crops,\nbut desire is these folk’s bane.\nThat’s why a gift to one rid of desire\nis so very fruitful.",
       "paliHeading": "",

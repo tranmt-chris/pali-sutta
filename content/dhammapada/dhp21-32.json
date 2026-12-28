@@ -10,6 +10,7 @@
     {
       "id": "dhp-021",
       "number": 21,
+      "passageName": "Appamādo amatapadaṁ,",
       "pali": "Appamādo amatapadaṁ,\npamādo maccuno padaṁ;\nAppamattā na mīyanti,\nye pamattā yathā matā.",
       "english": "Heedfulness is the state free of death;\nheedlessness is the state of death.\nThe heedful do not die,\nwhile the heedless are like the dead.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-022",
       "number": 22,
+      "passageName": "Evaṁ visesato ñatvā,",
       "pali": "Evaṁ visesato ñatvā,\nappamādamhi paṇḍitā;\nAppamāde pamodanti,\nariyānaṁ gocare ratā.",
       "english": "Understanding this distinction\nwhen it comes to heedfulness,\nthe astute rejoice in heedfulness,\nhappy in the noble ones’ domain.",
       "paliHeading": "",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-023",
       "number": 23,
+      "passageName": "Te jhāyino sātatikā,",
       "pali": "Te jhāyino sātatikā,\nniccaṁ daḷhaparakkamā;\nPhusanti dhīrā nibbānaṁ,\nyogakkhemaṁ anuttaraṁ.",
       "english": "They who regularly meditate,\nalways staunchly vigorous;\nthe attentive realize extinguishment,\nthe supreme sanctuary from the yoke.",
       "paliHeading": "",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-024",
       "number": 24,
+      "passageName": "Uṭṭhānavato satīmato,",
       "pali": "Uṭṭhānavato satīmato,\nSucikammassa nisammakārino;\nSaññatassa dhammajīvino,\nAppamattassa yasobhivaḍḍhati.",
       "english": "For the hard-working and mindful,\npure of deed and attentive,\nrestrained, living righteously, and diligent,\ntheir reputation only grows.",
       "paliHeading": "Kumbaghosakaseṭṭhivatthu",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-025",
       "number": 25,
+      "passageName": "Uṭṭhānenappamādena,",
       "pali": "Uṭṭhānenappamādena,\nsaṁyamena damena ca;\nDīpaṁ kayirātha medhāvī,\nyaṁ ogho nābhikīrati.",
       "english": "By hard work and diligence,\nby restraint and by self-control,\na smart person would build an island\nthat the floods cannot overflow.",
       "paliHeading": "Cūḷapanthakavatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-026",
       "number": 26,
+      "passageName": "Pamādamanuyuñjanti,",
       "pali": "Pamādamanuyuñjanti,\nbālā dummedhino janā;\nAppamādañca medhāvī,\ndhanaṁ seṭṭhaṁva rakkhati.",
       "english": "Fools and simpletons\ndevote themselves to negligence.\nBut the wise protect diligence\nas their best treasure.",
       "paliHeading": "Bālanakkhattasaṅghuṭṭhavatthu",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-027",
       "number": 27,
+      "passageName": "Mā pamādamanuyuñjetha,",
       "pali": "Mā pamādamanuyuñjetha,\nmā kāmaratisanthavaṁ;\nAppamatto hi jhāyanto,\npappoti vipulaṁ sukhaṁ.",
       "english": "Don’t devote yourself to negligence,\nor delight in erotic intimacy.\nFor if you’re diligent and meditate,\nyou’ll attain abundant happiness.",
       "paliHeading": "",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-028",
       "number": 28,
+      "passageName": "Pamādaṁ appamādena,",
       "pali": "Pamādaṁ appamādena,\nyadā nudati paṇḍito;\nPaññāpāsādamāruyha,\nasoko sokiniṁ pajaṁ;\nPabbataṭṭhova bhūmaṭṭhe,\ndhīro bāle avekkhati.",
       "english": "When the astute dispel negligence\nby means of diligence,\nascending the palace of wisdom,\nsorrowless, they behold this generation of sorrow,\nas an attentive one on a mountain top\nbeholds the fools below.",
       "paliHeading": "Mahākassapattheravatthu",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-029",
       "number": 29,
+      "passageName": "Appamatto pamattesu,",
       "pali": "Appamatto pamattesu,\nsuttesu bahujāgaro;\nAbalassaṁva sīghasso,\nhitvā yāti sumedhaso.",
       "english": "Heedful among the heedless,\nwide awake while others sleep—\na true sage leaves them behind,\nlike a swift horse passing a feeble.",
       "paliHeading": "Pamattāpamattadvesahāyakabhikkhuvatthu",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-030",
       "number": 30,
+      "passageName": "Appamādena maghavā,",
       "pali": "Appamādena maghavā,\ndevānaṁ seṭṭhataṁ gato;\nAppamādaṁ pasaṁsanti,\npamādo garahito sadā.",
       "english": "Maghavā became chief of the gods\nby means of diligence.\nPeople praise diligence,\nwhile negligence is always deplored.",
       "paliHeading": "Maghavatthu",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-031",
       "number": 31,
+      "passageName": "Appamādarato bhikkhu,",
       "pali": "Appamādarato bhikkhu,\npamāde bhayadassi vā;\nSaṁyojanaṁ aṇuṁ thūlaṁ,\nḍahaṁ aggīva gacchati.",
       "english": "A mendicant who loves diligence,\nseeing fear in negligence—\nadvances like fire,\nburning up fetters big and small.",
       "paliHeading": "Aññatarabhikkhuvatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-032",
       "number": 32,
+      "passageName": "Appamādarato bhikkhu,",
       "pali": "Appamādarato bhikkhu,\npamāde bhayadassi vā;\nAbhabbo parihānāya,\nnibbānasseva santike.",
       "english": "A mendicant who loves diligence,\nseeing fear in negligence—\nsuch a one can’t decline,\nand has drawn near to extinguishment.",
       "paliHeading": "Nigamavāsitissattheravatthu",

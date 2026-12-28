@@ -9,6 +9,7 @@
     {
       "id": "pe-022",
       "number": 22,
+      "passageName": "Vande Taṇhaṅkaraṃ Buddhaṃ",
       "pali": "Vande Taṇhaṅkaraṃ Buddhaṃ\nVande Medhaṅkaraṃ muniṃ\nSaraṇaṅkaraṃ muniṃ vande\nDīpaṅkaraṃ jinaṃ name",
       "english": "I bow to Taṇhaṅkara, the Buddha.\nI bow to Medhaṅkara, the sage.\nI bow to Saraṇaṅkara, the sage.\nI bow to Dīpaṅkara, the victorious one.",
       "paliHeading": "",
@@ -21,6 +22,7 @@
     {
       "id": "pe-023",
       "number": 23,
+      "passageName": "Vande Koṇḍañña satthāraṃ",
       "pali": "Vande Koṇḍañña satthāraṃ\nVande Maṅgala nāyakaṃ\nVande Sumana sambuddhaṃ\nVande Revata nāyakaṃ",
       "english": "I bow to Koṇḍañña, the teacher.\nI bow to Maṅgala, the leader.\nI bow to Sumana, the fully awakened one.\nI bow to Revata, the leader.",
       "paliHeading": "",
@@ -31,6 +33,7 @@
     {
       "id": "pe-024",
       "number": 24,
+      "passageName": "Vande Sobhita sambuddhaṃ",
       "pali": "Vande Sobhita sambuddhaṃ\nAnomadassī muniṃ name\nVande Paduma sambuddhaṃ\nVande Nārada nāyakaṃ",
       "english": "I bow to Sobhita, the fully awakened one.\nI bow to Anomadassī, the sage.\nI bow to Paduma, the awakened one.\nI bow to Nārada, the leader.",
       "paliHeading": "",
@@ -41,6 +44,7 @@
     {
       "id": "pe-025",
       "number": 25,
+      "passageName": "Padumuttaraṃ muniṃ vande",
       "pali": "Padumuttaraṃ muniṃ vande\nVande Sumedha nāyakaṃ\nVande Sujāta sambuddhaṃ\nPiyadassī muniṃ name",
       "english": "I bow to Padumuttara, the sage.\nI bow to Sumedha, the leader.\nI bow to Sujāta, the fully awakened one.\nI bow to Piyadassī, the sage.",
       "paliHeading": "",
@@ -51,6 +55,7 @@
     {
       "id": "pe-026",
       "number": 26,
+      "passageName": "Atthadassī muniṃ vande",
       "pali": "Atthadassī muniṃ vande\nDhammadassī jinaṃ name\nVande Siddhattha satthāraṃ\nVande Tissa mahāmuniṃ",
       "english": "I bow to Atthadassī, the sage.\nI bow to Dhammadassī, the victorious one.\nI bow to Siddhattha, the teacher.\nI bow to Tissa, the great sage.",
       "paliHeading": "",
@@ -61,6 +66,7 @@
     {
       "id": "pe-027",
       "number": 27,
+      "passageName": "Vande Phussa mahāvīraṃ",
       "pali": "Vande Phussa mahāvīraṃ\nVande Vipassī nāyakaṃ\nSikhī mahāmuniṃ vande\nVande Vessabhū nāyakaṃ",
       "english": "I bow to Phussa, the great hero.\nI bow to Vipassī, the leader.\nI bow to Sikhī, the great sage.\nI bow to Vessabhū, the leader.",
       "paliHeading": "",
@@ -71,6 +77,7 @@
     {
       "id": "pe-028",
       "number": 28,
+      "passageName": "Kakusandhaṃ muniṃ vande",
       "pali": "Kakusandhaṃ muniṃ vande\nVande Koṇāgamana nāyakaṃ\nKassapaṃ sugataṃ vande\nVande Gotama nāyakaṃ",
       "english": "I bow to Kakusandha, the sage.\nI bow to Koṇāgamana, the leader.\nI bow to Kassapa, the well-gone one.\nI bow to Gotama, the leader.",
       "paliHeading": "",
@@ -81,6 +88,7 @@
     {
       "id": "pe-029",
       "number": 29,
+      "passageName": "Aṭṭhavīsati me Buddhā",
       "pali": "Aṭṭhavīsati me Buddhā\nNibbānāmata dāyakā\nNamāmi sirasā niccaṃ\nTe maṃ rakkhantu sabbadāti.",
       "english": "To these twenty-eight Buddhas,\nwho show the way to deathless Nibbāna,\nI always bow my head in homage.\nMay they always protect me.",
       "paliHeading": "",

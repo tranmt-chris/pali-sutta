@@ -70,9 +70,10 @@ content:
         list:
           collapsible:
             collapsed: true
-            summary: 'Passage {number} · {audioTimestamp}'
+            summary: '{passageName} · {number} · {audioTimestamp}'
         fields:
           - { name: id, label: Stable section ID, type: string, required: true }
+          - { name: passageName, label: Passage name, type: string, description: Editable passage label. Use the first Pāli line or your preferred short name. }
           - { name: number, label: Passage / verse number, type: number, required: true }
           - { name: paliHeading, label: Pāli subsection, type: string }
           - { name: englishHeading, label: English subsection, type: string }

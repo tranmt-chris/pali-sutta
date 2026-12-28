@@ -90,7 +90,7 @@ function showWord(word,occurrence){const id=`${occurrence}:${word}`;if(sheetType
 function toggleOption(label,action,on){return `<button type="button" role="switch" aria-checked="${Boolean(on)}" class="option toggle-option" data-action="${action}"><span>${esc(label)}</span><span class="toggle-switch" aria-hidden="true"></span></button>`}
 function showOptions(){ensureBrowseSheet();sheetType='options';selectedWord='';updateReadingText();sheetContent(reader?'Reading options':'Options',toggleOption('English translation','translate',showEnglish())+`<div class="option"><span>Text size</span><div class="settings-buttons"><button type="button" data-action="smaller" aria-label="Smaller text">A−</button><button type="button" data-action="larger" aria-label="Larger text">A+</button></div></div>`+toggleOption('Dark appearance','theme',isDark())+toggleOption('Follow along with audio (auto-turn page)','follow',prefs.follow)+`<div id="offline-option"></div><button type="button" class="option" data-action="reload-app"><span>Reload app</span><span aria-hidden="true">↻</span></button>`);renderOfflineOption();refreshOfflineStatus()}
 
-const APP_CACHE='pali-sutta-v16', AUDIO_CACHE='pali-sutta-offline-audio-v1';
+const APP_CACHE='pali-sutta-v17', AUDIO_CACHE='pali-sutta-offline-audio-v1';
 const offlineState={ready:false,checking:true,cached:new Set(),job:null,error:''};
 let offlineCheck=0;
 function offlineSupported(){return 'serviceWorker' in navigator&&'caches' in window}
@@ -98,7 +98,7 @@ function offlineScope(){const [type,id]=partsOf(reader?.back||route);return type
 function offlinePlan(){return offlineAudioPlan(db.index,offlineScope(),document.baseURI)}
 function ensureBrowseSheet(){if(!$('sheet'))main.insertAdjacentHTML('beforeend','<div id="sheet-backdrop" class="sheet-backdrop" hidden></div><section id="sheet" class="sheet" aria-live="polite" hidden></section>')}
 const absolute=v=>new URL(v,document.baseURI).href;
-const offlineCorePaths=['./','index.html','app.js?v=14','styles.css?v=12','sync.mjs?v=14','manifest.webmanifest','assets/icon.svg','assets/icon-192.png','assets/icon-512.png','content/index.json','content/word-guide/words.json','content/word-guide/dpd-index.json'];
+const offlineCorePaths=['./','index.html','app.js?v=15','styles.css?v=12','sync.mjs?v=14','manifest.webmanifest','assets/icon.svg','assets/icon-192.png','assets/icon-512.png','content/index.json','content/word-guide/words.json','content/word-guide/dpd-index.json'];
 function cachedFile(cache,path){return cache.match(absolute(path),{ignoreVary:true})}
 async function neededOfflinePaths(cache){
  const dpd=await cachedFile(cache,'content/word-guide/dpd-index.json');if(!dpd)return null;
@@ -200,7 +200,7 @@ async function cycleRepeat(){const {index,part,marker}=pageRecording(),mode=next
  if(mode==='page'&&marker){if(index!==reader.partIndex){await loadPart(index,marker.start,!audio.paused);return}const end=markerEnd(part,sct().id,audio.duration);if(reader.pendingSeek!=null){reader.pendingSeek=marker.start;reader.jumpedToEnd=false}else if(audio.currentTime<marker.start||audio.currentTime>=end){reader.jumpedToEnd=false;audio.currentTime=marker.start}}
  const button=$('repeat-btn');if(button){const label='Repeat: '+repeatLabels[mode];button.dataset.mode=mode;button.setAttribute('aria-label',label);button.title=label;button.innerHTML=repeatIcon(mode)}syncAudio();
 }
-function showJump(){sheetType='jump';selectedWord='';updateReadingText();sheetContent('Jump to section',`<select id="jump-select" aria-label="Choose section">${reader.text.sections.map((s,i)=>`<option value="${i}" ${i===reader.pos?'selected':''}>${esc(s.number)} · ${esc(s.pali.split('\n')[0])}</option>`).join('')}</select>`);}
+function showJump(){sheetType='jump';selectedWord='';updateReadingText();sheetContent('Jump to section',`<select id="jump-select" aria-label="Choose section">${reader.text.sections.map((s,i)=>`<option value="${i}" ${i===reader.pos?'selected':''}>${esc(s.number)} · ${esc(s.passageName?.trim()||s.pali.split(/\r?\n/).map(line=>line.trim()).find(Boolean)||'')}</option>`).join('')}</select>`);}
 function recordingsMenu(){const recs=allRecordings();if(recs.length<2)return;sheetType='recordings';sheetContent('Chanting recordings',recs.map(r=>`<button type="button" class="option recording-option" data-record="${esc(r.id)}"><span>${esc(r.title)}${r.speaker?`<small> · ${esc(r.speaker)}</small>`:''}</span><span>▶</span></button>`).join(''))}
 async function loadPart(index,seek=0,play=true){
  const part=parts()[index];if(!reader?.record||!part)return;

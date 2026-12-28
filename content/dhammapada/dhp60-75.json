@@ -10,6 +10,7 @@
     {
       "id": "dhp-060",
       "number": 60,
+      "passageName": "Dīghā jāgarato ratti,",
       "pali": "Dīghā jāgarato ratti,\ndīghaṁ santassa yojanaṁ;\nDīgho bālāna saṁsāro,\nsaddhammaṁ avijānataṁ.",
       "english": "Long is the night for the wakeful;\nlong is the league for the weary;\nlong transmigrate the fools\nwho don’t understand the true teaching.",
       "paliHeading": "",
@@ -19,6 +20,7 @@
     {
       "id": "dhp-061",
       "number": 61,
+      "passageName": "Carañce nādhigaccheyya,",
       "pali": "Carañce nādhigaccheyya,\nSeyyaṁ sadisamattano;\nEkacariyaṁ daḷhaṁ kayirā,\nNatthi bāle sahāyatā.",
       "english": "If while wandering you find no partner\nequal or better than yourself,\nthen firmly resolve to wander alone—\nthere’s no fellowship with fools.",
       "paliHeading": "Mahākassapasaddhivihārikavatthu",
@@ -28,6 +30,7 @@
     {
       "id": "dhp-062",
       "number": 62,
+      "passageName": "Puttā matthi dhanaṁ matthi,",
       "pali": "Puttā matthi dhanaṁ matthi,\niti bālo vihaññati;\nAttā hi attano natthi,\nkuto puttā kuto dhanaṁ.",
       "english": "“Sons are mine, wealth is mine”—\nthus the fool frets.\nFor even your self is not your own,\nlet alone your sons or wealth.",
       "paliHeading": "Ānandaseṭṭhivatthu",
@@ -37,6 +40,7 @@
     {
       "id": "dhp-063",
       "number": 63,
+      "passageName": "Yo bālo maññati bālyaṁ,",
       "pali": "Yo bālo maññati bālyaṁ,\npaṇḍito vāpi tena so;\nBālo ca paṇḍitamānī,\nsa ve “bālo”ti vuccati.",
       "english": "The fool who thinks they’re a fool\nis wise at least to that extent.\nBut the true fool is said to be one\nwho imagines that they are wise.",
       "paliHeading": "Gaṇṭhibhedakacoravatthu",
@@ -46,6 +50,7 @@
     {
       "id": "dhp-064",
       "number": 64,
+      "passageName": "Yāvajīvampi ce bālo,",
       "pali": "Yāvajīvampi ce bālo,\npaṇḍitaṁ payirupāsati;\nNa so dhammaṁ vijānāti,\ndabbī sūparasaṁ yathā.",
       "english": "Though a fool attends to the wise\neven for the rest of their life,\nthey still don’t understand the teaching,\nlike a spoon the taste of the soup.",
       "paliHeading": "Udāyittheravatthu",
@@ -55,6 +60,7 @@
     {
       "id": "dhp-065",
       "number": 65,
+      "passageName": "Muhuttamapi ce viññū,",
       "pali": "Muhuttamapi ce viññū,\npaṇḍitaṁ payirupāsati;\nKhippaṁ dhammaṁ vijānāti,\njivhā sūparasaṁ yathā.",
       "english": "If a clever person attends to the wise\neven just for an hour or so,\nthey swiftly understand the teaching,\nlike a tongue the taste of the soup.",
       "paliHeading": "Tiṁsapāveyyakabhikkhuvatthu",
@@ -64,6 +70,7 @@
     {
       "id": "dhp-066",
       "number": 66,
+      "passageName": "Caranti bālā dummedhā,",
       "pali": "Caranti bālā dummedhā,\namitteneva attanā;\nKarontā pāpakaṁ kammaṁ,\nyaṁ hoti kaṭukapphalaṁ.",
       "english": "Fools and simpletons behave\nlike their own worst enemies,\ndoing wicked deeds\nthat ripen as bitter fruit.",
       "paliHeading": "Suppabuddhakuṭṭhivatthu",
@@ -73,6 +80,7 @@
     {
       "id": "dhp-067",
       "number": 67,
+      "passageName": "Na taṁ kammaṁ kataṁ sādhu,",
       "pali": "Na taṁ kammaṁ kataṁ sādhu,\nyaṁ katvā anutappati;\nYassa assumukho rodaṁ,\nvipākaṁ paṭisevati.",
       "english": "It’s not good to do a deed\nthat plagues you later on,\nfor which you weep and wail,\nas its effect stays with you.",
       "paliHeading": "Kassakavatthu",
@@ -82,6 +90,7 @@
     {
       "id": "dhp-068",
       "number": 68,
+      "passageName": "Tañca kammaṁ kataṁ sādhu,",
       "pali": "Tañca kammaṁ kataṁ sādhu,\nyaṁ katvā nānutappati;\nYassa patīto sumano,\nvipākaṁ paṭisevati.",
       "english": "It is good to do a deed\nthat doesn’t plague you later on,\nthat gladdens and cheers,\nas its effect stays with you.",
       "paliHeading": "Sumanamālākāravatthu",
@@ -91,6 +100,7 @@
     {
       "id": "dhp-069",
       "number": 69,
+      "passageName": "Madhuṁvā maññati bālo,",
       "pali": "Madhuṁvā maññati bālo,\nyāva pāpaṁ na paccati;\nYadā ca paccati pāpaṁ,\natha dukkhaṁ nigacchati.",
       "english": "The fool imagines that evil is sweet,\nso long as it has not yet ripened.\nBut as soon as that evil ripens,\nthey fall into suffering.",
       "paliHeading": "Uppalavaṇṇattherīvatthu",
@@ -100,6 +110,7 @@
     {
       "id": "dhp-070",
       "number": 70,
+      "passageName": "Māse māse kusaggena,",
       "pali": "Māse māse kusaggena,\nbālo bhuñjeyya bhojanaṁ;\nNa so saṅkhātadhammānaṁ,\nkalaṁ agghati soḷasiṁ.",
       "english": "Month after month a fool may eat\nfood from a grass-blade’s tip;\nbut they’ll never be worth a sixteenth part\nof one who has appraised the teaching.",
       "paliHeading": "Jambukattheravatthu",
@@ -109,6 +120,7 @@
     {
       "id": "dhp-071",
       "number": 71,
+      "passageName": "Na hi pāpaṁ kataṁ kammaṁ,",
       "pali": "Na hi pāpaṁ kataṁ kammaṁ,\nSajjukhīraṁva muccati;\nḌahantaṁ bālamanveti,\nBhasmacchannova pāvako.",
       "english": "For a wicked deed that has been done\ndoes not curdle quickly like milk.\nSmoldering, it follows the fool,\nlike a fire smothered over with ash.",
       "paliHeading": "Ahipetavatthu",
@@ -118,6 +130,7 @@
     {
       "id": "dhp-072",
       "number": 72,
+      "passageName": "Yāvadeva anatthāya,",
       "pali": "Yāvadeva anatthāya,\nñattaṁ bālassa jāyati;\nHanti bālassa sukkaṁsaṁ,\nmuddhamassa vipātayaṁ.",
       "english": "Whatever fame a fool may get,\nit only gives rise to harm.\nWhatever good features they have it ruins,\nand blows their head into bits.",
       "paliHeading": "Saṭṭhikūṭapetavatthu",
@@ -127,6 +140,7 @@
     {
       "id": "dhp-073",
       "number": 73,
+      "passageName": "Asantaṁ bhāvanamiccheyya,",
       "pali": "Asantaṁ bhāvanamiccheyya,\nPurekkhārañca bhikkhusu;\nĀvāsesu ca issariyaṁ,\nPūjaṁ parakulesu ca.",
       "english": "They’d seek the esteem that they lack,\nand status among the mendicants;\nauthority over monasteries,\nand honor among other families.",
       "paliHeading": "Cittagahapativatthu",
@@ -136,6 +150,7 @@
     {
       "id": "dhp-074",
       "number": 74,
+      "passageName": "Mameva kata maññantu,",
       "pali": "Mameva kata maññantu,\ngihī pabbajitā ubho;\nMamevātivasā assu,\nkiccākiccesu kismici;\nIti bālassa saṅkappo,\nicchā māno ca vaḍḍhati.",
       "english": "“Let both layfolk and renunciants think\nthe work was done by me alone.\nIn anything at all that’s to be done,\nlet them fall under my sway alone.”\nSo thinks the fool,\ntheir greed and pride only growing.",
       "paliHeading": "",
@@ -145,6 +160,7 @@
     {
       "id": "dhp-075",
       "number": 75,
+      "passageName": "Aññā hi lābhūpanisā,",
       "pali": "Aññā hi lābhūpanisā,\naññā nibbānagāminī;\nEvametaṁ abhiññāya,\nbhikkhu buddhassa sāvako;\nSakkāraṁ nābhinandeyya,\nvivekamanubrūhaye.",
       "english": "For the means to profit and the path to quenching\nare two quite different things.\nA mendicant disciple of the Buddha,\nunderstanding what this really means,\nwould never delight in honors,\nbut rather would foster seclusion.",
       "paliHeading": "Vanavāsitissasāmaṇeravatthu",

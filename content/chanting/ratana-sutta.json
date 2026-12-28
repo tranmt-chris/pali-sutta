@@ -9,6 +9,7 @@
     {
       "id": "pe-105",
       "number": 105,
+      "passageName": "Yānīdha bhūtāni samāgatāni",
       "pali": "Yānīdha bhūtāni samāgatāni\nBhummāni vā yā niva antalikkhe\nSabbe va bhūtā sumanā bhavantu\nAtho’pi sakkacca suṇantu bhāsitaṃ.",
       "english": "Whatever beings have gathered here,\non the earth or in the heavens,\nmay you all be at ease.\nListen carefully to these words.",
       "paliHeading": "",
@@ -18,6 +19,7 @@
     {
       "id": "pe-106",
       "number": 106,
+      "passageName": "Tasmā’hi bhūtā nisāmetha sabbe",
       "pali": "Tasmā’hi bhūtā nisāmetha sabbe\nMettaṃ karotha mānusiyā pajāya\nDivā ca ratto ca haranti ye baliṃ\nTasmā’hi ne rakkhatha appamattā.",
       "english": "Listen closely, all you beings.\nShow loving care for the humans who\nbring you offerings by day and night.\nProtect them with diligence.",
       "paliHeading": "",
@@ -27,6 +29,7 @@
     {
       "id": "pe-107",
       "number": 107,
+      "passageName": "Yaṃ kiñci vittaṃ idha vā huraṃ vā",
       "pali": "Yaṃ kiñci vittaṃ idha vā huraṃ vā\nSaggesu vā yaṃ ratanaṃ paṇītaṃ\nNa no samaṃ atthi tathāgatena\nIdampi buddhe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "Whatever treasure may be found here or in other\nworlds,\nwhatever precious jewel exists in the heavens,\nnone equals the Tathāgata.\nThis is the precious jewel in the Buddha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -36,6 +39,7 @@
     {
       "id": "pe-108",
       "number": 108,
+      "passageName": "Khayaṃ virāgaṃ amataṃ paṇītaṃ",
       "pali": "Khayaṃ virāgaṃ amataṃ paṇītaṃ\nYadajjhagā Sakyamunī samāhito\nNa tena dhammena samatthi kiñci\nIdampi dhamme ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "Supreme cessation, dispassion and the Deathless\nwere realised by the serene Sakyan Sage.\nNothing equals this Dhamma.\nThis is the precious jewel in the Dhamma.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -45,6 +49,7 @@
     {
       "id": "pe-109",
       "number": 109,
+      "passageName": "Yaṃ Buddhaseṭṭho parivaṇṇayī suciṃ",
       "pali": "Yaṃ Buddhaseṭṭho parivaṇṇayī suciṃ\nSamādhi’ mānantarikañña’ māhu\nSamādhinā tena samo na vijjati\nIdampi dhamme ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "The supreme Buddha praised the purity\nof concentration that brings results without delay.\nNothing equals that concentration.\nThis is the precious jewel in the Dhamma.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -54,6 +59,7 @@
     {
       "id": "pe-110",
       "number": 110,
+      "passageName": "Ye puggalā aṭṭha sataṃ pasatthā",
       "pali": "Ye puggalā aṭṭha sataṃ pasatthā\nCattāri etāni yugāni honti\nTe dakkhiṇeyyā sugatassa sāvakā\nEtesu dinnāni mahapphalāni\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "The eight noble individuals, praised by the good,\nform the four pairs of persons.\nThese disciples of the Well-Gone One merit offerings.\nGifts offered to them bear abundant fruit.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -63,6 +69,7 @@
     {
       "id": "pe-111",
       "number": 111,
+      "passageName": "Ye suppayuttā manasā daḷhena",
       "pali": "Ye suppayuttā manasā daḷhena\nnikkāmino Gotama sāsanamhi\nTe pattipattā amataṃ vigayha\nLaddhā mudhā nibbutiṃ bhuñjamānā\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "With steadfast minds, they devoted themselves,\nfree from craving, to the teaching of Gotama.\nThey attained the goal and entered the Deathless.\nThey enjoy the peace that is freely attained.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -72,6 +79,7 @@
     {
       "id": "pe-112",
       "number": 112,
+      "passageName": "Yathindakhīlo paṭhaviṃ sito siyā",
       "pali": "Yathindakhīlo paṭhaviṃ sito siyā\nCatubbhi vātebhi asampakampiyo\nTathūpamaṃ sappurisaṃ vadāmi\nYo ariya saccāni avecca passati\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "A pillar planted firmly in the earth\nis unshaken by winds from the four directions.\nSo, too, is the noble person\nwho clearly understands the Noble Truths.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -81,6 +89,7 @@
     {
       "id": "pe-113",
       "number": 113,
+      "passageName": "Ye ariya saccāni vibhāvayanti",
       "pali": "Ye ariya saccāni vibhāvayanti\nGambhīra paññena sudesi tāni\nKiñcāpi te honti bhusappamattā\nNa te bhavaṃ aṭṭhamaṃ ādiyanti\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "Those who understand the Noble Truths,\nwell taught by the one of profound wisdom,\neven if they later become heedless,\nwill not undergo an eighth rebirth.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -90,6 +99,7 @@
     {
       "id": "pe-114",
       "number": 114,
+      "passageName": "Sahāvassa dassana sampadāya",
       "pali": "Sahāvassa dassana sampadāya\nTayassu dhammā jahitā bhavanti\nSakkāyadiṭṭhi vici-kicchi-tañca\nSīlabbataṃ vāpi yadatthi kiñci\nCatū-hapāyehi ca vippamutto\nCha cābhiṭhānāni abhabbo kātuṃ\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "With the arising of insight,\nthree fetters are abandoned:\nbelief in a fixed self, doubt,\nand attachment to rules and rituals for liberation.\nThey are freed from the four states of misery\nand cannot commit the six grave wrongs.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -99,6 +109,7 @@
     {
       "id": "pe-115",
       "number": 115,
+      "passageName": "Kiñcāpi so kammaṃ karoti pāpakaṃ",
       "pali": "Kiñcāpi so kammaṃ karoti pāpakaṃ\nKāyena vācā uda cetasā vā\nAbhabbo so tassa paṭicchādāya\nAbhabbatā diṭṭhapadassa vuttā\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "Even if they do any wrong,\nin body, speech or mind,\nthey cannot conceal it.\nSuch concealment is impossible for one who has\nseen the path.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -108,6 +119,7 @@
     {
       "id": "pe-116",
       "number": 116,
+      "passageName": "Vanappagumbe yathā phussitagge",
       "pali": "Vanappagumbe yathā phussitagge\nGimhānamāse pathamasmiṃ gimhe\nTathūpamaṃ dhammavaraṃ adesayi\nNibbāna gāmiṃ paramaṃ hitāya\nIdampi buddhe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "Like a woodland crowned with blossoms\nin the first warmth of summer,\nthe sublime Dhamma has been taught,\nleading to Nibbāna for the highest good.\nThis is the precious jewel in the Buddha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -117,6 +129,7 @@
     {
       "id": "pe-117",
       "number": 117,
+      "passageName": "Varo varaññū varado varāharo",
       "pali": "Varo varaññū varado varāharo\nAnuttaro dhammavaraṃ adesayi\nIdampi buddhe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "The supreme one, who knows, gives and brings the\nbest,\nhas taught the unsurpassed Dhamma.\nThis is the precious jewel in the Buddha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -126,6 +139,7 @@
     {
       "id": "pe-118",
       "number": 118,
+      "passageName": "Khīnaṃ purānaṃ navaṃ natthi sambhavaṃ",
       "pali": "Khīnaṃ purānaṃ navaṃ natthi sambhavaṃ\nViratta cittā āyatike bhavasmiṃ\nTe khīnabījā avirūḷhichandā\nNibbanti dhīrā yathā yam padīpo\nIdampi saṅghe ratanaṃ paṇītaṃ\nEtena saccena suvatthi hotu",
       "english": "The old is exhausted; no new becoming arises.\nTheir minds do not cling to future birth.\nThe seed of rebirth is gone; desire no longer grows.\nThe wise are extinguished like the flame of this lamp.\nThis is the precious jewel in the Saṅgha.\nBy this truth, may there be well-being.",
       "paliHeading": "",
@@ -135,6 +149,7 @@
     {
       "id": "pe-119",
       "number": 119,
+      "passageName": "Yānīdha bhūtāni samāgatāni",
       "pali": "Yānīdha bhūtāni samāgatāni\nBhummāni vā yāni va antalikkhe\nTathāgataṃ deva-manussa-pūjitaṃ\nBuddhaṃ namassāma suvatthi hotu",
       "english": "We beings gathered here,\non the earth or in the heavens,\nhonouring the Tathāgata, revered by devas and\nhumans,\nbow to the Buddha. May there be well-being.",
       "paliHeading": "",
@@ -144,6 +159,7 @@
     {
       "id": "pe-120",
       "number": 120,
+      "passageName": "Yānīdha bhūtāni samāgatāni",
       "pali": "Yānīdha bhūtāni samāgatāni\nBhummāni vā yāni’va antalikkhe\nTathāgataṃ deva-manussa-pūjitaṃ\nDhammaṃ namassāma suvatthi hotu",
       "english": "We beings gathered here,\non the earth or in the heavens,\nhonouring the Tathāgata, revered by devas and\nhumans,\nbow to the Dhamma. May there be well-being.",
       "paliHeading": "",
@@ -153,6 +169,7 @@
     {
       "id": "pe-121",
       "number": 121,
+      "passageName": "Yānīdha bhūtāni samāgatāni",
       "pali": "Yānīdha bhūtāni samāgatāni\nBhummāni vā yāni’va antalikkhe\nTathāgataṃ deva-manussa-pūjitaṃ\nSaṅghaṃ namassāma suvatthi hotu.",
       "english": "We beings gathered here,\non the earth or in the heavens,\nhonouring the Tathāgata, revered by devas and\nhumans,\nbow to the Saṅgha. May there be well-being.",
       "paliHeading": "",
