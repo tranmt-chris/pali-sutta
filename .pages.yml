@@ -76,6 +76,7 @@ content:
           - { name: passageName, label: Passage name, type: string, description: Editable passage label. Use the first Pāli line or your preferred short name. }
           - { name: number, label: Passage / verse number, type: number, required: true }
           - { name: paliHeading, label: Pāli subsection, type: string }
+          - { name: originalPaliHeading, label: Original Pāli story heading, type: string, hidden: true }
           - { name: englishHeading, label: English subsection, type: string }
           - { name: pali, label: Pāli text, type: text, required: true }
           - { name: english, label: English translation, type: text, required: true }

@@ -10,121 +10,129 @@
     {
       "id": "dhp-209",
       "number": 209,
-      "passageName": "Ayoge yuñjamattānaṁ,",
+      "passageName": "Dhammapada 209",
       "pali": "Ayoge yuñjamattānaṁ,\nyogasmiñca ayojayaṁ;\nAtthaṁ hitvā piyaggāhī,\npihetattānuyoginaṁ.",
       "english": "Applying yourself where you ought not,\nneglecting what you should be doing,\nforgetting your goal, you cling to what you hold dear,\njealous of those devoted to their heart’s goal.",
-      "paliHeading": "",
-      "englishHeading": "",
+      "paliHeading": "Dhammapada 209",
+      "englishHeading": "Remembering One's Goal",
       "sourcePages": "Dhp 209"
     },
     {
       "id": "dhp-210",
       "number": 210,
-      "passageName": "Mā piyehi samāgañchi,",
+      "passageName": "Dhammapada 210",
       "pali": "Mā piyehi samāgañchi,\nappiyehi kudācanaṁ;\nPiyānaṁ adassanaṁ dukkhaṁ,\nappiyānañca dassanaṁ.",
       "english": "Don’t ever get too close\nto those you like or dislike.\nFor not seeing the liked is suffering,\nand so is seeing the disliked.",
-      "paliHeading": "",
-      "englishHeading": "",
+      "paliHeading": "Dhammapada 210",
+      "englishHeading": "Likes and Dislikes",
       "sourcePages": "Dhp 210"
     },
     {
       "id": "dhp-211",
       "number": 211,
-      "passageName": "Tasmā piyaṁ na kayirātha,",
+      "passageName": "Dhammapada 211",
       "pali": "Tasmā piyaṁ na kayirātha,\npiyāpāyo hi pāpako;\nGanthā tesaṁ na vijjanti,\nyesaṁ natthi piyāppiyaṁ.",
       "english": "Therefore don’t hold anything dear,\nfor it’s bad to lose those you love.\nNo ties are found in they who\nhold nothing loved or loathed.",
-      "paliHeading": "",
-      "englishHeading": "",
+      "paliHeading": "Dhammapada 211",
+      "englishHeading": "Letting Go of Attachment",
       "sourcePages": "Dhp 211"
     },
     {
       "id": "dhp-212",
       "number": 212,
-      "passageName": "Piyato jāyatī soko,",
+      "passageName": "Dhammapada 212",
       "pali": "Piyato jāyatī soko,\npiyato jāyatī bhayaṁ;\nPiyato vippamuttassa,\nnatthi soko kuto bhayaṁ.",
       "english": "Sorrow springs from what we hold dear,\nfear springs from what we hold dear;\none free from holding anything dear\nhas no sorrow, let alone fear.",
-      "paliHeading": "Aññatarakuṭumbikavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 212"
+      "paliHeading": "Dhammapada 212",
+      "englishHeading": "Sorrow from Affection",
+      "sourcePages": "Dhp 212",
+      "originalPaliHeading": "Aññatarakuṭumbikavatthu"
     },
     {
       "id": "dhp-213",
       "number": 213,
-      "passageName": "Pemato jāyatī soko,",
+      "passageName": "Dhammapada 213",
       "pali": "Pemato jāyatī soko,\npemato jāyatī bhayaṁ;\nPemato vippamuttassa,\nnatthi soko kuto bhayaṁ.",
       "english": "Sorrow springs from attachment,\nfear springs from attachment;\none free from attachment\nhas no sorrow, let alone fear.",
-      "paliHeading": "Visākhāvatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 213"
+      "paliHeading": "Dhammapada 213",
+      "englishHeading": "Sorrow from Attachment",
+      "sourcePages": "Dhp 213",
+      "originalPaliHeading": "Visākhāvatthu"
     },
     {
       "id": "dhp-214",
       "number": 214,
-      "passageName": "Ratiyā jāyatī soko,",
+      "passageName": "Dhammapada 214",
       "pali": "Ratiyā jāyatī soko,\nratiyā jāyatī bhayaṁ;\nRatiyā vippamuttassa,\nnatthi soko kuto bhayaṁ.",
       "english": "Sorrow springs from relishing,\nfear springs from relishing;\none free from relishing\nhas no sorrow, let alone fear.",
-      "paliHeading": "Licchavīvatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 214"
+      "paliHeading": "Dhammapada 214",
+      "englishHeading": "Sorrow from Relishing",
+      "sourcePages": "Dhp 214",
+      "originalPaliHeading": "Licchavīvatthu"
     },
     {
       "id": "dhp-215",
       "number": 215,
-      "passageName": "Kāmato jāyatī soko,",
+      "passageName": "Dhammapada 215",
       "pali": "Kāmato jāyatī soko,\nkāmato jāyatī bhayaṁ;\nKāmato vippamuttassa,\nnatthi soko kuto bhayaṁ.",
       "english": "Sorrow springs from desire,\nfear springs from desire;\none free from desire\nhas no sorrow, let alone fear.",
-      "paliHeading": "Anitthigandhakumāravatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 215"
+      "paliHeading": "Dhammapada 215",
+      "englishHeading": "Sorrow from Desire",
+      "sourcePages": "Dhp 215",
+      "originalPaliHeading": "Anitthigandhakumāravatthu"
     },
     {
       "id": "dhp-216",
       "number": 216,
-      "passageName": "Taṇhāya jāyatī soko,",
+      "passageName": "Dhammapada 216",
       "pali": "Taṇhāya jāyatī soko,\ntaṇhāya jāyatī bhayaṁ;\nTaṇhāya vippamuttassa,\nnatthi soko kuto bhayaṁ.",
       "english": "Sorrow springs from craving,\nfear springs from craving;\none free from craving\nhas no sorrow, let alone fear.",
-      "paliHeading": "Aññatarabrāhmaṇavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 216"
+      "paliHeading": "Dhammapada 216",
+      "englishHeading": "Sorrow from Craving",
+      "sourcePages": "Dhp 216",
+      "originalPaliHeading": "Aññatarabrāhmaṇavatthu"
     },
     {
       "id": "dhp-217",
       "number": 217,
-      "passageName": "Sīladassanasampannaṁ,",
+      "passageName": "Dhammapada 217",
       "pali": "Sīladassanasampannaṁ,\ndhammaṭṭhaṁ saccavedinaṁ;\nAttano kamma kubbānaṁ,\ntaṁ jano kurute piyaṁ.",
       "english": "One accomplished in virtue and vision,\nfirmly principled, and truthful,\ndoing oneself what ought be done:\nthat’s who the people love.",
-      "paliHeading": "Pañcasatadārakavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 217"
+      "paliHeading": "Dhammapada 217",
+      "englishHeading": "Beloved for Virtue",
+      "sourcePages": "Dhp 217",
+      "originalPaliHeading": "Pañcasatadārakavatthu"
     },
     {
       "id": "dhp-218",
       "number": 218,
-      "passageName": "Chandajāto anakkhāte,",
+      "passageName": "Dhammapada 218",
       "pali": "Chandajāto anakkhāte,\nManasā ca phuṭo siyā;\nKāmesu ca appaṭibaddhacitto,\nUddhaṁsototi vuccati.",
       "english": "One eager to realize the ineffable\nwould be filled with awareness.\nTheir mind not bound to pleasures of sense,\nthey’re said to be heading upstream.",
-      "paliHeading": "Ekaanāgāmittheravatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 218"
+      "paliHeading": "Dhammapada 218",
+      "englishHeading": "Going Against the Stream",
+      "sourcePages": "Dhp 218",
+      "originalPaliHeading": "Ekaanāgāmittheravatthu"
     },
     {
       "id": "dhp-219",
       "number": 219,
-      "passageName": "Cirappavāsiṁ purisaṁ,",
+      "passageName": "Dhammapada 219",
       "pali": "Cirappavāsiṁ purisaṁ,\ndūrato sotthimāgataṁ;\nÑātimittā suhajjā ca,\nabhinandanti āgataṁ.",
       "english": "When a man returns safely\nafter a long time spent abroad,\nfamily, friends, and loved ones\ncelebrate his return.",
-      "paliHeading": "Nandiyavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 219"
+      "paliHeading": "Dhammapada 219",
+      "englishHeading": "A Welcome Home",
+      "sourcePages": "Dhp 219",
+      "originalPaliHeading": "Nandiyavatthu"
     },
     {
       "id": "dhp-220",
       "number": 220,
-      "passageName": "Tatheva katapuññampi,",
+      "passageName": "Dhammapada 220",
       "pali": "Tatheva katapuññampi,\nasmā lokā paraṁ gataṁ;\nPuññāni paṭigaṇhanti,\npiyaṁ ñātīva āgataṁ.",
       "english": "Just so, when one who has done good\ngoes from this world to the next,\ntheir good deeds receive them there,\nas family welcomes home one they love.",
-      "paliHeading": "",
-      "englishHeading": "",
+      "paliHeading": "Dhammapada 220",
+      "englishHeading": "Welcomed by Good Deeds",
       "sourcePages": "Dhp 220"
     }
   ],

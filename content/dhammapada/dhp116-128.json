@@ -10,132 +10,143 @@
     {
       "id": "dhp-116",
       "number": 116,
-      "passageName": "Abhittharetha kalyāṇe,",
+      "passageName": "Dhammapada 116",
       "pali": "Abhittharetha kalyāṇe,\npāpā cittaṁ nivāraye;\nDandhañhi karoto puññaṁ,\npāpasmiṁ ramatī mano.",
       "english": "Rush to do good,\nshield your mind from evil;\nfor when you’re slow to do good,\nyour thoughts delight in wickedness.",
-      "paliHeading": "",
-      "englishHeading": "",
+      "paliHeading": "Dhammapada 116",
+      "englishHeading": "Hasten to Do Good",
       "sourcePages": "Dhp 116"
     },
     {
       "id": "dhp-117",
       "number": 117,
-      "passageName": "Pāpañce puriso kayirā,",
+      "passageName": "Dhammapada 117",
       "pali": "Pāpañce puriso kayirā,\nNa naṁ kayirā punappunaṁ;\nNa tamhi chandaṁ kayirātha,\nDukkho pāpassa uccayo.",
       "english": "If you do something bad,\ndon’t do it again and again,\ndon’t set your heart on it,\nfor piling up evil is suffering.",
-      "paliHeading": "Seyyasakattheravatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 117"
+      "paliHeading": "Dhammapada 117",
+      "englishHeading": "Avoid Repeated Evil",
+      "sourcePages": "Dhp 117",
+      "originalPaliHeading": "Seyyasakattheravatthu"
     },
     {
       "id": "dhp-118",
       "number": 118,
-      "passageName": "Puññañce puriso kayirā,",
+      "passageName": "Dhammapada 118",
       "pali": "Puññañce puriso kayirā,\nkayirā naṁ punappunaṁ;\nTamhi chandaṁ kayirātha,\nsukho puññassa uccayo.",
       "english": "If you do something good,\ndo it again and again,\nset your heart on it,\nfor piling up goodness is joyful.",
-      "paliHeading": "Lājadevadhītāvatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 118"
+      "paliHeading": "Dhammapada 118",
+      "englishHeading": "Repeat Good Deeds",
+      "sourcePages": "Dhp 118",
+      "originalPaliHeading": "Lājadevadhītāvatthu"
     },
     {
       "id": "dhp-119",
       "number": 119,
-      "passageName": "Pāpopi passati bhadraṁ,",
+      "passageName": "Dhammapada 119",
       "pali": "Pāpopi passati bhadraṁ,\nYāva pāpaṁ na paccati;\nYadā ca paccati pāpaṁ,\nAtha pāpo pāpāni passati.",
       "english": "Even the wicked see good things,\nso long as their wickedness has not ripened.\nBut as soon as that wickedness ripens,\nthen the wicked see wicked things.",
-      "paliHeading": "Anāthapiṇḍikaseṭṭhivatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 119"
+      "paliHeading": "Dhammapada 119",
+      "englishHeading": "The Fruit of Evil",
+      "sourcePages": "Dhp 119",
+      "originalPaliHeading": "Anāthapiṇḍikaseṭṭhivatthu"
     },
     {
       "id": "dhp-120",
       "number": 120,
-      "passageName": "Bhadropi passati pāpaṁ,",
+      "passageName": "Dhammapada 120",
       "pali": "Bhadropi passati pāpaṁ,\nYāva bhadraṁ na paccati;\nYadā ca paccati bhadraṁ,\nAtha bhadro bhadrāni passati.",
       "english": "Even the good see wicked things,\nso long as their goodness has not ripened.\nBut as soon as that goodness ripens,\nthen the good see good things.",
-      "paliHeading": "",
-      "englishHeading": "",
+      "paliHeading": "Dhammapada 120",
+      "englishHeading": "The Fruit of Good",
       "sourcePages": "Dhp 120"
     },
     {
       "id": "dhp-121",
       "number": 121,
-      "passageName": "Māvamaññetha pāpassa,",
+      "passageName": "Dhammapada 121",
       "pali": "Māvamaññetha pāpassa,\nna mantaṁ āgamissati;\nUdabindunipātena,\nudakumbhopi pūrati;\nBālo pūrati pāpassa,\nthokaṁ thokampi ācinaṁ.",
       "english": "Think not lightly of evil,\nthat it won’t come back to you.\nThe pot is filled with water\nfalling drop by drop;\nthe fool is filled with wickedness\npiled up bit by bit.",
-      "paliHeading": "Asaññataparikkhāravatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 121"
+      "paliHeading": "Dhammapada 121",
+      "englishHeading": "Evil Drop by Drop",
+      "sourcePages": "Dhp 121",
+      "originalPaliHeading": "Asaññataparikkhāravatthu"
     },
     {
       "id": "dhp-122",
       "number": 122,
-      "passageName": "Māvamaññetha puññassa,",
+      "passageName": "Dhammapada 122",
       "pali": "Māvamaññetha puññassa,\nna mandaṁ āgamissati;\nUdabindunipātena,\nudakumbhopi pūrati;\nDhīro pūrati puññassa,\nthokaṁ thokampi ācinaṁ.",
       "english": "Think not lightly of goodness,\nthat it won’t come back to you.\nThe pot is filled with water\nfalling drop by drop;\nthe attentive one is filled with goodness\npiled up bit by bit.",
-      "paliHeading": "Biḷālapādakaseṭṭhivatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 122"
+      "paliHeading": "Dhammapada 122",
+      "englishHeading": "Goodness Drop by Drop",
+      "sourcePages": "Dhp 122",
+      "originalPaliHeading": "Biḷālapādakaseṭṭhivatthu"
     },
     {
       "id": "dhp-123",
       "number": 123,
-      "passageName": "Vāṇijova bhayaṁ maggaṁ,",
+      "passageName": "Dhammapada 123",
       "pali": "Vāṇijova bhayaṁ maggaṁ,\nappasattho mahaddhano;\nVisaṁ jīvitukāmova,\npāpāni parivajjaye.",
       "english": "Avoid wickedness,\nas a merchant with rich cargo and small escort\nwould avoid a dangerous road,\nor one who loves life would avoid drinking poison.",
-      "paliHeading": "Mahādhanavāṇijavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 123"
+      "paliHeading": "Dhammapada 123",
+      "englishHeading": "Avoiding Evil",
+      "sourcePages": "Dhp 123",
+      "originalPaliHeading": "Mahādhanavāṇijavatthu"
     },
     {
       "id": "dhp-124",
       "number": 124,
-      "passageName": "Pāṇimhi ce vaṇo nāssa,",
+      "passageName": "Dhammapada 124",
       "pali": "Pāṇimhi ce vaṇo nāssa,\nhareyya pāṇinā visaṁ;\nNābbaṇaṁ visamanveti,\nnatthi pāpaṁ akubbato.",
       "english": "You can carry poison in your hand\nif it has no wound,\nfor poison does not infect without a wound;\nnothing bad happens unless you do bad.",
-      "paliHeading": "Kukkuṭamittanesādavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 124"
+      "paliHeading": "Dhammapada 124",
+      "englishHeading": "Innocence and Harm",
+      "sourcePages": "Dhp 124",
+      "originalPaliHeading": "Kukkuṭamittanesādavatthu"
     },
     {
       "id": "dhp-125",
       "number": 125,
-      "passageName": "Yo appaduṭṭhassa narassa dussati,",
+      "passageName": "Dhammapada 125",
       "pali": "Yo appaduṭṭhassa narassa dussati,\nSuddhassa posassa anaṅgaṇassa;\nTameva bālaṁ pacceti pāpaṁ,\nSukhumo rajo paṭivātaṁva khitto.",
       "english": "Whoever wrongs a man who has done no wrong,\na pure man who has not a blemish,\nthe evil backfires on the fool,\nlike fine dust thrown upwind.",
-      "paliHeading": "Kokasunakhaluddakavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 125"
+      "paliHeading": "Dhammapada 125",
+      "englishHeading": "Evil Rebounds",
+      "sourcePages": "Dhp 125",
+      "originalPaliHeading": "Kokasunakhaluddakavatthu"
     },
     {
       "id": "dhp-126",
       "number": 126,
-      "passageName": "Gabbhameke uppajjanti,",
+      "passageName": "Dhammapada 126",
       "pali": "Gabbhameke uppajjanti,\nnirayaṁ pāpakammino;\nSaggaṁ sugatino yanti,\nparinibbanti anāsavā.",
       "english": "Some are born in a womb;\nevildoers go to hell;\nthe virtuous go to heaven;\nthe undefiled are fully extinguished.",
-      "paliHeading": "Maṇikārakulūpakatissattheravatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 126"
+      "paliHeading": "Dhammapada 126",
+      "englishHeading": "The Destinations of Deeds",
+      "sourcePages": "Dhp 126",
+      "originalPaliHeading": "Maṇikārakulūpakatissattheravatthu"
     },
     {
       "id": "dhp-127",
       "number": 127,
-      "passageName": "Na antalikkhe na samuddamajjhe,",
+      "passageName": "Dhammapada 127",
       "pali": "Na antalikkhe na samuddamajjhe,\nNa pabbatānaṁ vivaraṁ pavissa;\nNa vijjatī so jagatippadeso,\nYatthaṭṭhito mucceyya pāpakammā.",
       "english": "Not in midair, nor mid-ocean,\nnor hiding in a mountain cleft;\nyou’ll find no place on the planet\nto escape your wicked deeds.",
-      "paliHeading": "Tayojanavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 127"
+      "paliHeading": "Dhammapada 127",
+      "englishHeading": "No Escape from Karma",
+      "sourcePages": "Dhp 127",
+      "originalPaliHeading": "Tayojanavatthu"
     },
     {
       "id": "dhp-128",
       "number": 128,
-      "passageName": "Na antalikkhe na samuddamajjhe,",
+      "passageName": "Dhammapada 128",
       "pali": "Na antalikkhe na samuddamajjhe,\nNa pabbatānaṁ vivaraṁ pavissa;\nNa vijjatī so jagatippadeso,\nYatthaṭṭhitaṁ nappasaheyya maccu.",
       "english": "Not in midair, nor mid-ocean,\nnor hiding in a mountain cleft;\nyou’ll find no place on the planet\nwhere you won’t be vanquished by death.",
-      "paliHeading": "Suppabuddhasakyavatthu",
-      "englishHeading": "",
-      "sourcePages": "Dhp 128"
+      "paliHeading": "Dhammapada 128",
+      "englishHeading": "No Escape from Death",
+      "sourcePages": "Dhp 128",
+      "originalPaliHeading": "Suppabuddhasakyavatthu"
     }
   ],
   "paliAppendix": "Pāpavaggo navamo."
